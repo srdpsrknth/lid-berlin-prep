@@ -280,7 +280,7 @@ function about() {
     <section class="field"><h2>Explanations</h2>${own ? `<p>${own} explanations are written by Claude, an AI model, based on public sources such as the Federal Agency for Civic Education (bpb) and the Basic Law. The sources are linked under each one.</p>` : ''}
       ${own < questions.length ? `<p>${own ? 'The other ' + (questions.length - own) + ' are by' : 'By'} Abdullah Butt, from ${ext('https://github.com/abdullahbutt/leben-in-deutschland-test', 'leben-in-deutschland-test')}, licensed under ${ext('https://creativecommons.org/licenses/by-nc/4.0/', 'CC BY-NC 4.0')}.</p>` : ''}<p>None of the explanations are official text.</p></section>
     <section class="field"><h2>English translations</h2><p>By Artsiom Kaval, from ${ext('https://github.com/lezeroq/lebenindeutschland', 'lebenindeutschland')}, MIT licence. In the test, only the German text counts.</p></section>
-    <section class="field"><h2>Answers and topics</h2><p>The catalogue has no answer key. The answers here agree across three published keys. Topics come from ${ext('https://github.com/leben-in-deutschland/leben-in-deutschland-app', 'leben-in-deutschland-app')}, MIT licence.</p></section>
+    <section class="field"><h2>Answers and topics</h2><p>The catalogue has no answer key. All 310 answers here match BAMF's online test centre. Topics come from ${ext('https://github.com/leben-in-deutschland/leben-in-deutschland-app', 'leben-in-deutschland-app')}, MIT licence.</p></section>
     <section class="field"><h2>Typeface</h2><p>Sofia Sans by Lettersoup, SIL Open Font License 1.1.</p></section>`);
 }
 
