@@ -4777,11 +4777,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Wahlhelferinnen und Wahlhelfer arbeiten ehrenamtlich im Wahllokal. Sie prüfen das Wählerverzeichnis, geben Stimmzettel aus und zählen nach 18 Uhr öffentlich die Stimmen. Vor Ende der Wahl dürfen keine Ergebnisse bekannt werden. Die Wahlbenachrichtigung verschickt die Gemeinde.",
-   "en": "Like other election helpers, their core job is counting votes once polling ends — not writing notifications or briefing journalists."
+   "de": "Wahlhelferinnen und Wahlhelfer unterstützen die Wahl im Wahllokal. Sie prüfen, ob eine Person im Wählerverzeichnis steht, und geben den Stimmzettel aus. Wenn die Wahllokale um 18 Uhr schließen, zählen sie die Stimmen.",
+   "en": "Election helpers support the vote at the polling station. They check whether a person is on the electoral roll and hand out the ballot paper. When polls close at 6 pm, they count the votes."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahllokal",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321379/wahllokal/"
+   }
+  ]
  },
  {
   "id": "g107",
@@ -4813,11 +4819,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Eine Legislaturperiode des Bundestages dauert vier Jahre (Artikel 39 Grundgesetz). Nur in besonderen Fällen wird früher gewählt, zum Beispiel wenn der Kanzler die Vertrauensfrage verliert, wie vor der Wahl im Februar 2025.",
-   "en": "The Bundestag's term (Legislaturperiode) is 4 years."
+   "de": "Der Bundestag wird auf vier Jahre gewählt (Artikel 39 Grundgesetz). Diese Zeit nennt man Legislaturperiode oder Wahlperiode. Danach wird neu gewählt.",
+   "en": "The Bundestag is elected for four years (Article 39 of the Basic Law). This period is called the legislative term. After it, there is a new election."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Legislaturperiode",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320727/legislaturperiode/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 39",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g108",
@@ -4849,11 +4865,25 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Für die Bundestagswahl braucht man die deutsche Staatsangehörigkeit und muss mindestens 18 Jahre alt sein. Nur in Deutschland zu wohnen, reicht nicht. EU-Bürger dürfen hier bei Kommunal- und Europawahlen wählen.",
-   "en": "Only German citizens aged 18 or older may vote in Bundestag elections — residency alone is not sufficient."
+   "de": "Bei der Bundestagswahl darf wählen, wer die deutsche Staatsbürgerschaft hat und mindestens 18 Jahre alt ist. Das Alter steht in Artikel 38 des Grundgesetzes.",
+   "en": "In a Bundestag election you may vote if you are a German citizen and at least 18 years old. The age limit is set in Article 38 of the Basic Law."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlrecht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321386/wahlrecht/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 38",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundestagswahl",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/340122/bundestagswahl/"
+   }
+  ]
  },
  {
   "id": "g109",
@@ -4885,11 +4915,25 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Der Bundestag wird normalerweise alle vier Jahre neu gewählt. Das Wort „normalerweise“ ist wichtig: Wird der Bundestag vorzeitig aufgelöst, finden Neuwahlen früher statt.",
-   "en": "Federal elections normally take place every four years, matching the Bundestag's term length."
+   "de": "Bundestagswahlen finden normalerweise alle vier Jahre statt (Artikel 39 Grundgesetz). Wird der Bundestag vorher aufgelöst, gibt es früher Neuwahlen.",
+   "en": "Bundestag elections normally take place every four years (Article 39 of the Basic Law). If the Bundestag is dissolved earlier, new elections are held sooner."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Legislaturperiode",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320727/legislaturperiode/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundestagswahl",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/340122/bundestagswahl/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 39",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g110",
@@ -4921,11 +4965,25 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Eine Legislaturperiode des Bundestages dauert vier Jahre (Artikel 39 Grundgesetz). Nur in besonderen Fällen wird früher gewählt, zum Beispiel wenn der Kanzler die Vertrauensfrage verliert, wie vor der Wahl im Februar 2025.",
-   "en": "The Bundestag is elected for four years (Article 39 of the Basic Law). Early elections are rare: they happen, for example, when the Chancellor loses a vote of confidence, as before the election of February 2025."
+   "de": "Der Bundestag wird für vier Jahre gewählt (Artikel 39 Grundgesetz). In Ausnahmefällen kann er früher aufgelöst werden, zum Beispiel nachdem der Bundeskanzler mit der Vertrauensfrage keine Mehrheit bekommen hat.",
+   "en": "The Bundestag is elected for four years (Article 39 of the Basic Law). In exceptional cases it can be dissolved early, for example after the Chancellor fails to win a majority in a vote of confidence."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Legislaturperiode",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320727/legislaturperiode/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 39",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Vertrauensfrage",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321334/vertrauensfrage/"
+   }
+  ]
  },
  {
   "id": "g111",
@@ -4957,11 +5015,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Kritik an der Politik Israels ist wie jede politische Kritik erlaubt. Wer aber öffentlich dazu aufruft, den Staat Israel zu vernichten, ruft zu Gewalt auf und kann sich strafbar machen. Meinungsfreiheit hat hier eine Grenze.",
-   "en": "Publicly calling for the destruction of Israel is a criminal offense in Germany. However, criticizing Israeli government policies, displaying Israeli flags, and discussing Israeli politics are all perfectly legal and protected by freedom of speech. The distinction is crucial: political criticism is allowed; calling for the elimination of a state is incitement and violates German law."
+   "de": "Öffentlich zur Vernichtung Israels aufzurufen, ist verboten. Antisemitische Äußerungen und Handlungen und Aufrufe zu Hass oder Gewalt gegen Gruppen sind strafbar, etwa als Volksverhetzung. Sachliche Kritik an der Politik eines Staates ist etwas anderes.",
+   "en": "Publicly calling for the destruction of Israel is forbidden. Antisemitic statements and acts, and calls for hatred or violence against groups, are punishable, for instance as incitement of the masses. Factual criticism of a state's policies is a different matter."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Volksverhetzung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321358/volksverhetzung/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Antisemitismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319828/antisemitismus/"
+   }
+  ]
  },
  {
   "id": "g112",
@@ -4993,11 +5061,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Das Grundgesetz nennt fünf Grundsätze: Wahlen sind allgemein, unmittelbar, frei, gleich und geheim (Artikel 38). Geheim bedeutet: Niemand darf sehen oder kontrollieren, wen man wählt. Deshalb gibt es Wahlkabinen.",
-   "en": "German elections are secret (geheim) — one of the five key election principles (universal, direct, free, equal, secret)."
+   "de": "Wahlen in Deutschland sind geheim (Artikel 38 Grundgesetz). Niemand muss sagen, wen er gewählt hat, und man kreuzt den Stimmzettel unbeobachtet in der Wahlkabine an. Außerdem sind die Wahlen allgemein, unmittelbar, frei und gleich.",
+   "en": "Elections in Germany are secret (Article 38 of the Basic Law). Nobody has to say whom they voted for, and you mark your ballot unobserved in the polling booth. Elections are also general, direct, free and equal."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlgrundsätze",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321372/wahlgrundsaetze/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 38",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g113",
@@ -5029,11 +5107,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Jede Stimme zählt gleich viel, egal ob sie von einer Frau, einem Mann oder einer bestimmten Berufsgruppe kommt. Stärkste Partei wird deshalb, wer insgesamt die meisten Stimmen bekommt.",
-   "en": "The party (or coalition) with the most votes overall wins — not based on demographic subgroups or a specific vote type alone."
+   "de": "Bei Wahlen geht es um Stimmen: Die Partei, die die meisten Stimmen bekommt, gewinnt die Wahl und erhält die meisten Sitze. Regieren kann sie aber oft nur zusammen mit anderen Parteien, wenn sie allein keine Mehrheit hat.",
+   "en": "Elections are decided by votes: the party with the most votes wins and receives the most seats. Often, however, it can only govern together with other parties if it has no majority on its own."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundestagswahl",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/340122/bundestagswahl/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlsystem",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/557031/wahlsystem/"
+   }
+  ]
  },
  {
   "id": "g114",
@@ -5065,11 +5153,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "In Deutschland gibt es keine Wahlpflicht. Man darf wählen, muss es aber nicht. Niemand wird bestraft, wenn er nicht zur Wahl geht, doch jede Stimme stärkt die Demokratie.",
-   "en": "Voting in Germany is a right (Recht), not a legal obligation — unlike in some countries with compulsory voting."
+   "de": "Wählen ist in Deutschland ein Recht, keine Pflicht. Jede wahlberechtigte Person entscheidet selbst, ob sie wählen geht. Niemand wird bestraft, wenn er oder sie nicht wählt.",
+   "en": "Voting in Germany is a right, not a duty. Every eligible person decides for themselves whether to vote. Nobody is punished for not voting."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlrecht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321386/wahlrecht/"
+   }
+  ]
  },
  {
   "id": "g115",
@@ -5101,11 +5195,21 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "„Aktiv“ heißt: Man wählt selbst. Das passive Wahlrecht ist das Recht, gewählt zu werden, also zu kandidieren. Bei der Bundestagswahl gilt für beides ein Mindestalter von 18 Jahren.",
-   "en": "\"Active voting right\" (aktives Wahlrecht) means the right to vote — distinct from \"passive voting right\" (the right to stand as a candidate)."
+   "de": "Das aktive Wahlrecht ist das Recht, selbst zu wählen. Das passive Wahlrecht ist das Recht, gewählt zu werden, also zu kandidieren.",
+   "en": "The \"active right to vote\" is the right to cast a vote yourself. The \"passive right to vote\" is the right to be elected, meaning to stand as a candidate."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlrecht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321386/wahlrecht/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Passives Wahlrecht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/556612/passives-wahlrecht/"
+   }
+  ]
  },
  {
   "id": "g116",
@@ -5137,11 +5241,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Aktives Wahlrecht ist das Recht, selbst zu wählen. Wahlkampf und Wahlkampagne sind die Werbung der Parteien vor einer Wahl. Das Recht, gewählt zu werden, heißt passives Wahlrecht.",
-   "en": "The right to vote itself is called aktives Wahlrecht (active voting right)."
+   "de": "Wer wählen darf, hat das aktive Wahlrecht. Wer sich selbst zur Wahl stellen darf, hat das passive Wahlrecht.",
+   "en": "If you are allowed to vote, you have the \"active right to vote\". If you are allowed to stand for election yourself, you have the \"passive right to vote\"."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlrecht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321386/wahlrecht/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Passives Wahlrecht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/556612/passives-wahlrecht/"
+   }
+  ]
  },
  {
   "id": "g117",
@@ -5173,11 +5287,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Eine Partei braucht mindestens fünf Prozent der Zweitstimmen. Ausnahme: Gewinnt sie in mindestens drei Wahlkreisen die meisten Erststimmen, zieht sie auch mit weniger ein. Für Parteien nationaler Minderheiten gilt die Hürde nicht.",
-   "en": "The 5% threshold (5%-Hürde) requires parties to win at least 5% of second votes nationwide (or 3 direct constituency seats) to enter the Bundestag."
+   "de": "Für den Einzug in den Bundestag gilt die Fünfprozentklausel: Eine Partei braucht mindestens fünf Prozent der gültigen Zweitstimmen. Eine Ausnahme gibt es für Parteien, die genug Direktmandate in Wahlkreisen gewinnen.",
+   "en": "To enter the Bundestag the five per cent threshold applies: a party needs at least five per cent of the valid second votes. There is an exception for parties that win enough constituency seats directly."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Fünfprozentklausel",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320345/fuenfprozentklausel/"
+   }
+  ]
  },
  {
   "id": "g118",
@@ -5209,11 +5329,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Makkabi-Vereine haben jüdische Wurzeln, stehen aber allen offen, unabhängig von Religion oder Herkunft. Der Dachverband Makkabi Deutschland verbindet Menschen durch Sport und setzt sich gegen Antisemitismus ein.",
-   "en": "The Makkabi sports clubs (named after the ancient Jewish Maccabees) are open to EVERYONE, regardless of religion, nationality, or background. There are about 40 Makkabi clubs across Germany. This question emphasizes that Jewish institutions in Germany are inclusive and part of broader German society. Makkabi Deutschland is a member of the German Olympic Sports Confederation (DOSB)."
+   "de": "Die Makkabi-Vereine sind jüdische Sportvereine, aber offen für alle. Dort trainieren Menschen unterschiedlicher Herkunft und Religion zusammen, nicht nur Menschen jüdischen Glaubens.",
+   "en": "Makkabi clubs are Jewish sports clubs, but they are open to everyone. People of different origins and religions train there together, not only people of the Jewish faith."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on Bundesregierung, bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "Bundesregierung: Rede des Bundespräsidenten zu Makkabi (Bulletin)",
+    "url": "https://www.bundesregierung.de/resource/blob/975954/1955788/8a2f209d55386e7229657a0cb2abcc0d/109-3-bpr-makkabi-weltverband-data.pdf?download=1"
+   },
+   {
+    "name": "bpb: Das jüdische Olympia",
+    "url": "https://www.bpb.de/themen/sport/bundesliga/209273/das-juedische-olympia/?p=all"
+   }
+  ]
  },
  {
   "id": "g119",
@@ -5245,11 +5375,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Bei freien Wahlen darf niemand Druck ausüben, weder der Staat noch der Arbeitgeber oder die Familie. Man entscheidet selbst, ob man wählt und welche Partei oder Person man wählt.",
-   "en": "\"Free\" elections mean voters decide without coercion whether to vote and for whom — not about polling location choice or employer obligations."
+   "de": "\"Frei\" bedeutet: Jede Person entscheidet ohne Zwang und Druck, ob sie wählt und wen sie wählt. Niemand darf zu einer bestimmten Stimme gedrängt werden.",
+   "en": "\"Free\" means that every person decides without coercion or pressure whether to vote and for whom. Nobody may be pushed into voting a particular way."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlgrundsätze",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321372/wahlgrundsaetze/"
+   }
+  ]
  },
  {
   "id": "g120",
@@ -5281,11 +5417,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Das System verbindet beides: Mit der Erststimme wählt man eine Person im Wahlkreis (Mehrheitswahl), mit der Zweitstimme eine Partei (Verhältniswahl). Beim Dreiklassenwahlrecht in Preußen zählten die Stimmen der Reichen mehr; Frauen dürfen seit 1918 wählen.",
-   "en": "Germany uses a mixed-member proportional system combining majority voting (Erststimme, direct constituency) and proportional representation (Zweitstimme, party lists)."
+   "de": "Das deutsche Wahlsystem verbindet Mehrheitswahl und Verhältniswahl. Bei der Mehrheitswahl gewinnt im Wahlkreis die Person mit den meisten Stimmen. Bei der Verhältniswahl bekommen die Parteien Sitze entsprechend ihrem Anteil an den Stimmen.",
+   "en": "The German electoral system combines majority voting and proportional representation. In majority voting, the person with the most votes in a constituency wins. In proportional representation, parties receive seats according to their share of the vote."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlsystem",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/557031/wahlsystem/"
+   }
+  ]
  },
  {
   "id": "g121",
@@ -5317,11 +5459,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Nur Parteien mit mindestens fünf Prozent der Zweitstimmen (oder drei gewonnenen Wahlkreisen) bekommen Sitze im Bundestag. Diese Regel heißt 5%-Hürde. Die anderen Wörter sind keine Begriffe des Wahlrechts.",
-   "en": "This minimum vote requirement is called the 5%-Hürde (5% threshold/hurdle)."
+   "de": "Eine Partei muss einen Mindestanteil von fünf Prozent der Stimmen erreichen, um ins Parlament zu kommen. Diese Regel heißt Fünfprozentklausel oder 5%-Hürde.",
+   "en": "A party must reach a minimum share of five per cent of the vote to enter parliament. This rule is called the five per cent clause or five per cent threshold."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Fünfprozentklausel",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320345/fuenfprozentklausel/"
+   }
+  ]
  },
  {
   "id": "g122",
@@ -5353,11 +5501,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Merke die fünf Wahlgrundsätze: allgemein, unmittelbar, frei, gleich und geheim. „Offen“ wäre das Gegenteil von geheim, und „sicher“ ist kein Wahlgrundsatz.",
-   "en": "German elections follow five principles: universal, direct, free, equal, and secret — here shortened to free, equal, secret."
+   "de": "Laut Artikel 38 des Grundgesetzes sind Wahlen allgemein, unmittelbar, frei, gleich und geheim. Frei heißt ohne Druck, gleich heißt, jede Stimme zählt gleich viel, und geheim heißt, niemand erfährt die eigene Wahl.",
+   "en": "Under Article 38 of the Basic Law, elections are general, direct, free, equal and secret. Free means without pressure, equal means every vote counts the same, and secret means nobody finds out how you voted."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlgrundsätze",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321372/wahlgrundsaetze/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 38",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g123",
@@ -5389,11 +5547,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Eine Partei muss mindestens fünf Prozent der Zweitstimmen erreichen, um Sitze im Parlament zu bekommen. So soll verhindert werden, dass sehr viele Kleinstparteien die Arbeit des Parlaments erschweren. Auch bei Landtagswahlen gibt es diese Regel.",
-   "en": "The 5% threshold is the minimum share of votes (5%) a party needs nationwide to enter parliament."
+   "de": "Die 5%-Hürde ist der Mindestanteil an Stimmen, den eine Partei braucht, um Abgeordnete ins Parlament schicken zu können. Sie gilt bei Bundestags- und Landtagswahlen und oft bei Kommunalwahlen.",
+   "en": "The five per cent threshold is the minimum share of votes a party needs to send members to parliament. It applies to Bundestag and state elections and often to local elections."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Fünfprozentklausel",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320345/fuenfprozentklausel/"
+   }
+  ]
  },
  {
   "id": "g124",
@@ -5425,11 +5589,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Gewählt werden die Abgeordneten des Bundestages, also des Parlaments für ganz Deutschland. Erst danach wählt der Bundestag die Bundeskanzlerin oder den Bundeskanzler. Die Länderparlamente haben eigene Wahlen.",
-   "en": "The Bundestagswahl elects Germany's national parliament (the Bundestag itself), not the Chancellor or President directly."
+   "de": "Bei der Bundestagswahl wählen die Bürgerinnen und Bürger die Abgeordneten des Bundestages, also das Parlament für ganz Deutschland. Sie findet normalerweise alle vier Jahre statt.",
+   "en": "In the Bundestag election, citizens choose the members of the Bundestag, the parliament for the whole of Germany. It normally takes place every four years."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundestagswahl",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/340122/bundestagswahl/"
+   }
+  ]
  },
  {
   "id": "g125",
@@ -5461,11 +5631,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "In einer Demokratie ist Macht nur auf Zeit vergeben. Durch regelmäßige Wahlen kann die Mehrheit eine Regierung friedlich abwählen und eine andere ins Amt bringen.",
-   "en": "Regular elections enable peaceful change of government based on voter majority will — a core democratic function."
+   "de": "Demokratische Wahlen finden regelmäßig statt. Wenn die Mehrheit mit der Regierung unzufrieden ist, kann sie anders wählen. So ist ein Wechsel der Regierung ohne Gewalt möglich.",
+   "en": "Democratic elections take place regularly. If the majority is unhappy with the government, it can vote differently. This makes a change of government possible without violence."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlen",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321369/wahlen/"
+   }
+  ]
  },
  {
   "id": "g126",
@@ -5497,11 +5673,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Die Gemeinde schickt allen Wahlberechtigten eine Wahlbenachrichtigung per Post. Darauf stehen Wahltag, Uhrzeit und Wahllokal. Mit ihr kann man auch Briefwahl beantragen. Eine Erlaubnis zum Wählen braucht man nicht.",
-   "en": "Eligible voters receive a Wahlbenachrichtigung (voting notification) from their local municipality ahead of elections."
+   "de": "Vor einer Wahl bekommt jede wahlberechtigte Person per Post eine Wahlbenachrichtigung. Darin stehen das Datum und das Wahllokal und der Hinweis auf die Briefwahl. Wer keine bekommt, sollte bei der Gemeinde nachfragen.",
+   "en": "Before an election, every eligible voter receives a polling notification by post. It gives the date and the polling station and mentions postal voting. Anyone who does not receive one should ask their municipality."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlbenachrichtigung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321367/wahlbenachrichtigung/"
+   }
+  ]
  },
  {
   "id": "g127",
@@ -5533,11 +5715,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "In der Weimarer Republik saßen sehr viele Parteien im Reichstag, und stabile Regierungen waren schwer zu bilden. Aus dieser Erfahrung heraus wurde die 5%-Hürde eingeführt: Mit weniger Parteien findet man leichter eine Mehrheit.",
-   "en": "The threshold exists to prevent excessive party fragmentation, which historically made forming stable governments difficult (as in the Weimar Republic)."
+   "de": "Ohne Hürde könnten viele sehr kleine Parteien im Parlament sitzen. Dann wäre es schwer, eine stabile Mehrheit für eine Regierung zu finden. Die 5%-Hürde soll das verhindern.",
+   "en": "Without a threshold, many very small parties could sit in parliament. It would then be hard to find a stable majority for a government. The five per cent threshold is meant to prevent this."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Fünfprozentklausel",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320345/fuenfprozentklausel/"
+   }
+  ]
  },
  {
   "id": "g128",
@@ -5569,11 +5757,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Abgeordnete vertreten das Volk im Parlament, zum Beispiel im Bundestag, im Landtag oder im Europäischen Parlament. Kanzler und Ministerpräsidenten gehören zur Regierung, Botschafter vertreten ein Land im Ausland.",
-   "en": "Elected members of parliament are called Abgeordnete (members/deputies)."
+   "de": "Die vom Volk gewählten Mitglieder eines Parlaments heißen Abgeordnete. Sie vertreten die Bürgerinnen und Bürger für eine bestimmte Zeit, im Bundestag, im Landtag oder im Stadt- oder Gemeinderat.",
+   "en": "The members of a parliament elected by the people are called members (Abgeordnete). They represent citizens for a set period, in the Bundestag, a state parliament or a town or municipal council."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Abgeordnete",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319780/abgeordnete/"
+   }
+  ]
  },
  {
   "id": "g129",
@@ -5605,11 +5799,25 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Direkt vom Volk gewählt wird nur der Bundestag. Er wählt die Kanzlerin oder den Kanzler. Die Landesparlamente wählen die Ministerpräsidenten, und das Staatsoberhaupt wählt die Bundesversammlung.",
-   "en": "Citizens directly elect the Bundestag; the Chancellor, Minister-Presidents, and Federal President are elected indirectly by other bodies."
+   "de": "Das Volk wählt den Bundestag direkt. Den Bundeskanzler wählt dagegen der Bundestag, und den Bundespräsidenten wählt die Bundesversammlung.",
+   "en": "The people elect the Bundestag directly. The Chancellor, by contrast, is elected by the Bundestag, and the Federal President by the Federal Convention."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundestagswahl",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/340122/bundestagswahl/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlen",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321369/wahlen/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 38",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g130",
@@ -5647,11 +5855,21 @@
    }
   },
   "explanation": {
-   "de": "Man hat zwei Stimmen: ein Kreuz links für eine Person (Erststimme) und ein Kreuz rechts für eine Partei (Zweitstimme). Stimmzettel 1 ist so ausgefüllt. Mehr als ein Kreuz in einer Spalte macht diese Stimme ungültig, ebenso zusätzliche Bemerkungen auf dem Zettel.",
-   "en": "You have two votes: one cross on the left for a person (first vote) and one on the right for a party (second vote). Ballot 1 is filled in this way. More than one cross in a column makes that vote invalid, and so do extra comments on the ballot. Leaving one column empty only means that this vote does not count."
+   "de": "Bei der Bundestagswahl hat man zwei Stimmen: eine Erststimme für eine Person und eine Zweitstimme für eine Partei. Gültig ist der Stimmzettel, auf dem man nicht mehr Kreuze macht als erlaubt, also höchstens eines für jede der beiden Stimmen, und der Wille klar erkennbar ist.",
+   "en": "In a Bundestag election you have two votes: a first vote for a person and a second vote for a party. A valid ballot has no more crosses than allowed, meaning at most one for each of the two votes, and shows clearly what the voter wants."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlrecht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321386/wahlrecht/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Zweitstimme",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321509/zweitstimme/"
+   }
+  ]
  },
  {
   "id": "g131",
@@ -5683,11 +5901,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Eine Bürgermeisterin oder ein Bürgermeister leitet die Verwaltung einer Stadt oder Gemeinde und vertritt sie nach außen. In den meisten Ländern wird das Amt direkt von den Einwohnerinnen und Einwohnern gewählt. In großen Städten heißt es oft Oberbürgermeister.",
-   "en": "A Bürgermeister/in is the head of a municipality (Gemeinde) — not a school, bank, or political party."
+   "de": "Die Bürgermeisterin oder der Bürgermeister leitet eine Gemeinde und vertritt sie nach außen. Das Amt wird für eine bestimmte Zeit durch Wahl vergeben.",
+   "en": "The mayor heads a municipality and represents it to the outside world. The office is filled by election for a set period."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bürgermeister/in",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320025/buergermeister-in/"
+   }
+  ]
  },
  {
   "id": "g132",
@@ -5719,11 +5943,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Ein Ehrenamt übernimmt man freiwillig und ohne Lohn, zum Beispiel im Sportverein, bei der Feuerwehr oder in der Flüchtlingshilfe. Millionen Menschen in Deutschland engagieren sich so.",
-   "en": "Ehrenamtliche (voluntary) work means working unpaid in clubs, associations, or charities — a widespread and valued practice in German society."
+   "de": "Ein Ehrenamt ist eine freiwillige Tätigkeit ohne Bezahlung, zum Beispiel in Vereinen, sozialen Diensten oder der Kirche. Manchmal werden Kosten ersetzt.",
+   "en": "An honorary post (Ehrenamt) is voluntary work without pay, for example in clubs, social services or the church. Sometimes expenses are reimbursed."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Ehrenamt",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320174/ehrenamt/"
+   }
+  ]
  },
  {
   "id": "g133",
@@ -5755,11 +5985,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Wer am Wahltag nicht ins Wahllokal gehen kann oder möchte, wählt per Brief. Die Unterlagen beantragt man bei der Gemeinde, einen Grund braucht man nicht. Für andere mitwählen oder am Telefon wählen ist verboten.",
-   "en": "Postal voting (Briefwahl) is a legal and common way to vote in Germany — phone voting, proxy voting by a spouse, and voting under 18 are not allowed."
+   "de": "Bei Bundestags- und Landtagswahlen darf man per Briefwahl wählen. Dafür beantragt man bei der Gemeinde einen Wahlschein. Der Wahlbrief muss vor Schließung der Wahllokale beim Wahlamt sein.",
+   "en": "In Bundestag and state elections you may vote by post. You apply to your municipality for a polling card. The postal ballot must reach the election office before the polls close."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Briefwahl",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319962/briefwahl/"
+   }
+  ]
  },
  {
   "id": "g134",
@@ -5791,11 +6027,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "In einer Bürgerinitiative schließen sich Menschen zusammen, um ein gemeinsames Ziel zu erreichen. Sie sammeln zum Beispiel Unterschriften, informieren die Presse oder sprechen mit dem Stadtrat. Finanzamt und Forstamt sind für Buslinien nicht zuständig.",
-   "en": "Joining or forming a citizens' initiative (Bürgerinitiative) is the recognized, effective way to advocate for local issues like public transit in Germany."
+   "de": "In einer Bürgerinitiative schließen sich Menschen zusammen, um gemeinsam etwas zu erreichen oder zu verhindern, zum Beispiel durch Unterschriften und Aktionen. Jede und jeder kann mitmachen oder selbst eine gründen.",
+   "en": "In a citizens' initiative, people join forces to achieve or prevent something together, for example by collecting signatures and campaigning. Anyone can join or start one."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bürgerinitiative",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320019/buergerinitiative/"
+   }
+  ]
  },
  {
   "id": "g135",
@@ -5827,11 +6069,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Gewerkschaften setzen sich für die Beschäftigten ein: für höhere Löhne, gute Arbeitsbedingungen und kürzere Arbeitszeiten. Die Unternehmen haben eigene Arbeitgeberverbände. Beide Seiten schließen zusammen Tarifverträge ab.",
-   "en": "Trade unions represent employees (workers), negotiating on their behalf with employers — not businesses or the self-employed."
+   "de": "Gewerkschaften vertreten die Arbeitnehmerinnen und Arbeitnehmer. Sie setzen sich für bessere Löhne und Arbeitsbedingungen ein.",
+   "en": "Trade unions represent employees. They campaign for better pay and working conditions."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gewerkschaft",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320421/gewerkschaft/"
+   }
+  ]
  },
  {
   "id": "g136",
@@ -5863,11 +6111,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Das Arbeitsgericht entscheidet Streit zwischen Beschäftigten und Arbeitgebern, zum Beispiel über Kündigung oder Lohn. Streit um Nebenkosten, mit Nachbarn oder nach einem Unfall gehört vor das Amts- oder Landgericht.",
-   "en": "Labor courts (Arbeitsgerichte) handle employment disputes such as unjustified dismissal — not utility bills, neighbor disputes, or traffic accidents."
+   "de": "Die Arbeitsgerichte sind für Streit im Arbeitsrecht zuständig, vor allem zwischen Arbeitnehmern und Arbeitgebern. Wer eine Kündigung für ungerechtfertigt hält, klagt dort.",
+   "en": "The labour courts deal with disputes under employment law, especially between employees and employers. Anyone who considers their dismissal unjustified brings a case there."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Recht A-Z: Arbeitsgerichtsbarkeit",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/323042/arbeitsgerichtsbarkeit/"
+   }
+  ]
  },
  {
   "id": "g137",
@@ -5899,11 +6153,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Für Konflikte in der Arbeitswelt gibt es eigene Gerichte: Arbeitsgericht, Landesarbeitsgericht und Bundesarbeitsgericht. Das Familiengericht ist zum Beispiel für Scheidungen und Sorgerecht zuständig.",
-   "en": "The Arbeitsgericht (labor court) handles workplace and employment-related conflicts specifically."
+   "de": "Für Konflikte in der Arbeitswelt ist das Arbeitsgericht zuständig, zum Beispiel wenn Arbeitnehmer und Arbeitgeber über das Bestehen eines Arbeitsverhältnisses oder über Rechte und Pflichten daraus streiten.",
+   "en": "The labour court is responsible for conflicts at work, for example when employee and employer disagree about whether the employment still exists or about the rights and duties arising from it."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Recht A-Z: Arbeitsgerichtsbarkeit",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/323042/arbeitsgerichtsbarkeit/"
+   }
+  ]
  },
  {
   "id": "g138",
@@ -5935,11 +6195,21 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Mit einer Kündigungsschutzklage prüft das Arbeitsgericht, ob die Kündigung rechtmäßig ist. Wichtig ist die Frist: Die Klage muss innerhalb von drei Wochen nach Erhalt der schriftlichen Kündigung beim Arbeitsgericht sein.",
-   "en": "The correct legal remedy is a Kündigungsschutzklage (wrongful dismissal lawsuit) filed at the labor court — not a police report or debt claim."
+   "de": "Gegen eine Kündigung, die man für unrechtmäßig hält, kann man beim Arbeitsgericht eine Kündigungsschutzklage erheben. Wichtig ist die Frist: Die Klage muss innerhalb von drei Wochen nach Zugang der schriftlichen Kündigung eingehen (§ 4 Kündigungsschutzgesetz).",
+   "en": "If you believe a dismissal is unlawful, you can file an action for protection against dismissal with the labour court. The deadline matters: it must be filed within three weeks of receiving the written notice (section 4 of the Protection Against Dismissal Act)."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, gesetze-im-internet.de",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Recht A-Z: Kündigungsschutzgesetz (KSchG)",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/323675/kuendigungsschutzgesetz-kschg/"
+   },
+   {
+    "name": "gesetze-im-internet.de: § 4 KSchG",
+    "url": "https://www.gesetze-im-internet.de/kschg/__4.html"
+   }
+  ]
  },
  {
   "id": "g139",
@@ -5971,11 +6241,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Bei einer Straftat erhebt die Staatsanwaltschaft Anklage, und das Gericht entscheidet im Prozess. Religion und Meinung sind durch das Grundgesetz geschützt. Falschparken ist nur eine Ordnungswidrigkeit.",
-   "en": "A criminal trial occurs when someone commits and is charged with a crime — not for religious conversion, differing political opinions, or parking violations."
+   "de": "Wenn jemand einer Straftat verdächtigt wird, ermittelt die Staatsanwaltschaft mit der Polizei. Meint sie, die Tat nachweisen zu können, erhebt sie Anklage. Dann kommt es zum Prozess vor Gericht.",
+   "en": "If someone is suspected of a crime, the public prosecutor's office investigates with the police. If it believes it can prove the offence, it brings charges. A trial in court then follows."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Recht A-Z: Ablauf des Strafverfahrens",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/322967/ablauf-des-strafverfahrens/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Staatsanwaltschaft / Staatsanwalt / Staatsanwältin",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321163/staatsanwaltschaft-staatsanwalt-staatsanwaeltin/"
+   }
+  ]
  },
  {
   "id": "g140",
@@ -6007,11 +6287,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Schöffinnen und Schöffen sind Bürger ohne juristische Ausbildung, die ehrenamtlich an Strafprozessen mitwirken. Ihre Stimme zählt genauso viel wie die der Berufsrichter. Das Verteidigen übernimmt die Rechtsanwältin oder der Rechtsanwalt.",
-   "en": "A Schöffe/in (lay judge) is a citizen volunteer who sits alongside professional judges and votes on guilt and sentencing — not a legal advisor or defense attorney."
+   "de": "Schöffinnen und Schöffen sind ehrenamtliche Richter in Strafprozessen. Sie brauchen kein Jurastudium und entscheiden gemeinsam mit den Berufsrichtern über Schuld und Strafe.",
+   "en": "Lay judges (Schöffen) are honorary judges in criminal trials. They need no law degree and decide on guilt and punishment together with the professional judges."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Schöffe/ Schöffin",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321110/schoeffe-schoeffin/"
+   }
+  ]
  },
  {
   "id": "g141",
@@ -6043,11 +6329,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Eine Rechtsanwältin oder ein Rechtsanwalt steht auf der Seite der Mandantin oder des Mandanten. Richterinnen und Richter sind neutral und entscheiden, die Staatsanwaltschaft erhebt Anklage. Wer wenig Geld hat, kann Beratungshilfe beantragen.",
-   "en": "A Rechtsanwalt/in (lawyer) advises clients and represents them legally — judges, lay judges, and prosecutors have different, impartial roles in court."
+   "de": "Rechtsanwältinnen und Rechtsanwälte haben Rechtswissenschaft studiert. Sie beraten Menschen in Rechtsfragen und vertreten sie vor Gericht.",
+   "en": "Lawyers have studied law. They advise people on legal questions and represent them in court."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Rechtsanwalt / Rechtsanwältin",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321012/rechtsanwalt-rechtsanwaeltin/"
+   }
+  ]
  },
  {
   "id": "g142",
@@ -6079,11 +6371,25 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Richterinnen und Richter sind unabhängig und nur dem Gesetz unterworfen (Artikel 97 Grundgesetz). Sie hören beide Seiten an und sprechen das Urteil. Gesetze ändern darf nur das Parlament.",
-   "en": "A judge's main role is to work at a court and deliver rulings/verdicts — not to represent citizens, change laws, or act as a youth caseworker."
+   "de": "Richterinnen und Richter arbeiten an Gerichten. Sie hören alle Beteiligten an und fällen ein Urteil. Dabei sind sie unabhängig und nur dem Gesetz unterworfen (Artikel 97 Grundgesetz).",
+   "en": "Judges work at courts. They hear everyone involved and deliver a judgment. In doing so they are independent and subject only to the law (Article 97 of the Basic Law)."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gericht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320390/gericht/"
+   },
+   {
+    "name": "bpb, Recht A-Z: Richter",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/323961/richter/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 97",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g143",
@@ -6115,11 +6421,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Judikative ist das Fremdwort für die rechtsprechende Gewalt, also die Gerichte. Zur Exekutive gehören Regierung, Verwaltung und Polizei, zur Legislative die Parlamente. Eine „Operative“ gibt es nicht.",
-   "en": "Judges belong to the Judikative (judiciary), the third branch of state power alongside the executive and legislature."
+   "de": "Richterinnen und Richter gehören zur Judikative, also zur Rechtsprechung. Sie ist eine der drei Staatsgewalten neben der Legislative (Gesetzgebung) und der Exekutive (ausführende Gewalt).",
+   "en": "Judges belong to the judiciary, the power that administers justice. It is one of the three branches of state power, alongside the legislature (making laws) and the executive (carrying them out)."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gewaltenteilung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320410/gewaltenteilung/"
+   }
+  ]
  },
  {
   "id": "g144",
@@ -6151,11 +6463,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "„Rechtsprechende Gewalt“ ist der deutsche Ausdruck für Judikative. Die vollziehende Gewalt ist die Exekutive, die gesetzgebende die Legislative. Eine „planende Gewalt“ gibt es nicht.",
-   "en": "Judges belong to the rechtsprechende Gewalt (judicial power) — the power to interpret and apply the law."
+   "de": "Artikel 92 des Grundgesetzes sagt: Die rechtsprechende Gewalt ist den Richtern anvertraut. Richterinnen und Richter gehören also zur rechtsprechenden Gewalt.",
+   "en": "Article 92 of the Basic Law says that judicial power is vested in the judges. So judges belong to the judicial branch."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gewaltenteilung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320410/gewaltenteilung/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 92",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g145",
@@ -6187,11 +6509,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Die Gewaltenteilung verhindert, dass eine Stelle zu viel Macht bekommt. Richterinnen und Richter arbeiten für die Judikative und sind von Regierung und Parlament unabhängig. Die Presse ist keine Staatsgewalt.",
-   "en": "Judges belong to the Judikative (judiciary), the branch of state power responsible for interpreting and applying the law — distinct from the executive, legislature, or the press, which is not a branch of state power at all."
+   "de": "Die Staatsgewalt ist in Legislative, Exekutive und Judikative geteilt. Richterinnen und Richter arbeiten für die Judikative. Die Teilung verhindert, dass eine Stelle zu viel Macht hat.",
+   "en": "State power is divided into the legislature, the executive and the judiciary. Judges work for the judiciary. The division stops any one body from having too much power."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gewaltenteilung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320410/gewaltenteilung/"
+   }
+  ]
  },
  {
   "id": "g146",
@@ -6223,11 +6551,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Ein Prozess ist ein Gerichtsverfahren, zum Beispiel ein Strafprozess oder ein Zivilprozess. Ein Protokoll ist der schriftliche Bericht darüber, und „Prozedur“ bezeichnet allgemein einen Ablauf.",
-   "en": "A court proceeding is called a Prozess (trial/legal proceeding) in German."
+   "de": "Ein Verfahren vor einem Gericht nennt man Prozess. Geleitet und entschieden wird es von Richterinnen und Richtern, und es läuft nach festen Regeln ab.",
+   "en": "Proceedings before a court are called a trial or lawsuit (Prozess). Judges lead and decide them, and they follow fixed rules."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Recht A-Z: Gericht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/323448/gericht/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gericht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320390/gericht/"
+   }
+  ]
  },
  {
   "id": "g147",
@@ -6259,11 +6597,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "„Recht sprechen“ heißt: im Gericht auf Grundlage der Gesetze entscheiden. Regieren ist Aufgabe der Regierung, Gesetze erlässt das Parlament. So sind die Gewalten getrennt.",
-   "en": "A judge's work is Recht sprechen — delivering rulings/administering justice, not governing or legislating."
+   "de": "Richterinnen und Richter \"sprechen Recht\": Sie entscheiden Streitfälle nach den Gesetzen und sind dabei unabhängig. So muss niemand selbst für sein Recht zur Gewalt greifen.",
+   "en": "Judges \"administer justice\": they decide disputes according to the law and are independent in doing so. This means nobody has to take the law into their own hands."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Rechtsprechung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321016/rechtsprechung/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 92",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g148",
@@ -6295,11 +6643,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Die Polizei sorgt für Sicherheit, verhindert Straftaten und klärt sie auf. Sie ist überwiegend Sache der Länder; der Notruf ist 110. Für die Verteidigung ist die Bundeswehr zuständig, Gesetze beschließt das Parlament.",
-   "en": "Policing law compliance is the police's core task — defending the country is the military's job, and passing laws is parliament's."
+   "de": "Die Polizei sorgt für öffentliche Sicherheit und Ordnung. Sie wehrt Gefahren ab, schützt die Menschen und achtet darauf, dass die Gesetze eingehalten werden. Urteile sprechen nur die Gerichte.",
+   "en": "The police maintain public safety and order. They avert dangers, protect people and make sure the laws are obeyed. Only courts deliver judgments."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Polizei",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320953/polizei/"
+   }
+  ]
  },
  {
   "id": "g149",
@@ -6331,11 +6685,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Antisemitismus ist Hass auf Jüdinnen und Juden. Wer den Holocaust leugnet, verhöhnt die etwa sechs Millionen ermordeten Juden und begeht in Deutschland eine Straftat. Sachliche Kritik an der israelischen Regierung ist nicht automatisch antisemitisch.",
-   "en": "Denying the Holocaust is a clear example of antisemitic behavior and is a criminal offense in Germany. Important distinctions: visiting Jewish festivals, criticizing Israeli government policies, and playing sports with or against Jewish people are all normal, acceptable activities. Criticism of Israeli government policy is NOT antisemitism. However, denying the systematic murder of 6 million Jews is both antisemitic and illegal."
+   "de": "Antisemitismus ist Feindschaft gegen Jüdinnen und Juden. Den Holocaust zu leugnen, also den vom deutschen Staat geplanten und durchgeführten Mord an Millionen Juden, ist antisemitisch und in Deutschland strafbar.",
+   "en": "Antisemitism is hostility towards Jewish people. Denying the Holocaust, the murder of millions of Jews planned and carried out by the German state, is antisemitic and a criminal offence in Germany."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Antisemitismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319828/antisemitismus/"
+   }
+  ]
  },
  {
   "id": "g150",
@@ -6367,11 +6727,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Schöffinnen und Schöffen werden für fünf Jahre gewählt und brauchen kein Jurastudium. Sie sollen die Sicht der Bevölkerung in das Gericht einbringen. Voraussetzung ist die deutsche Staatsangehörigkeit.",
-   "en": "A Gerichtsschöffe/in is a volunteer, honorary lay judge — no law degree is required, unlike professional judges."
+   "de": "Eine Schöffin oder ein Schöffe ist eine ehrenamtliche Richterin oder ein ehrenamtlicher Richter. Man wird für fünf Jahre gewählt, muss Deutsche oder Deutscher und zwischen 25 und 70 Jahre alt sein und braucht keine juristische Ausbildung.",
+   "en": "A Schöffe is an honorary (lay) judge. They are elected for five years, must be German and between 25 and 70 years old, and need no legal training."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Schöffe/ Schöffin",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321110/schoeffe-schoeffin/"
+   }
+  ]
  },
  {
   "id": "g151",
@@ -6403,11 +6769,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Die DDR baute die Mauer ab dem 13. August 1961, weil Millionen Menschen in den Westen geflohen waren. Die DDR nannte sie „antifaschistischer Schutzwall“, tatsächlich sollte sie die eigene Bevölkerung an der Flucht hindern.",
-   "en": "The GDR (East Germany) built the Berlin Wall in 1961 to stop mass emigration to the West."
+   "de": "Die DDR baute die Berliner Mauer. In der Nacht zum 13. August 1961 begannen DDR-Grenzpolizisten, West-Berlin abzuriegeln. So sollte verhindert werden, dass immer mehr Menschen in den Westen fliehen.",
+   "en": "The GDR built the Berlin Wall. In the night before 13 August 1961, GDR border police began sealing off West Berlin. The aim was to stop more and more people fleeing to the West."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Berliner Mauer",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319931/berliner-mauer/"
+   }
+  ]
  },
  {
   "id": "g152",
@@ -6439,11 +6811,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Am 30. Januar 1933 wurde Hitler Reichskanzler. Die Diktatur der Nationalsozialisten endete mit der deutschen Niederlage im Mai 1945. In dieser Zeit begannen sie den Zweiten Weltkrieg und ermordeten etwa sechs Millionen Juden.",
-   "en": "The Nazi regime held power from 1933 (Hitler's appointment as Chancellor) to 1945 (Germany's defeat in WWII)."
+   "de": "Die Nationalsozialisten errichteten 1933 eine Diktatur mit Adolf Hitler an der Spitze. Ihre Herrschaft endete 1945 mit der Niederlage im Zweiten Weltkrieg.",
+   "en": "The Nazis set up a dictatorship in 1933 with Adolf Hitler at its head. Their rule ended in 1945 with defeat in the Second World War."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Nationalsozialismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320841/nationalsozialismus/"
+   }
+  ]
  },
  {
   "id": "g153",
@@ -6475,11 +6853,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Am 8. Mai 1945 trat die bedingungslose Kapitulation der Wehrmacht in Kraft. Der Tag gilt als Tag der Befreiung vom Nationalsozialismus. Hitler hatte sich schon am 30. April das Leben genommen, die Mauer wurde erst 1961 gebaut.",
-   "en": "May 8, 1945 marks Germany's unconditional surrender, ending World War II in Europe."
+   "de": "Am 8. Mai 1945 endete der Zweite Weltkrieg in Europa: Deutschland kapitulierte. In Asien dauerte der Krieg noch bis Anfang September 1945.",
+   "en": "On 8 May 1945 the Second World War ended in Europe: Germany surrendered. In Asia the war continued until early September 1945."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Zweiter Weltkrieg",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321505/zweiter-weltkrieg/"
+   }
+  ]
  },
  {
   "id": "g154",
@@ -6511,11 +6895,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "In Europa endete der Krieg am 8. Mai 1945, in Asien mit der Kapitulation Japans am 2. September 1945. Begonnen hatte er am 1. September 1939 mit dem deutschen Überfall auf Polen.",
-   "en": "In Europe the war ended on 8 May 1945, in Asia with Japan's surrender on 2 September 1945. It had begun on 1 September 1939 with the German invasion of Poland."
+   "de": "Der Zweite Weltkrieg endete 1945, in Europa am 8. Mai und in Asien Anfang September. Mehr als 60 Millionen Menschen wurden in diesem Krieg getötet.",
+   "en": "The Second World War ended in 1945, in Europe on 8 May and in Asia in early September. More than 60 million people were killed in this war."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Zweiter Weltkrieg",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321505/zweiter-weltkrieg/"
+   }
+  ]
  },
  {
   "id": "g155",
@@ -6547,11 +6937,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Am 30. Januar 1933 wurde Hitler Reichskanzler. Die Diktatur der Nationalsozialisten endete mit der deutschen Niederlage im Mai 1945. In dieser Zeit begannen sie den Zweiten Weltkrieg und ermordeten etwa sechs Millionen Juden.",
-   "en": "The Nazi regime governed Germany from 1933 to 1945."
+   "de": "Die Nationalsozialisten waren von 1933 bis 1945 an der Macht. In dieser Zeit gab es nur noch eine Partei, die NSDAP, und Hitler regierte als Diktator.",
+   "en": "The Nazis held power from 1933 to 1945. During this time there was only one party, the NSDAP, and Hitler ruled as a dictator."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Nationalsozialismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320841/nationalsozialismus/"
+   }
+  ]
  },
  {
   "id": "g156",
@@ -6583,11 +6979,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Reichspräsident Paul von Hindenburg ernannte Hitler am 30. Januar 1933 zum Reichskanzler. Innerhalb weniger Monate schafften die Nationalsozialisten die Demokratie ab. 1923 war Hitler noch mit einem Putsch in München gescheitert.",
-   "en": "Hitler became Reich Chancellor in 1933, appointed by President Hindenburg."
+   "de": "Adolf Hitler wurde 1933 Reichskanzler. Die Nationalsozialisten errichteten noch im selben Jahr eine Diktatur.",
+   "en": "Adolf Hitler became Chancellor of the Reich in 1933. The Nazis set up a dictatorship that same year."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Nationalsozialismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320841/nationalsozialismus/"
+   }
+  ]
  },
  {
   "id": "g157",
@@ -6619,11 +7021,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Mit dem Ermächtigungsgesetz vom März 1933 konnte Hitlers Regierung ohne Parlament Gesetze erlassen. Andere Parteien und die Gewerkschaften wurden verboten, Gegner verhaftet. Es gab keine freien Wahlen und keine Gewaltenteilung mehr.",
-   "en": "The Nazis established a dictatorship, abolishing democratic institutions and civil liberties."
+   "de": "1933 errichteten die Nationalsozialisten eine Diktatur. Parteien, Verbände und Medien wurden \"gleichgeschaltet\", also auf die Ziele der NSDAP ausgerichtet oder aufgelöst.",
+   "en": "In 1933 the Nazis established a dictatorship. Parties, associations and the media were \"brought into line\" (Gleichschaltung): forced to follow the NSDAP's aims or dissolved."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Nationalsozialismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320841/nationalsozialismus/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gleichschaltung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320425/gleichschaltung/"
+   }
+  ]
  },
  {
   "id": "g158",
@@ -6655,11 +7067,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "„Drittes Reich“ ist eine andere Bezeichnung für Deutschland unter den Nationalsozialisten von 1933 bis 1945. Hitler hatte als „Führer“ die gesamte Macht. Grundrechte und freie Wahlen gab es nicht.",
-   "en": "The \"Third Reich\" (Nazi Germany, 1933-1945) was a dictatorship under Hitler."
+   "de": "\"Drittes Reich\" ist eine Bezeichnung für die Zeit der nationalsozialistischen Herrschaft von 1933 bis 1945. Es war eine Diktatur mit nur einer Partei und einem \"Führer\".",
+   "en": "\"Third Reich\" is a name for the period of Nazi rule from 1933 to 1945. It was a dictatorship with a single party and one \"Führer\" (leader)."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Nationalsozialismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320841/nationalsozialismus/"
+   }
+  ]
  },
  {
   "id": "g159",
@@ -6691,11 +7109,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Nach 1933 war nur noch die NSDAP erlaubt, eine echte Wahl gab es also nicht. Zensur, willkürliche Verhaftungen und die Verfolgung der Juden gehörten dagegen zum Alltag der Diktatur. Achtung: Gefragt ist, was es nicht gab.",
-   "en": "Free elections did NOT exist under Nazi rule — censorship, arbitrary arrests, and persecution were widespread instead."
+   "de": "Im Nationalsozialismus gab es keine freien Wahlen. Es gab nur noch die NSDAP, andere Parteien waren ausgeschaltet, und die Medien mussten den Vorgaben der Nationalsozialisten folgen.",
+   "en": "Under National Socialism there were no free elections. Only the NSDAP remained, other parties had been eliminated, and the media had to follow Nazi instructions."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Nationalsozialismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320841/nationalsozialismus/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gleichschaltung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320425/gleichschaltung/"
+   }
+  ]
  },
  {
   "id": "g160",
@@ -6727,11 +7155,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Der Zweite Weltkrieg begann am 1. September 1939 mit dem deutschen Überfall auf Polen und endete 1945. Mehr als 55 Millionen Menschen starben. Der Erste Weltkrieg dauerte von 1914 bis 1918.",
-   "en": "The Second World War began on 1 September 1939 with the German invasion of Poland and ended in 1945. More than 55 million people died. The First World War lasted from 1914 to 1918."
+   "de": "Der Zweite Weltkrieg dauerte von 1939 bis 1945. Er begann am 1. September 1939 mit dem deutschen Überfall auf Polen. Der Erste Weltkrieg war früher, von 1914 bis 1918.",
+   "en": "The Second World War lasted from 1939 to 1945. It began on 1 September 1939 with the German invasion of Poland. The First World War was earlier, from 1914 to 1918."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Zweiter Weltkrieg",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321505/zweiter-weltkrieg/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Erster Weltkrieg",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320235/erster-weltkrieg/"
+   }
+  ]
  },
  {
   "id": "g161",
@@ -6763,11 +7201,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Rassismus war im NS-Staat Gesetz. Die Nürnberger Gesetze von 1935 nahmen Juden ihre Bürgerrechte. Auch Sinti und Roma, Menschen mit Behinderung und andere wurden verfolgt und ermordet.",
-   "en": "State racism was a defining feature of the Nazi regime, underpinning its persecution policies — the opposite of free speech, religious freedom, or democracy."
+   "de": "Der NS-Staat betrieb eine Politik des staatlichen Rassismus. Rassismus behauptet, manche Menschen seien mehr wert als andere, obwohl es bei Menschen keine Rassen gibt. Die Nationalsozialisten verfolgten antisemitische und fremdenfeindliche Ziele.",
+   "en": "The Nazi state pursued a policy of state racism. Racism claims that some people are worth more than others, although there are no races among humans. The Nazis pursued antisemitic and xenophobic aims."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Nationalsozialismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320841/nationalsozialismus/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Rassismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320996/rassismus/"
+   }
+  ]
  },
  {
   "id": "g162",
@@ -6799,11 +7247,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Der Offizier Stauffenberg stellte am 20. Juli 1944 eine Bombe in Hitlers Hauptquartier „Wolfsschanze“. Hitler überlebte, Stauffenberg wurde noch in derselben Nacht erschossen. Er ist ein Symbol des deutschen Widerstands.",
-   "en": "Stauffenberg led the failed July 20, 1944 assassination attempt on Hitler, a key act of German resistance to Nazism."
+   "de": "Claus Schenk Graf von Stauffenberg versuchte am 20. Juli 1944, Hitler mit einer Bombe zu töten. Er stellte sie in Hitlers Hauptquartier \"Wolfsschanze\" ab. Der Umsturzversuch scheiterte, gilt aber als eine der bedeutendsten Aktionen des Widerstands.",
+   "en": "On 20 July 1944 Claus Schenk Graf von Stauffenberg tried to kill Hitler with a bomb. He left it in Hitler's headquarters, the \"Wolf's Lair\". The attempted coup failed, but it is regarded as one of the most important acts of resistance."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Widerstand / Widerstandsrecht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321440/widerstand-widerstandsrecht/"
+   },
+   {
+    "name": "bpb: 20. Juli 1944: Attentat auf Adolf Hitler",
+    "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/141288/20-juli-1944-attentat-auf-adolf-hitler/"
+   }
+  ]
  },
  {
   "id": "g163",
@@ -6835,11 +7293,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "In der Nacht vom 9. auf den 10. November 1938 zerstörten Nationalsozialisten im ganzen Land Synagogen und jüdische Geschäfte. Etwa 30.000 jüdische Männer wurden in Konzentrationslager gebracht. Man spricht von den Novemberpogromen.",
-   "en": "The Nazis destroyed synagogues and Jewish businesses across Germany in 1938, during the November Pogrom (Kristallnacht) on November 9, 1938."
+   "de": "1938 zerstörten die Nationalsozialisten in der Pogromnacht Synagogen und jüdische Geschäfte. Ein Pogrom ist eine gewalttätige Verfolgung, die sich gegen eine Minderheit richtet.",
+   "en": "In 1938, on the night of the pogrom, the Nazis destroyed synagogues and Jewish shops. A pogrom is violent persecution aimed at a minority."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Pogrom/Reichspogromnacht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320945/pogrom-reichspogromnacht/"
+   }
+  ]
  },
  {
   "id": "g164",
@@ -6871,11 +7335,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Die Gewalt war von der NS-Führung organisiert. Hunderte Menschen starben, über tausend Synagogen brannten. Der 9. November ist auch der Tag, an dem 1918 die Republik ausgerufen wurde und 1989 die Mauer fiel.",
-   "en": "November 9, 1938 was the November Pogrom (\"Kristallnacht\"), when Nazis and supporters destroyed Jewish synagogues and businesses across Germany."
+   "de": "In der Nacht um den 9. November 1938 zerstörten Nationalsozialisten und ihre Anhänger Synagogen und jüdische Geschäfte. Sie wird Reichspogromnacht genannt. Jüdinnen und Juden wurden Opfer offener Gewalt.",
+   "en": "Around the night of 9 November 1938, Nazis and their supporters destroyed synagogues and Jewish shops. It is known as the Reich Pogrom Night. Jewish people became victims of open violence."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Pogrom/Reichspogromnacht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320945/pogrom-reichspogromnacht/"
+   }
+  ]
  },
  {
   "id": "g165",
@@ -6907,11 +7377,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Konrad Adenauer (CDU) war von 1949 bis 1963 Bundeskanzler. Er setzte sich für die Bindung an den Westen und die Versöhnung mit Frankreich ein. Auf ihn folgten Ludwig Erhard, Kurt Georg Kiesinger, Willy Brandt und Helmut Schmidt.",
-   "en": "Konrad Adenauer was the first Federal Chancellor of West Germany, serving from 1949 to 1963."
+   "de": "Konrad Adenauer (CDU) war von 1949 bis 1963 der erste Bundeskanzler. Er band die Bundesrepublik eng an den Westen und trieb die europäische Einigung voran.",
+   "en": "Konrad Adenauer (CDU) was the first Federal Chancellor, from 1949 to 1963. He tied the Federal Republic closely to the West and drove European unification forward."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb: Adenauer, Konrad",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-europalexikon/176660/adenauer-konrad/"
+   }
+  ]
  },
  {
   "id": "g166",
@@ -6943,11 +7419,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Ab September 1989 demonstrierten montags in Leipzig und anderen Städten der DDR immer mehr Menschen friedlich für Freiheit und Demokratie. Mit „Wir sind das Volk“ sagten sie: Die Macht gehört uns und nicht der SED.",
-   "en": "The 1989 Monday demonstrations (Montagsdemonstrationen) in the GDR, especially in Leipzig, were key to the Peaceful Revolution that led to the Wall's fall."
+   "de": "1989 gingen in Leipzig und anderen Städten der DDR viele Menschen montags auf die Straße. Sie forderten mehr Freiheit und riefen \"Wir sind das Volk\". Ihr friedlicher Protest führte zum Ende der DDR.",
+   "en": "In 1989 many people in Leipzig and other GDR cities took to the streets on Mondays. They demanded more freedom and chanted \"We are the people\". Their peaceful protest led to the end of the GDR."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Friedliche Revolution",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320340/friedliche-revolution/"
+   }
+  ]
  },
  {
   "id": "g167",
@@ -6979,11 +7461,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Die vier Siegermächte teilten Deutschland 1945 in vier Besatzungszonen und Berlin in vier Sektoren. Italien und Japan waren im Krieg Verbündete Deutschlands, Spanien, Portugal und Schweden waren neutral.",
-   "en": "The four Allied occupying powers were the USA, Soviet Union, Great Britain, and France, each administering a zone of postwar Germany."
+   "de": "Nach dem Zweiten Weltkrieg waren die USA, die Sowjetunion, Großbritannien und Frankreich die Siegermächte. Jede kontrollierte einen Teil Deutschlands, die Besatzungszonen.",
+   "en": "After the Second World War the USA, the Soviet Union, Great Britain and France were the victorious powers. Each controlled a part of Germany, the occupation zones."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Alliierte",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319805/alliierte/"
+   }
+  ]
  },
  {
   "id": "g168",
@@ -7015,11 +7503,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Japan kämpfte im Zweiten Weltkrieg auf der Seite Deutschlands. Besatzungsmächte waren die USA, die Sowjetunion, Großbritannien und Frankreich.",
-   "en": "Japan was not one of the four occupying powers in Germany — it was itself occupied separately after WWII."
+   "de": "Japan war keine Besatzungsmacht. Es war im Krieg mit Deutschland verbündet. Besatzungsmächte waren die USA, die Sowjetunion, Großbritannien und Frankreich.",
+   "en": "Japan was not an occupying power. It was Germany's ally in the war. The occupying powers were the USA, the Soviet Union, Great Britain and France."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Alliierte",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319805/alliierte/"
+   }
+  ]
  },
  {
   "id": "g169",
@@ -7051,11 +7545,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Am 23. Mai 1949 wurde das Grundgesetz verkündet, damit entstand die Bundesrepublik aus den drei westlichen Besatzungszonen. Im Oktober desselben Jahres wurde in der sowjetischen Zone die DDR gegründet.",
-   "en": "The Federal Republic of Germany (West Germany) was founded in 1949."
+   "de": "Die Bundesrepublik Deutschland wurde 1949 gegründet. Als Gründungstag gilt der 23. Mai 1949, an dem das Grundgesetz verkündet wurde.",
+   "en": "The Federal Republic of Germany was founded in 1949. Its founding day is considered to be 23 May 1949, when the Basic Law was proclaimed."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesrepublik Deutschland",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319992/bundesrepublik-deutschland/"
+   }
+  ]
  },
  {
   "id": "g170",
@@ -7087,11 +7587,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "1933 wurden alle Parteien außer der NSDAP verboten oder aufgelöst. Freie Entfaltung, Pressefreiheit und Schutz der Menschenwürde gab es in der Diktatur nicht. Heute garantiert sie das Grundgesetz.",
-   "en": "The Nazi regime banned all political parties except the NSDAP — the opposite of personal freedoms, press freedom, or human dignity protections."
+   "de": "Im Nationalsozialismus waren Parteien verboten; es gab nur noch die NSDAP. Verbände, Vereine und Medien wurden auf die Ziele der Nationalsozialisten ausgerichtet oder aufgelöst.",
+   "en": "Under National Socialism parties were banned; only the NSDAP remained. Associations, clubs and the media were forced into line with Nazi aims or dissolved."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Nationalsozialismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320841/nationalsozialismus/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gleichschaltung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320425/gleichschaltung/"
+   }
+  ]
  },
  {
   "id": "g171",
@@ -7123,11 +7633,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Firmen und Kunden entscheiden frei, der Staat greift aber ein, wo es sozial nötig ist: mit Sozialversicherung, Kündigungsschutz, Mindestlohn oder Wettbewerbsregeln. Als Vater dieser Ordnung gilt Ludwig Erhard.",
-   "en": "The social market economy combines free-market principles with state-provided social welfare, balancing efficiency and social equity."
+   "de": "In der Sozialen Marktwirtschaft gibt es freien Wettbewerb mit Angebot und Nachfrage. Der Staat greift aber ein, um große soziale Ungerechtigkeiten zu verhindern, zum Beispiel durch Kündigungsschutz.",
+   "en": "In a social market economy there is free competition with supply and demand. However, the state steps in to prevent major social injustice, for example through protection against dismissal."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Soziale Marktwirtschaft",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321138/soziale-marktwirtschaft/"
+   }
+  ]
  },
  {
   "id": "g172",
@@ -7159,11 +7675,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Die DDR entstand am 7. Oktober 1949 in der sowjetischen Besatzungszone im Osten. Aus der amerikanischen, britischen und französischen Zone war kurz vorher die Bundesrepublik geworden.",
-   "en": "The GDR (East Germany) was founded in the Soviet occupation zone in 1949."
+   "de": "Die DDR wurde 1949 in der sowjetischen Besatzungszone gegründet. Das war der östliche Teil Deutschlands, der unter dem Einfluss der Sowjetunion stand.",
+   "en": "The GDR was founded in 1949 in the Soviet occupation zone. This was the eastern part of Germany, under the influence of the Soviet Union."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320048/ddr/"
+   }
+  ]
  },
  {
   "id": "g173",
@@ -7195,11 +7717,21 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Die Bundesrepublik gründete 1957 mit fünf anderen Staaten die Europäische Wirtschaftsgemeinschaft, aus der 1993 die EU entstand. Der NATO trat sie erst 1955 bei, den Vereinten Nationen 1973. Im Warschauer Pakt war die DDR.",
-   "en": "West Germany was a founding member of the European Economic Community, predecessor of the EU — not NATO's founding roster (joined 1955), the UN (joined 1973), or the Warsaw Pact (an Eastern Bloc alliance)."
+   "de": "Deutschland gehört zu den Gründern der europäischen Einigung: 1957 gründete es mit fünf anderen Staaten die Europäische Wirtschaftsgemeinschaft. 1993 war es eines der zwölf Gründungsländer der Europäischen Union.",
+   "en": "Germany is one of the founders of European integration: in 1957 it set up the European Economic Community with five other countries. In 1993 it was one of the twelve founding states of the European Union."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb: Europäische Wirtschaftsgemeinschaft (EWG)",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-europalexikon/176910/europaeische-wirtschaftsgemeinschaft-ewg/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: EU: Europäische Union",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320152/eu-europaeische-union/"
+   }
+  ]
  },
  {
   "id": "g174",
@@ -7231,11 +7763,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Die DDR wurde am 7. Oktober 1949 gegründet, wenige Monate nach der Bundesrepublik. 1953 gab es dort den Volksaufstand. Mit der Wiedervereinigung am 3. Oktober 1990 endete die DDR.",
-   "en": "The GDR (East Germany) was founded in 1949, the same year as West Germany."
+   "de": "Die DDR wurde 1949 gegründet, im selben Jahr wie die Bundesrepublik. Sie bestand bis 1990.",
+   "en": "The GDR was founded in 1949, the same year as the Federal Republic. It existed until 1990."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320048/ddr/"
+   }
+  ]
  },
  {
   "id": "g175",
@@ -7267,11 +7805,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Es gab eine amerikanische, eine britische, eine französische und eine sowjetische Zone. Aus den drei westlichen Zonen entstand die Bundesrepublik, aus der sowjetischen die DDR.",
-   "en": "There were 4 occupation zones, administered by the USA, Soviet Union, Great Britain, and France."
+   "de": "Deutschland war nach dem Zweiten Weltkrieg in vier Besatzungszonen geteilt: die amerikanische, britische, französische und sowjetische.",
+   "en": "After the Second World War Germany was divided into four occupation zones: American, British, French and Soviet."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Alliierte",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319805/alliierte/"
+   }
+  ]
  },
  {
   "id": "g176",
@@ -7309,11 +7853,21 @@
    }
   },
   "explanation": {
-   "de": "So kann man es sich merken: Großbritannien im Nordwesten, die Sowjetunion im Osten, die USA im Süden und Frankreich im Südwesten an der Grenze zu Frankreich.",
-   "en": "After WWII, Germany was divided into four occupation zones: British (northwest), Soviet (east), American (south), and French (southwest) — matching the numbered zones on the map as 1=Great Britain, 2=Soviet Union, 3=USA, 4=France."
+   "de": "Die britische Zone lag im Nordwesten, die sowjetische im Osten, die amerikanische im Süden und die französische im Südwesten. Deshalb ist die Zuordnung 1 = Großbritannien, 2 = Sowjetunion, 3 = USA, 4 = Frankreich.",
+   "en": "The British zone was in the north-west, the Soviet zone in the east, the American zone in the south and the French zone in the south-west. That gives 1 = Great Britain, 2 = Soviet Union, 3 = USA, 4 = France."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Alliierte",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319805/alliierte/"
+   },
+   {
+    "name": "bpb: Errichtung der Besatzungsherrschaft",
+    "url": "https://www.bpb.de/themen/nationalsozialismus-zweiter-weltkrieg/dossier-nationalsozialismus/39600/errichtung-der-besatzungsherrschaft/"
+   }
+  ]
  },
  {
   "id": "g177",
@@ -7345,11 +7899,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Berlin lag mitten in der sowjetischen Zone, wurde aber von allen vier Mächten gemeinsam verwaltet. Der sowjetische Sektor wurde Ost-Berlin, die drei westlichen Sektoren wurden West-Berlin.",
-   "en": "Berlin, though located within the Soviet zone, was itself divided into four Allied sectors."
+   "de": "Berlin wurde nach dem Krieg in vier Sektoren geteilt, einen für jede Siegermacht. Aus den drei westlichen Sektoren wurde West-Berlin, der sowjetische Sektor war Ost-Berlin.",
+   "en": "After the war Berlin was divided into four sectors, one for each victorious power. The three western sectors became West Berlin, and the Soviet sector was East Berlin."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Berlin",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319926/berlin/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Alliierte",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319805/alliierte/"
+   }
+  ]
  },
  {
   "id": "g178",
@@ -7381,11 +7945,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Die Sowjetunion sperrte nach der Währungsreform im Westen alle Straßen, Schienen und Wasserwege nach West-Berlin. Amerikaner und Briten brachten Lebensmittel und Kohle mit Flugzeugen, den „Rosinenbombern“.",
-   "en": "The Soviet Union blockaded all land access to West Berlin, forcing the Western Allies to supply the city entirely by air (the Berlin Airlift)."
+   "de": "Am 24. Juni 1948 sperrte die Sowjetunion alle Landwege nach West-Berlin, das mitten in ihrer Zone lag. Die Westmächte versorgten die Stadt deshalb aus der Luft. Die Blockade endete am 12. Mai 1949.",
+   "en": "On 24 June 1948 the Soviet Union closed all land routes to West Berlin, which lay in the middle of its zone. The Western powers therefore supplied the city by air. The blockade ended on 12 May 1949."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Berliner Blockade/ Luftbrücke",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319929/berliner-blockade-luftbruecke/"
+   }
+  ]
  },
  {
   "id": "g179",
@@ -7417,11 +7987,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "„Bedingungslos“ bedeutet, dass Deutschland keine Forderungen stellen konnte. Die Wehrmacht unterschrieb am 7. Mai 1945 in Reims und kurz darauf noch einmal in Berlin-Karlshorst; am 8. Mai trat die Kapitulation in Kraft.",
-   "en": "WWII in Europe officially ended with Germany's unconditional surrender on May 8, 1945 — Hitler's death alone did not end the war."
+   "de": "Der Zweite Weltkrieg in Europa endete am 8. Mai 1945 mit der bedingungslosen Kapitulation Deutschlands. In Asien ging der Krieg noch bis Anfang September weiter.",
+   "en": "The Second World War in Europe ended on 8 May 1945 with Germany's unconditional surrender. In Asia the war went on until early September."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Zweiter Weltkrieg",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321505/zweiter-weltkrieg/"
+   }
+  ]
  },
  {
   "id": "g180",
@@ -7453,11 +8029,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Der Bundestag wählte Konrad Adenauer am 15. September 1949 mit nur einer Stimme Mehrheit. Er regierte 14 Jahre. Ludwig Erhard wurde 1963 sein Nachfolger.",
-   "en": "Konrad Adenauer was the first Federal Chancellor, serving 1949-1963."
+   "de": "Konrad Adenauer (CDU) war der erste Bundeskanzler der Bundesrepublik, im Amt von 1949 bis 1963. Vorher war er Oberbürgermeister von Köln gewesen.",
+   "en": "Konrad Adenauer (CDU) was the first Chancellor of the Federal Republic, in office from 1949 to 1963. Before that he had been Lord Mayor of Cologne."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb: Adenauer, Konrad",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-europalexikon/176660/adenauer-konrad/"
+   }
+  ]
  },
  {
   "id": "g181",
@@ -7495,11 +8077,21 @@
    }
   },
   "explanation": {
-   "de": "Bundeskanzler Willy Brandt kniete am 7. Dezember 1970 vor dem Denkmal für die Helden des Warschauer Ghettos nieder. Die Geste wurde zum Symbol seiner Versöhnungspolitik mit Osteuropa. 1971 erhielt er den Friedensnobelpreis.",
-   "en": "In 1970, Chancellor Willy Brandt unexpectedly knelt at the memorial for the Warsaw Ghetto Uprising, asking forgiveness on behalf of Germany for the crimes of the Nazi era against Poland and its Jewish population. The gesture became a famous symbol of German reconciliation."
+   "de": "Am 7. Dezember 1970 kniete Willy Brandt in Warschau am Mahnmal für den Aufstand im jüdischen Ghetto. Deutsche Besatzer hatten dort Hunderttausende Juden eingepfercht und ermorden lassen. Mit der Geste gedachte er der Toten und bat um Vergebung.",
+   "en": "On 7 December 1970 Willy Brandt knelt in Warsaw at the memorial to the Jewish ghetto uprising. German occupiers had crammed hundreds of thousands of Jews into the ghetto and had them murdered. With this gesture he honoured the dead and asked for forgiveness."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Bundestag",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Politiklexikon: Ostpolitik",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/17973/ostpolitik/"
+   },
+   {
+    "name": "Bundestag: Wissenschaftliche Dienste",
+    "url": "https://www.bundestag.de/resource/blob/810762/2832c4ecbe63708e0407b17ba8de7da6/Kniefall-von-Bundeskanzler-Willy-Brandt-in-Warschau-data.pdf"
+   }
+  ]
  },
  {
   "id": "g182",
@@ -7531,11 +8123,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "In der Synagoge beten Jüdinnen und Juden, dort wird aus der Thora gelesen. In der Moschee beten Muslime, in der Kirche Christen; eine Basilika ist eine besondere Form der Kirche.",
-   "en": "A synagogue is the Jewish house of worship and community gathering. Germany had over 2,000 synagogues before the Nazi era. During the November Pogrom of 1938, over 1,400 were destroyed. Today, new synagogues have been built across Germany, including notable ones in Munich (Ohel Jakob, 2006) and Dresden (2001). A basilica and church are Christian, a mosque is Islamic."
+   "de": "Das Gotteshaus der Juden heißt Synagoge. Das Judentum ist die älteste der großen Religionen, die an einen einzigen Gott glauben.",
+   "en": "The Jewish house of worship is called a synagogue. Judaism is the oldest of the major religions that believe in a single God."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Judentum",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320562/judentum/"
+   }
+  ]
  },
  {
   "id": "g183",
@@ -7567,11 +8165,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "In den 1950er-Jahren wuchs die Wirtschaft der Bundesrepublik nach Krieg und Zerstörung sehr schnell, und die Arbeitslosigkeit sank stark. Weil Arbeitskräfte fehlten, warb man ab 1955 Gastarbeiter an.",
-   "en": "West Germany's rapid postwar economic recovery, known as the Wirtschaftswunder, took place mainly in the 1950s."
+   "de": "Das \"Wirtschaftswunder\" war in den 1950er Jahren. Die Wirtschaft in Westdeutschland wuchs sehr schnell und es gab fast keine Arbeitslosen. Geholfen haben unter anderem die Währungsreform von 1948 und der Marshallplan.",
+   "en": "The \"economic miracle\" took place in the 1950s. West Germany's economy grew very fast and there was almost no unemployment. The currency reform of 1948 and the Marshall Plan were among the things that helped."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wirtschaftswunder",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321452/wirtschaftswunder/"
+   }
+  ]
  },
  {
   "id": "g184",
@@ -7603,11 +8207,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Die Generalversammlung der Vereinten Nationen beschloss im November 1947 mit der Resolution 181, Palästina in einen jüdischen und einen arabischen Staat zu teilen. Am 14. Mai 1948 wurde der Staat Israel ausgerufen.",
-   "en": "Israel was founded on May 14, 1948, based on UN General Assembly Resolution 181 (November 29, 1947), which called for the partition of the British Mandate of Palestine into a Jewish state and an Arab state. Germany recognizes Israel's right to exist as part of its \"Staatsräson\" (reason of state), rooted in Germany's historical responsibility for the Holocaust."
+   "de": "1947 beschlossen die Vereinten Nationen, Palästina in einen jüdischen und einen arabischen Staat zu teilen. Auf dieser Grundlage wurde 1948 der Staat Israel ausgerufen.",
+   "en": "In 1947 the United Nations decided to divide Palestine into a Jewish and an Arab state. On this basis the State of Israel was proclaimed in 1948."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Nahostkonflikt",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320826/nahostkonflikt/"
+   },
+   {
+    "name": "bpb, Politiklexikon: Israel (ISR)",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/17670/israel-isr/"
+   }
+  ]
  },
  {
   "id": "g185",
@@ -7639,11 +8253,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Der britische Politiker Winston Churchill machte den Ausdruck 1946 bekannt. Er beschreibt die streng bewachte Grenze zwischen dem kommunistischen Osten und dem demokratischen Westen Europas. 1989 öffnete sich diese Grenze.",
-   "en": "The \"Iron Curtain\" symbolized the political and military barrier separating the Soviet-led Warsaw Pact bloc from Western Europe during the Cold War."
+   "de": "\"Eiserner Vorhang\" nannte man die streng bewachte Grenze, die Europa im Kalten Krieg teilte. Die Länder unter dem Einfluss der Sowjetunion waren vom Westen abgeschottet. Die Grenze verlief auch mitten durch Deutschland.",
+   "en": "The \"Iron Curtain\" was the name for the heavily guarded border that divided Europe in the Cold War. The countries under Soviet influence were sealed off from the West. The border also ran through the middle of Germany."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Eiserner Vorhang",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320192/eiserner-vorhang/"
+   }
+  ]
  },
  {
   "id": "g186",
@@ -7675,11 +8295,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Am 17. Juni 1953 protestierten in der DDR rund eine Million Menschen; sowjetische Panzer schlugen den Aufstand nieder. In der Bundesrepublik war der 17. Juni bis 1990 als „Tag der deutschen Einheit“ Feiertag. Heute ist es der 3. Oktober.",
-   "en": "The June 17, 1953 uprising in East Germany was commemorated as a public holiday (\"Tag der Deutschen Einheit\") in West Germany until reunification in 1990."
+   "de": "Am 17. Juni 1953 erhoben sich in der DDR viele Menschen gegen Willkür und Unterdrückung. In der Bundesrepublik war der 17. Juni deshalb lange ein Feiertag.",
+   "en": "On 17 June 1953 many people in the GDR rose up against arbitrary rule and oppression. For this reason 17 June was a public holiday in the Federal Republic for a long time."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320048/ddr/"
+   },
+   {
+    "name": "bpb: Der 17. Juni 1953 im Überblick",
+    "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/521815/der-17-juni-1953-im-ueberblick/"
+   }
+  ]
  },
  {
   "id": "g187",
@@ -7717,11 +8347,17 @@
    }
   },
   "explanation": {
-   "de": "Beide deutschen Staaten nutzten Schwarz-Rot-Gold. Die DDR fügte 1959 ihr Wappen hinzu: Der Hammer steht für die Arbeiter, der Zirkel für die Intelligenz und der Ährenkranz für die Bauern.",
-   "en": "The GDR's flag featured the hammer, compass, and wreath of grain — symbolizing workers, intellectuals, and farmers — added to the standard black-red-gold in 1959."
+   "de": "Die Flagge der DDR war schwarz-rot-gold mit Hammer und Zirkel im Ährenkranz in der Mitte. Das Emblem sollte für die Arbeiter-und-Bauern-Macht stehen und wurde 1959 in die Flagge aufgenommen.",
+   "en": "The flag of the GDR was black, red and gold with a hammer and compass inside a wreath of grain in the middle. The emblem stood for the \"power of workers and farmers\" and was added to the flag in 1959."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320048/ddr/"
+   }
+  ]
  },
  {
   "id": "g188",
@@ -7753,11 +8389,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "In der Nacht zum 13. August 1961 riegelte die DDR die Grenze zu West-Berlin ab. Familien und Freunde wurden plötzlich getrennt. Die Mauer stand 28 Jahre, bis zum 9. November 1989.",
-   "en": "The Berlin Wall was built in 1961."
+   "de": "Die Berliner Mauer wurde 1961 gebaut, ab der Nacht zum 13. August. Sie trennte West-Berlin von Ost-Berlin und der DDR.",
+   "en": "The Berlin Wall was built in 1961, starting in the night before 13 August. It cut West Berlin off from East Berlin and the GDR."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Berliner Mauer",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319931/berliner-mauer/"
+   }
+  ]
  },
  {
   "id": "g189",
@@ -7789,11 +8431,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "In der Nacht zum 13. August 1961 riegelte die DDR die Grenze zu West-Berlin ab. Familien und Freunde wurden plötzlich getrennt. Die Mauer stand 28 Jahre, bis zum 9. November 1989.",
-   "en": "The GDR built the Berlin Wall in 1961."
+   "de": "Die DDR baute die Mauer 1961. Sie wollte damit verhindern, dass ihre Bürgerinnen und Bürger in den Westen fliehen.",
+   "en": "The GDR built the Wall in 1961. Its purpose was to stop its citizens fleeing to the West."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Berliner Mauer",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319931/berliner-mauer/"
+   }
+  ]
  },
  {
   "id": "g190",
@@ -7825,11 +8473,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "„Deutsche Demokratische Republik“ war der offizielle Name des ostdeutschen Staates von 1949 bis 1990. Trotz des Namens war die DDR keine Demokratie, sondern eine Diktatur der SED.",
-   "en": "DDR stands for Deutsche Demokratische Republik (German Democratic Republic), the official name of East Germany."
+   "de": "DDR ist die Abkürzung für Deutsche Demokratische Republik. Trotz des Namens war sie keine Demokratie, sondern eine Diktatur.",
+   "en": "DDR stands for Deutsche Demokratische Republik (German Democratic Republic, GDR in English). Despite its name it was not a democracy but a dictatorship."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320048/ddr/"
+   }
+  ]
  },
  {
   "id": "g191",
@@ -7861,11 +8515,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Am Abend des 9. November 1989 verkündete die DDR neue Reiseregeln, und Tausende strömten zu den Grenzübergängen. Noch in der Nacht wurden sie geöffnet. Weniger als ein Jahr später war Deutschland wieder vereint.",
-   "en": "The Berlin Wall opened on November 9, 1989."
+   "de": "Die Mauer wurde 1989 geöffnet, am 9. November. Nach Protesten in der DDR konnten die Menschen wieder frei von Ost nach West reisen.",
+   "en": "The Wall was opened in 1989, on 9 November. After protests in the GDR, people could once again travel freely from East to West."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Berliner Mauer",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319931/berliner-mauer/"
+   }
+  ]
  },
  {
   "id": "g192",
@@ -7897,11 +8557,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Brandenburg liegt im Osten rund um Berlin. Zur DDR gehörten außerdem Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie Ost-Berlin. Bayern, das Saarland und Hessen lagen im Westen.",
-   "en": "Brandenburg was part of East Germany (GDR) — Bavaria, Saarland, and Hesse were all in West Germany."
+   "de": "Brandenburg gehörte zur DDR. Deren Gebiet umfasste die heutigen Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen.",
+   "en": "Brandenburg was part of the GDR. Its territory covered today's states of Brandenburg, Mecklenburg-Western Pomerania, Saxony, Saxony-Anhalt and Thuringia."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320048/ddr/"
+   }
+  ]
  },
  {
   "id": "g193",
@@ -7933,11 +8599,21 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Die Mauer trennte West-Berlin von Ost-Berlin und vom Umland. Beide Stadthälften hatten einen eigenen Bürgermeister. Man konnte West-Berlin auch über bestimmte Straßen und Bahnlinien erreichen, nicht nur mit dem Flugzeug.",
-   "en": "From 1961 to 1989, the Berlin Wall physically divided the city into East and West Berlin."
+   "de": "Von 1961 bis 1989 teilte die Mauer Berlin. West-Berlin war vom Osten der Stadt und vom Umland abgeriegelt.",
+   "en": "From 1961 to 1989 the Wall divided Berlin. West Berlin was sealed off from the eastern part of the city and the surrounding area."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Berliner Mauer",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319931/berliner-mauer/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Teilung Deutschlands",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321238/teilung-deutschlands/"
+   }
+  ]
  },
  {
   "id": "g194",
@@ -7969,11 +8645,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei. Der Tag der Deutschen Einheit ist seitdem Nationalfeiertag und der einzige Feiertag, der durch Bundesrecht festgelegt ist.",
-   "en": "October 3 is German Unity Day (Tag der Deutschen Einheit), commemorating reunification in 1990."
+   "de": "Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei. Seitdem ist der 3. Oktober der Tag der Deutschen Einheit und Nationalfeiertag.",
+   "en": "On 3 October 1990 the GDR joined the Federal Republic. Since then 3 October has been the Day of German Unity and the national holiday."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Politiklexikon: Wiedervereinigung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/18482/wiedervereinigung/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Einigungsvertrag",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320183/einigungsvertrag/"
+   }
+  ]
  },
  {
   "id": "g195",
@@ -8005,11 +8691,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Sachsen-Anhalt mit der Hauptstadt Magdeburg ist eines der fünf Länder, die 1990 aus der DDR hinzukamen. Hessen, Nordrhein-Westfalen und das Saarland gehörten schon vorher zur Bundesrepublik.",
-   "en": "Saxony-Anhalt was one of the five states forming East Germany."
+   "de": "Sachsen-Anhalt gehörte zur DDR, ebenso wie Brandenburg, Mecklenburg-Vorpommern, Sachsen und Thüringen.",
+   "en": "Saxony-Anhalt was part of the GDR, as were Brandenburg, Mecklenburg-Western Pomerania, Saxony and Thuringia."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320048/ddr/"
+   }
+  ]
  },
  {
   "id": "g196",
@@ -8041,11 +8733,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Im Herbst 1989 brachten Massenproteste und Fluchtwellen die SED-Herrschaft zu Fall. Im März 1990 gab es die erste freie Wahl der Volkskammer. Man spricht auch von der Friedlichen Revolution.",
-   "en": "\"Die Wende\" refers to the GDR's transformation from a one-party dictatorship to democracy, culminating in reunification."
+   "de": "\"Wende\" bedeutet Umkehr oder Richtungswechsel. 1989 führten die friedlichen Proteste dazu, dass aus der Diktatur eine Demokratie wurde.",
+   "en": "\"Wende\" means a turn or change of direction. In 1989 peaceful protests led to the dictatorship becoming a democracy."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Friedliche Revolution",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320340/friedliche-revolution/"
+   }
+  ]
  },
  {
   "id": "g197",
@@ -8077,11 +8775,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Thüringen liegt in der Mitte Deutschlands, seine Hauptstadt ist Erfurt. Es ist eines der fünf neuen Länder von 1990. Hessen, Bayern und Bremen gehörten zur alten Bundesrepublik.",
-   "en": "Thuringia was one of the five states forming East Germany."
+   "de": "Thüringen ist eines der fünf heutigen Bundesländer auf dem Gebiet der früheren DDR.",
+   "en": "Thuringia is one of today's five states in the territory of the former GDR."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320048/ddr/"
+   }
+  ]
  },
  {
   "id": "g198",
@@ -8113,11 +8817,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Sachsen liegt ganz im Osten, Hauptstadt ist Dresden. Nicht verwechseln: Niedersachsen mit der Hauptstadt Hannover gehörte immer zur Bundesrepublik.",
-   "en": "Saxony was one of the five states forming East Germany."
+   "de": "Sachsen gehörte zur DDR. Zusammen mit Brandenburg, Mecklenburg-Vorpommern, Sachsen-Anhalt und Thüringen bildet es heute die östlichen Bundesländer.",
+   "en": "Saxony was part of the GDR. Together with Brandenburg, Mecklenburg-Western Pomerania, Saxony-Anhalt and Thuringia it now forms the eastern states."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320048/ddr/"
+   }
+  ]
  },
  {
   "id": "g199",
@@ -8149,11 +8859,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Das Ministerium für Staatssicherheit überwachte die Menschen in der DDR mit etwa 90.000 hauptamtlichen und vielen heimlichen Mitarbeitern. Heute kann man beim Bundesarchiv die eigene Stasi-Akte einsehen.",
-   "en": "\"Stasi\" was the East German Ministry for State Security, the regime's secret police and intelligence agency."
+   "de": "\"Stasi\" war die Kurzform für das Ministerium für Staatssicherheit. Es war Geheimdienst und Geheimpolizei der DDR.",
+   "en": "\"Stasi\" was short for the Ministry for State Security. It was the GDR's intelligence service and secret police."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Stasi/ Staatssicherheit der DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321190/stasi-staatssicherheit-der-ddr/"
+   }
+  ]
  },
  {
   "id": "g200",
@@ -8185,11 +8901,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Mecklenburg-Vorpommern liegt im Nordosten an der Ostsee, Hauptstadt ist Schwerin. Schleswig-Holstein liegt auch an der Ostsee, gehörte aber immer zur Bundesrepublik.",
-   "en": "Mecklenburg-Western Pomerania was one of the five states forming East Germany."
+   "de": "Mecklenburg-Vorpommern gehörte zur DDR. 1990 trat es als eines der neuen Länder der Bundesrepublik bei.",
+   "en": "Mecklenburg-Western Pomerania was part of the GDR. In 1990 it joined the Federal Republic as one of the new states."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320048/ddr/"
+   }
+  ]
  },
  {
   "id": "g201",
@@ -8221,11 +8943,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Diese fünf nennt man die „neuen Bundesländer“. Prüfe die anderen Listen: Niedersachsen, Hessen, Nordrhein-Westfalen, Bayern, Baden-Württemberg, Rheinland-Pfalz und Schleswig-Holstein lagen im Westen.",
-   "en": "The five former East German states are Mecklenburg-Western Pomerania, Brandenburg, Saxony, Saxony-Anhalt, and Thuringia."
+   "de": "Zur früheren DDR gehörten die heutigen Länder Mecklenburg-Vorpommern, Brandenburg, Sachsen, Sachsen-Anhalt und Thüringen. Listen mit zum Beispiel Bayern oder Niedersachsen sind falsch, denn diese gehörten zum Westen.",
+   "en": "The former GDR covered today's states of Mecklenburg-Western Pomerania, Brandenburg, Saxony, Saxony-Anhalt and Thuringia. Lists including, say, Bavaria or Lower Saxony are wrong, as these belonged to the West."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320048/ddr/"
+   }
+  ]
  },
  {
   "id": "g202",
@@ -8257,11 +8985,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Im Kalten Krieg standen sich zwei Blöcke gegenüber: die NATO mit den USA und der Bundesrepublik sowie der Warschauer Pakt mit der Sowjetunion und der DDR. Blockfreie Staaten gehörten zu keiner Seite.",
-   "en": "The GDR was a member of the Soviet-led Warsaw Pact, the Eastern Bloc's military alliance."
+   "de": "Die DDR gehörte zum Warschauer Pakt, dem Militärbündnis unter Führung der Sowjetunion. Er wurde 1955 als Gegengewicht zur NATO gegründet.",
+   "en": "The GDR belonged to the Warsaw Pact, the military alliance led by the Soviet Union. It was founded in 1955 as a counterweight to NATO."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Warschauer Pakt",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321391/warschauer-pakt/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Kalter Krieg",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320587/kalter-krieg/"
+   }
+  ]
  },
  {
   "id": "g203",
@@ -8293,11 +9031,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "In der Planwirtschaft legte der Staat fest, was, wie viel und zu welchem Preis produziert wurde, meist in Fünfjahrplänen. Viele Waren waren deshalb knapp. In der Bundesrepublik galt die soziale Marktwirtschaft.",
-   "en": "The GDR operated a centrally Planwirtschaft (planned economy), state-controlled unlike the market economy of West Germany."
+   "de": "Die DDR hatte eine Planwirtschaft: Der Staat plante zentral, was produziert wird, und legte Preise und Löhne fest. Das ist das Gegenteil einer Marktwirtschaft, in der Angebot und Nachfrage entscheiden.",
+   "en": "The GDR had a planned economy: the state planned centrally what was produced and set prices and wages. This is the opposite of a market economy, where supply and demand decide."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Zentralverwaltungswirtschaft / Planwirtschaft",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321480/zentralverwaltungswirtschaft-planwirtschaft/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320048/ddr/"
+   }
+  ]
  },
  {
   "id": "g204",
@@ -8329,11 +9077,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Die frei gewählte Volkskammer beschloss im August 1990 den Beitritt. Am 3. Oktober 1990 wurde er wirksam. Seitdem gilt das Grundgesetz für ganz Deutschland. Es war ein friedlicher Weg ohne Besatzung.",
-   "en": "Reunification happened through the five eastern states formally joining (acceding to) the Federal Republic in 1990, not through occupation."
+   "de": "1990 wurde der Einigungsvertrag geschlossen. Die DDR wurde aufgelöst, und ihre Länder, die heutigen fünf östlichen Bundesländer, traten der Bundesrepublik bei. Seitdem gilt das Grundgesetz für ganz Deutschland.",
+   "en": "The Unification Treaty was concluded in 1990. The GDR was dissolved and its states, today's five eastern states, joined the Federal Republic. Since then the Basic Law has applied to all of Germany."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Einigungsvertrag",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320183/einigungsvertrag/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Teilung Deutschlands",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321238/teilung-deutschlands/"
+   }
+  ]
  },
  {
   "id": "g205",
@@ -8365,11 +9123,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Die Bundesrepublik war schon Mitglied der Europäischen Gemeinschaft, aus der 1993 die EU wurde. Mit dem Beitritt am 3. Oktober 1990 gehörten die neuen Länder automatisch dazu. Der Warschauer Pakt löste sich 1991 auf.",
-   "en": "Since reunification, the new eastern states are part of the European Union along with the rest of Germany."
+   "de": "Weil die neuen Länder der Bundesrepublik beigetreten sind, gehören sie seit 1990 auch zum europäischen Staatenbund, aus dem die heutige Europäische Union hervorging.",
+   "en": "Because the new states joined the Federal Republic, since 1990 they have also belonged to the European community of states that became today's European Union."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Einigungsvertrag",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320183/einigungsvertrag/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: EU: Europäische Union",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320152/eu-europaeische-union/"
+   }
+  ]
  },
  {
   "id": "g206",
@@ -8401,11 +9169,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Die kleinen Messingplatten im Gehweg liegen vor den letzten frei gewählten Wohnorten von Menschen, die die Nationalsozialisten verfolgt oder ermordet haben. Der Künstler Gunter Demnig begann das Projekt in den 1990er-Jahren.",
-   "en": "Stolpersteine (\"stumbling stones\") are small brass plaques embedded in sidewalks in front of the last known freely-chosen residences of victims of the Nazi regime. Created by artist Gunter Demnig since 1992, each stone bears the name, birth year, and fate of a victim — mostly Jews, but also Roma, disabled people, political opponents, and others. With over 100,000 stones in more than 30 countries, it is the world's largest decentralized memorial."
+   "de": "Stolpersteine sind kleine Messingplatten im Gehweg. Sie erinnern an Menschen, die im Nationalsozialismus vertrieben, deportiert oder ermordet wurden, meist vor ihrem letzten frei gewählten Wohnort. Das Projekt stammt vom Künstler Gunter Demnig.",
+   "en": "Stolpersteine (\"stumbling stones\") are small brass plaques set into the pavement. They commemorate people who were driven out, deported or murdered under National Socialism, usually outside their last freely chosen home. The project was started by the artist Gunter Demnig."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb: Stolpersteine",
+    "url": "https://www.bpb.de/themen/holocaust/erinnerungsorte/503174/stolpersteine/"
+   }
+  ]
  },
  {
   "id": "g207",
@@ -8437,11 +9211,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Der Warschauer Pakt war das Militärbündnis der Sowjetunion mit den Staaten Osteuropas, gegründet 1955. Die Bundesrepublik war im selben Jahr der NATO beigetreten. So standen sich beide deutsche Staaten in zwei Bündnissen gegenüber.",
-   "en": "The GDR was a member of the Warsaw Pact, the Soviet-led Eastern Bloc military alliance."
+   "de": "Die DDR war Mitglied im Warschauer Pakt. Die Bundesrepublik war dagegen Mitglied der NATO.",
+   "en": "The GDR was a member of the Warsaw Pact. The Federal Republic, by contrast, was a member of NATO."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Warschauer Pakt",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321391/warschauer-pakt/"
+   }
+  ]
  },
  {
   "id": "g208",
@@ -8473,11 +9253,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "„Stasi“ ist die Kurzform für Staatssicherheit. Der Geheimdienst hörte Telefone ab, öffnete Briefe und verfolgte Kritiker der SED. Der Geheimdienst im „Dritten Reich“ hieß anders, bekannt ist vor allem die Gestapo.",
-   "en": "The Stasi was the GDR's secret service (intelligence and secret police agency)."
+   "de": "Die Stasi war der Geheimdienst und die Geheimpolizei der DDR. Sie überwachte die eigene Bevölkerung, hörte Telefone ab, durchsuchte Wohnungen und schüchterte Menschen ein.",
+   "en": "The Stasi was the GDR's intelligence service and secret police. It spied on its own population, tapped phones, searched homes and intimidated people."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Stasi/ Staatssicherheit der DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321190/stasi-staatssicherheit-der-ddr/"
+   }
+  ]
  },
  {
   "id": "g209",
@@ -8515,11 +9301,21 @@
    }
   },
   "explanation": {
-   "de": "Das Wappen der DDR zeigt Hammer und Zirkel in einem Ährenkranz mit schwarz-rot-goldenem Band. Es steht für Arbeiter, Intelligenz und Bauern. Der Adler ist dagegen das Wappentier der Bundesrepublik.",
-   "en": "The GDR's coat of arms featured a hammer and compass encircled by a wreath of grain, symbolizing the alliance of workers, intellectuals, and farmers."
+   "de": "Das Wappen der DDR zeigte Hammer und Zirkel, umgeben von einem Ährenkranz. Es sollte für die Arbeiter-und-Bauern-Macht stehen. Der Bundesadler gehört dagegen zur Bundesrepublik.",
+   "en": "The GDR's coat of arms showed a hammer and compass surrounded by a wreath of grain. It stood for the \"power of workers and farmers\". The federal eagle, by contrast, belongs to the Federal Republic."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb: 1. Oktober 1959",
+    "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131437/1-oktober-1959/"
+   },
+   {
+    "name": "bpb, Politiklexikon: Deutsche Demokratische Republik (DDR)",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/17333/deutsche-demokratische-republik-ddr/"
+   }
+  ]
  },
  {
   "id": "g210",
@@ -8551,11 +9347,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Der Protest begann mit Streiks gegen höhere Arbeitsnormen und wurde zu einem Aufstand für freie Wahlen und Einheit in Hunderten Orten. Sowjetische Panzer beendeten ihn; mindestens 55 Menschen starben.",
-   "en": "June 17, 1953 saw a nationwide popular uprising and strikes in East Germany against the communist government, brutally suppressed by Soviet forces."
+   "de": "Am 17. Juni 1953 gab es in der ganzen DDR Streiks und einen Volksaufstand gegen Willkür und Unterdrückung. Sowjetische Panzer wurden gegen die Protestierenden eingesetzt.",
+   "en": "On 17 June 1953 there were strikes and a popular uprising across the GDR against arbitrary rule and oppression. Soviet tanks were deployed against the protesters."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: DDR",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320048/ddr/"
+   },
+   {
+    "name": "bpb: Der 17. Juni 1953 im Überblick",
+    "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/521815/der-17-juni-1953-im-ueberblick/"
+   }
+  ]
  },
  {
   "id": "g211",
@@ -8587,11 +9393,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Mit den Ostverträgen ab 1970 verbesserte Willy Brandt (SPD) das Verhältnis zur Sowjetunion, zu Polen und zur DDR. Sein Motto war „Wandel durch Annäherung“. 1971 bekam er dafür den Friedensnobelpreis.",
-   "en": "Willy Brandt's \"Ostpolitik\" led to the Eastern Treaties, normalizing relations with Eastern Bloc countries in the early 1970s."
+   "de": "Die \"Ostverträge\" stehen für die Politik von Bundeskanzler Willy Brandt. Seine Ostpolitik setzte ab 1969 auf Entspannung und Ausgleich mit der Sowjetunion, Polen, der Tschechoslowakei und der DDR.",
+   "en": "The \"Eastern Treaties\" stand for the policy of Chancellor Willy Brandt. From 1969 his Ostpolitik aimed at détente and reconciliation with the Soviet Union, Poland, Czechoslovakia and the GDR."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Politiklexikon: Ostpolitik",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/17973/ostpolitik/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Entspannungspolitik",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320215/entspannungspolitik/"
+   }
+  ]
  },
  {
   "id": "g212",
@@ -8623,11 +9439,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "So steht der Name im Grundgesetz. Er drückt aus, dass Deutschland eine Republik ist, die aus Bundesländern besteht. Die Abkürzung BRD ist umgangssprachlich und wird von Behörden nicht verwendet.",
-   "en": "Germany's official full name is the Bundesrepublik Deutschland (Federal Republic of Germany)."
+   "de": "Der vollständige Name ist Bundesrepublik Deutschland. So steht es auch im Grundgesetz, das 1949 verkündet wurde.",
+   "en": "The full name is Federal Republic of Germany. This is also the name used in the Basic Law, proclaimed in 1949."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesrepublik Deutschland",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319992/bundesrepublik-deutschland/"
+   }
+  ]
  },
  {
   "id": "g213",
@@ -8659,11 +9481,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Deutschland hat rund 84 Millionen Einwohnerinnen und Einwohner und damit die größte Bevölkerung in der EU. Das bevölkerungsreichste Bundesland ist Nordrhein-Westfalen mit etwa 18 Millionen.",
-   "en": "Germany has approximately 84 million inhabitants, the most populous country in the EU."
+   "de": "In Deutschland leben rund 84 Millionen Menschen, nach Angaben der bpb etwa 84,4 Millionen.",
+   "en": "About 84 million people live in Germany; the bpb gives a figure of about 84.4 million."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesrepublik Deutschland",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319992/bundesrepublik-deutschland/"
+   }
+  ]
  },
  {
   "id": "g214",
@@ -8695,11 +9523,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Artikel 22 des Grundgesetzes legt fest: „Die Bundesflagge ist schwarz-rot-gold.“ Die Farben gehen auf die Freiheitsbewegung des 19. Jahrhunderts zurück. Offiziell heißt es Gold, nicht Gelb.",
-   "en": "The German flag is black-red-gold (schwarz-rot-gold)."
+   "de": "Die Farben der Bundesflagge sind schwarz, rot und gold. Das steht in Artikel 22 des Grundgesetzes.",
+   "en": "The colours of the federal flag are black, red and gold. This is laid down in Article 22 of the Basic Law."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Flagge",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320301/flagge/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 22",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g215",
@@ -8731,11 +9569,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Helmut Kohl (CDU) war von 1982 bis 1998 Bundeskanzler. In seiner Amtszeit fiel 1989 die Mauer, und 1990 wurde Deutschland wieder vereint. Er verhandelte darüber mit den vier Siegermächten.",
-   "en": "Helmut Kohl is called the \"Chancellor of Unity\" for overseeing German reunification in 1990."
+   "de": "Helmut Kohl (CDU) war von 1982 bis 1998 Bundeskanzler. In seiner Amtszeit wurde Deutschland 1990 wiedervereinigt, deshalb heißt er \"Kanzler der Deutschen Einheit\".",
+   "en": "Helmut Kohl (CDU) was Federal Chancellor from 1982 to 1998. Germany was reunified during his time in office, in 1990, which is why he is called the \"Chancellor of German unity\"."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb: Kohl, Helmut",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-europalexikon/177079/kohl-helmut/"
+   }
+  ]
  },
  {
   "id": "g216",
