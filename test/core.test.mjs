@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { EXAM, daysUntil, drawExam, emptyState, finishExam, nextSession, readBackup, record, search, status } from '../src/core.js';
+import { EXAM, clearProgress, daysUntil, drawExam, emptyState, finishExam, mark, merge, nextSession, progressOf, readProgress, record, search, status } from '../src/core.js';
 import { placeholders } from '../scripts/placeholders.mjs';
 
 const qs = placeholders(), byId = new Map(qs.map((q) => [q.id, q])), T = Date.UTC(2026, 11, 28, 12);
@@ -54,8 +54,42 @@ test('search ignores accents and matches all words', () => {
   assert.equal(search(qs, 'ANTWORTMOGLICHKEIT').length, 310);
   assert.equal(search(qs, 'platzhalterfrage 310:').length, 1);
 });
+const copy = (x) => JSON.parse(JSON.stringify(x));
+const json = (s) => JSON.stringify(progressOf(s));
+const clone = (s) => readProgress(copy(progressOf(s)));
+
 test('backup round trip, and foreign files are refused', () => {
   const s = emptyState(); record(s, 'g001', true, T); s.exam = drawExam(qs, T); finishExam(s, byId, T);
-  assert.deepEqual(readBackup(JSON.parse(JSON.stringify(s))).answers, s.answers);
-  for (const x of [null, [], {}, { v: 1, answers: { a: 1 }, exams: [] }, { v: 1, answers: {}, exams: [{}] }]) assert.equal(readBackup(x), null);
+  assert.deepEqual(clone(s).answers, s.answers);
+  const v2 = copy(progressOf(s));
+  for (const x of [null, [], {}, { v: 1, answers: { g001: 1 }, exams: [] }, { v: 1, answers: {}, exams: [{}] }, { ...v2, events: [[1, '<b>', 1]] }, { ...v2, testDate: [0, '"><img>'] }, { ...v2, v: 3 }]) assert.equal(readProgress(x), null);
+});
+test('progress from version 1 keeps every total and status', () => {
+  // Totals as version 1 counted them, for random answer histories.
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const old = { v: 1, answers: {}, saved: ['g005', 'be02'], exams: [], days: {}, settings: { testDate: '2027-01-22' } };
+  for (const q of qs) {
+    const a = { n: 0, right: 0, streak: 0, missed: false, last: 0 };
+    for (let k = Math.floor(rnd() * 9); k > 0; k--) { a.n++; if (rnd() < 0.6) { a.right++; a.streak++; } else { a.streak = 0; a.missed = true; } if (a.streak >= 2) a.missed = false; a.last = T + a.n * 1000; }
+    if (a.n) old.answers[q.id] = a;
+  }
+  const s = readProgress(copy(old));
+  assert.deepEqual(s.answers, old.answers); assert.deepEqual(s.saved, old.saved); assert.equal(s.testDate[1], '2027-01-22');
+  assert.equal(json(readProgress(copy(old))), json(s), 'two devices with the same old progress do not double it');
+});
+test('two devices merge without losing or doubling anything, in any order', () => {
+  const a = emptyState(); record(a, 'g001', false, T); mark(a, 'g009', true, T);
+  const b = clone(a);
+  record(a, 'g001', true, T + 10); record(a, 'g002', true, T + 30); mark(a, 'g009', false, T + 5); a.testDate = [T + 1, '2027-01-20'];
+  record(b, 'g001', true, T + 20); record(b, 'g003', false, T + 40); mark(b, 'g010', true, T + 6); b.testDate = [T + 2, '2027-01-25'];
+  b.exam = drawExam(qs, T + 50); finishExam(b, byId, T + 60);
+  const ab = merge(clone(a), b), ba = merge(clone(b), a);
+  assert.equal(json(ab), json(ba)); assert.equal(json(merge(clone(ab), a)), json(ab));
+  assert.equal(status(ab, 'g001'), 'known'); assert.equal(ab.answers.g001.n, 3);
+  assert.deepEqual(ab.saved, ['g010']); assert.equal(ab.exams.length, 1); assert.equal(ab.testDate[1], '2027-01-25');
+});
+test('deleting progress reaches the other device, but keeps what it did afterwards', () => {
+  const a = emptyState(); record(a, 'g001', true, T); const b = clone(a);
+  record(b, 'g002', true, T + 5); clearProgress(a, T + 10); record(b, 'g003', true, T + 20);
+  for (const s of [merge(clone(a), b), merge(clone(b), a)]) assert.deepEqual(Object.keys(s.answers), ['g003']);
 });

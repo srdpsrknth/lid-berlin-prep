@@ -56,6 +56,7 @@ const uri = (f) => `data:${mime[extname(f).toLowerCase()]};base64,${readFileSync
 const text = (f) => readFileSync(join(dist, f), 'utf8');
 const inlined = JSON.stringify(questions.map((q) => (q.image?.src ? { ...q, image: { ...q.image, src: uri('data/' + q.image.src) } } : q))).replace(/</g, '\\u003c');
 const page = text('index.html')
+  .replace(/<meta http-equiv="Content-Security-Policy".*\n/, '') // this copy has everything inline
   .replace(/<link rel="(manifest|apple-touch-icon)".*\n/g, '')
   .replace('icons/icon.svg', () => uri('icons/icon.svg'))
   .replace('<link rel="stylesheet" href="style.css">', () => `<style>${text('style.css').replace('sofia-sans.woff2', uri('sofia-sans.woff2'))}</style>`)

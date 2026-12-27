@@ -16,6 +16,12 @@ CHROME=/path/to/chrome npm run test:browser
 
 To refresh the questions, run `node scripts/import-data.mjs <folder>`, then push to `main`. The build stops if a question is incomplete. Installed apps offer the new version the next time they are opened online.
 
+## Sync
+
+Optional, set up per device under Settings. The app keeps an answer log in `progress.json` in a private GitHub repository of your own, using a fine-grained access key limited to that repository (Contents: read and write). The key is stored only in the browser. Never commit it.
+
+Devices merge their logs, so answers given offline on both are kept (`merge` in `src/core.js`, GitHub calls in `src/sync.js`).
+
 ## Sources and licences
 
 Details are in [data/SOURCES.md](data/SOURCES.md).

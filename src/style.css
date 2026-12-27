@@ -181,3 +181,6 @@ dialog::backdrop { background: rgb(10 20 35 / .55); } dialog p { margin-top: .5r
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 .question, .rows .words { overflow-wrap: anywhere; }
 .question [lang=de], .rows [lang=de] { hyphens: auto; -webkit-hyphenate-limit-before: 5; hyphenate-limit-chars: 14 5 5; }
+.field form { display: grid; gap: .9rem; margin-top: .9rem; justify-items: start; }
+.field form label { width: 100%; }
+.error { color: var(--wrong); font-weight: 600; } .error:empty { display: none; }

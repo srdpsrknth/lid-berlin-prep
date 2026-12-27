@@ -1,8 +1,11 @@
 import {
-  EXAM, emptyState, record, status, counts, nextSession, drawExam, finishExam, daysUntil, localDay, search, readBackup, shuffle,
+  EXAM, emptyState, record, mark, status, counts, nextSession, drawExam, finishExam, daysUntil, localDay, search, readProgress, progressOf, merge, clearProgress, shuffle,
 } from './core.js';
+import { SyncError, checkRepo, pull, push } from './sync.js';
 
-const KEY = 'lid.v1';
+const KEY = 'lid.v2';
+const OLD_KEY = 'lid.v1'; // read once if there is no v2 yet, and left in place as a safety copy
+const SYNC_KEY = 'lid.sync'; // { repo, token, dirty, last, error }: kept apart so it never enters a backup
 const app = document.getElementById('app');
 const live = document.getElementById('live');
 const notice = document.getElementById('notice');
@@ -19,6 +22,7 @@ const LABEL = { new: 'New', review: 'To review', once: 'Right once', known: 'Kno
 let questions = [];
 let byId = new Map();
 let state = load();
+let sync = loadSync();
 let offlineReady = false;
 let installPrompt = null;
 const list = { term: '', status: 'all', topic: 'all' };
@@ -32,16 +36,128 @@ const route = () => location.hash.replace(/^#\/?/, '');
 
 function load() {
   try {
-    const s = JSON.parse(localStorage.getItem(KEY));
-    if (s?.v === 1) { const e = emptyState(); return { ...e, ...s, settings: { ...e.settings, ...s.settings } }; }
+    const now = localStorage.getItem(KEY);
+    const s = JSON.parse(now ?? localStorage.getItem(OLD_KEY));
+    const clean = s && readProgress(s);
+    if (clean) return Object.assign(clean, { run: s.run ?? null, exam: s.exam ?? null, settings: { showEn: !!s.settings?.showEn } });
   } catch { /* unreadable or blocked storage: start fresh, save() reports it */ }
   return emptyState();
 }
 function save() {
-  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {
+  try { localStorage.setItem(KEY, JSON.stringify({ ...progressOf(state), run: state.run, exam: state.exam, settings: state.settings })); } catch {
     showNotice('Progress cannot be saved in this browser. Turn off private browsing or free up storage.');
   }
 }
+// For changes that other devices should see.
+function saveProgress() {
+  save();
+  if (!sync) return;
+  sync.dirty = true; saveSync();
+  if (!needsPerson(sync.error)) scheduleSync(15000);
+}
+
+/* ---------- sync ---------- */
+
+const SYNC_TEXT = {
+  offline: 'No connection to GitHub. Your progress is safe on this device and syncs when you are online again.',
+  busy: 'GitHub is not answering right now. The app tries again by itself.',
+  key: 'GitHub no longer accepts the access key. It may have expired. Create a new key and connect again.',
+  access: 'The key cannot open this repository. Check the repository name, and that the key has access to it with Contents set to "Read and write".',
+  public: 'This repository is public, so anyone could read your progress. Use a private repository.',
+  file: 'The progress file in the repository could not be read. Nothing was changed. Undo the last edit of progress.json on GitHub, or delete the file so the app can write a new one.',
+};
+const needsPerson = (e) => ['key', 'access', 'public', 'file'].includes(e);
+
+function loadSync() {
+  try { const c = JSON.parse(localStorage.getItem(SYNC_KEY)); return c?.repo && c?.token ? c : null; } catch { return null; }
+}
+function saveSync() {
+  try { if (sync) localStorage.setItem(SYNC_KEY, JSON.stringify(sync)); else localStorage.removeItem(SYNC_KEY); } catch { /* save() reports blocked storage */ }
+}
+
+let syncTimer = 0, syncing = null, warnedOf = null;
+function scheduleSync(ms) { clearTimeout(syncTimer); syncTimer = setTimeout(syncNow, ms); }
+function syncNow() {
+  clearTimeout(syncTimer);
+  if (!sync) return Promise.resolve();
+  return syncing ??= runSync(sync).finally(() => { syncing = null; showSync(); if (sync?.dirty && !needsPerson(sync.error)) scheduleSync(sync.error ? 60000 : 15000); });
+}
+
+// Pull, merge, push. If the other device wrote in between, start over with its version.
+async function runSync(config) {
+  const before = JSON.stringify(progressOf(state));
+  showSync(true);
+  try {
+    if (!config.checked) { await checkRepo(config); config.checked = true; }
+    for (let tries = 0; ; tries++) {
+      const { data, sha } = await pull(config);
+      const remote = data && readProgress(data);
+      if (data && !remote) throw new SyncError('file');
+      if (sync !== config) return; // disconnected meanwhile
+      if (remote) merge(state, remote);
+      const mine = progressOf(state), text = JSON.stringify(mine);
+      if (!remote || text !== JSON.stringify(progressOf(remote))) {
+        if (!await push(config, mine, sha)) { if (tries >= 4) throw new SyncError('busy'); continue; }
+      }
+      if (sync !== config) return;
+      config.dirty = JSON.stringify(progressOf(state)) !== text; // answered while the upload ran
+      config.last = Date.now(); config.error = null;
+      break;
+    }
+  } catch (e) {
+    config.error = e instanceof SyncError ? e.kind : 'busy';
+    if (!(e instanceof SyncError)) console.error(e);
+  }
+  if (sync !== config) return;
+  saveSync();
+  if (JSON.stringify(progressOf(state)) !== before) { save(); if (['', 'exam'].includes(route())) renderKeepScroll(); }
+  if (needsPerson(config.error) && warnedOf !== config.error && route() !== 'settings') showNotice(`Sync stopped. ${SYNC_TEXT[config.error]}`, 'Open settings', () => { notice.hidden = true; go('#/settings'); });
+  warnedOf = config.error;
+}
+
+function syncStatus(busy) {
+  if (busy) return 'Syncing';
+  if (sync.error) return SYNC_TEXT[sync.error];
+  return sync.last ? `Last synced ${date(sync.last, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}.` : 'Not synced yet.';
+}
+function showSync(busy = false) {
+  const el = document.getElementById('sync-status');
+  if (el && sync) el.textContent = syncStatus(busy);
+}
+
+function syncSection() {
+  if (sync) {
+    return `<section class="field"><h2>Sync between devices</h2><p>Connected to ${ext(`https://github.com/${sync.repo}`, sync.repo)}. The app syncs when you open it and shortly after you answer.</p>
+      <p id="sync-status" role="status">${esc(syncStatus(!!syncing))}</p>
+      <div class="actions"><button class="btn" data-do="syncnow">Sync now</button><button class="btn" data-do="disconnect">Disconnect this device</button></div></section>`;
+  }
+  return `<section class="field"><h2>Sync between devices</h2><p>Keep the same progress on your phone and laptop through a private GitHub repository. Connect each device once. The key is stored only on this device.</p>
+    <form id="connect"><label>Private repository<input id="sync-repo" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="owner/name" required></label>
+    <label>Access key<input id="sync-token" type="password" autocomplete="off" placeholder="github_pat_" required></label>
+    <p id="connect-error" class="error" role="alert"></p>
+    <button class="btn" id="connect-go">Connect this device</button></form></section>`;
+}
+
+async function connect() {
+  const error = document.getElementById('connect-error'), button = document.getElementById('connect-go');
+  const repo = document.getElementById('sync-repo').value.trim().replace(/^https:\/\/github\.com\//, '').replace(/(\.git)?\/?$/, '');
+  const token = document.getElementById('sync-token').value.trim();
+  if (!/^[\w-]+\/[\w.-]+$/.test(repo)) { error.textContent = 'Write the repository as owner/name, for example anna/my-progress.'; return; }
+  // Classic keys (ghp_) open every repository of the account, so only fine-grained ones are accepted.
+  if (!/^github_pat_\w+$/.test(token)) { error.textContent = 'Use a fine-grained access key. It starts with github_pat_.'; return; }
+  error.textContent = ''; button.disabled = true; button.textContent = 'Connecting';
+  const config = { repo, token, dirty: true, last: 0, error: null };
+  try { await checkRepo(config); config.checked = true; } catch (e) {
+    const kind = e instanceof SyncError ? e.kind : 'busy';
+    error.textContent = kind === 'key' ? 'GitHub does not accept this key. Copy it again, or create a new one.' : kind === 'offline' ? 'No connection to GitHub. Go online and try again.' : SYNC_TEXT[kind];
+    button.disabled = false; button.textContent = 'Connect this device';
+    return;
+  }
+  sync = config; saveSync();
+  if (route() === 'settings') render();
+  await syncNow();
+}
+
 function showNotice(text, label, action) {
   notice.innerHTML = `<p>${esc(text)}</p>${label ? `<button class="btn small">${esc(label)}</button>` : ''}<button class="link">Dismiss</button>`;
   notice.hidden = false;
@@ -120,7 +236,7 @@ const focusShell = (closeTo, middle, body, bar, tone = '') => `<header class="to
 function learn() {
   const c = counts(state, questions);
   const now = Date.now();
-  const days = daysUntil(state.settings.testDate, now);
+  const days = daysUntil(state.testDate[1], now);
   const today = state.days[localDay(now)] ?? 0;
   let head = 'Set your test date', sub = 'Add it in Settings to get a daily target.';
   if (days !== null) {
@@ -264,8 +380,9 @@ function questionsScreen() {
 
 function settings() {
   return shell('settings', `<h1>Settings</h1>
-    <section class="field"><label for="testdate">Test date</label><input type="date" id="testdate" value="${esc(state.settings.testDate)}"></section>
-    <section class="field"><h2>Progress</h2><p>Progress is saved on this device only. To move it to another device, download a backup here and load it there. Loading a backup replaces the progress on that device.</p>
+    <section class="field"><label for="testdate">Test date</label><input type="date" id="testdate" value="${esc(state.testDate[1])}"></section>
+    ${syncSection()}
+    <section class="field"><h2>Backup</h2><p>A backup file holds your answers, saved questions and exam results. Loading one adds it to the progress on this device.</p>
       <div class="actions"><button class="btn" data-do="export">Download backup</button><label class="btn file">Load backup<input type="file" id="import" accept="application/json,.json"></label><button class="btn danger" data-do="reset">Delete progress</button></div></section>
     <section class="field"><h2>Offline</h2><p>${offlineReady ? 'Ready. All questions and pictures are stored on this device.' : location.protocol === 'file:' ? 'This single-file copy works without internet.' : 'Not stored on this device yet. Keep the app open while online until this changes.'}</p></section>
     <section class="field"><h2>Keyboard</h2><p>1 to 4 or A to D choose an answer, the arrow keys move between questions, and T turns English on or off.</p></section>
@@ -328,7 +445,7 @@ function ask({ title, text, yes, no, danger }) {
 
 function closeExam() {
   const r = finishExam(state, byId, Date.now());
-  save();
+  saveProgress();
   const d = document.getElementById('ask');
   if (d.open) d.close();
   if (r && route() === 'exam/run') location.replace(`#/exam/result/${r.start}`);
@@ -344,7 +461,7 @@ const actions = {
     if (route() === 'exam/run') state.exam.en = !state.exam.en; else state.settings.showEn = !state.settings.showEn;
     save(); renderKeepScroll();
   },
-  save({ id }) { state.saved = state.saved.includes(id) ? state.saved.filter((x) => x !== id) : [...state.saved, id]; save(); renderKeepScroll(); },
+  save({ id }) { mark(state, id, !state.saved.includes(id), Date.now()); saveProgress(); renderKeepScroll(); },
   next() { start('mixed practice', nextSession(state, questions)); },
   mistakes() { start('mistakes', shuffle(questions.filter((q) => status(state, q.id) === 'review').map((q) => q.id))); },
   savedset() { start('saved', state.saved.filter((id) => byId.has(id))); },
@@ -358,7 +475,7 @@ const actions = {
     if (run.answers[q.id] !== undefined || revealed.has(q.id)) return;
     run.answers[q.id] = pick;
     record(state, q.id, pick === q.answer, Date.now());
-    save(); render();
+    saveProgress(); render();
     navigator.vibrate?.(pick === q.answer ? 15 : [30, 60, 30]);
     document.getElementById('next')?.focus({ preventScroll: true });
     say(pick === q.answer ? 'Correct' : `Wrong. Correct answer: ${LETTERS[q.answer]}, ${q.options[q.answer].de}`);
@@ -382,14 +499,18 @@ const actions = {
   async install() { installPrompt?.prompt(); await installPrompt?.userChoice; installPrompt = null; render(); },
   export() {
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([JSON.stringify({ ...state, run: null, exam: null })], { type: 'application/json' }));
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(progressOf(state))], { type: 'application/json' }));
     a.download = `lid-progress-${localDay(Date.now())}.json`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 10000);
   },
+  syncnow() { syncNow(); },
+  async disconnect() {
+    if (await ask({ title: 'Disconnect this device?', text: 'Your progress stays on this device, but it no longer syncs. The access key is removed from this device.', yes: 'Disconnect', no: 'Stay connected' })) { sync = null; saveSync(); render(); }
+  },
   async reset() {
-    if (await ask({ title: 'Delete your progress?', text: 'This removes your answers, mistakes, saved questions and exam results from this device. It cannot be undone.', yes: 'Delete progress', no: 'Keep progress', danger: true })) {
-      const { settings: s } = state; state = emptyState(); state.settings = s; save(); render(); showNotice('Progress deleted.');
+    if (await ask({ title: 'Delete your progress?', text: `This removes your answers, mistakes, saved questions and exam results from ${sync ? 'all your synced devices' : 'this device'}. It cannot be undone.`, yes: 'Delete progress', no: 'Keep progress', danger: true })) {
+      clearProgress(state, Date.now()); saveProgress(); render(); showNotice('Progress deleted.');
     }
   },
 };
@@ -405,14 +526,15 @@ document.addEventListener('input', (ev) => {
 document.addEventListener('change', async (ev) => {
   const t = ev.target;
   if (t.id === 'f-status' || t.id === 'f-topic') { list[t.id.slice(2)] = t.value; document.getElementById('rows').innerHTML = rows(); }
-  if (t.id === 'testdate') { state.settings.testDate = t.value; save(); }
+  if (t.id === 'testdate') { state.testDate = [Date.now(), t.value]; saveProgress(); }
   if (t.id === 'import' && t.files[0]) {
     let next = null;
-    try { next = readBackup(JSON.parse(await t.files[0].text())); } catch { /* handled below */ }
+    try { next = readProgress(JSON.parse(await t.files[0].text())); } catch { /* handled below */ }
     t.value = '';
     if (!next) return showNotice('That file is not a backup from this app. Choose a file named lid-progress.');
-    if (await ask({ title: 'Replace progress on this device?', text: `The backup has ${plural(Object.keys(next.answers).length, 'answered question')} and ${plural(next.exams.length, 'exam result')}.`, yes: 'Replace progress', no: 'Keep current' })) {
-      state = next; save(); render(); showNotice('Backup loaded.');
+    if (await ask({ title: 'Add this backup to your progress?', text: `The backup has ${plural(Object.keys(next.answers).length, 'answered question')} and ${plural(next.exams.length, 'exam result')}. What is already on this device stays.`, yes: 'Add backup', no: 'Cancel' })) {
+      next.epoch = state.epoch; // a backup may bring back what was deleted after it was made
+      merge(state, next); saveProgress(); render(); showNotice('Backup added.');
     }
   }
 });
@@ -427,7 +549,16 @@ document.addEventListener('keydown', (ev) => {
   if (k === 'arrowleft') r === 'run' ? actions.back() : actions.examback();
 });
 addEventListener('hashchange', render);
-addEventListener('storage', (ev) => { if (ev.key === KEY) { state = load(); render(); } });
+addEventListener('storage', (ev) => {
+  if (ev.key === KEY) { state = load(); render(); }
+  if (ev.key === SYNC_KEY) { sync = loadSync(); if (route() === 'settings') render(); }
+});
+addEventListener('online', () => syncNow());
+document.addEventListener('visibilitychange', () => {
+  // Send what is pending when the app goes to the background; look for news when it comes back.
+  if (document.hidden ? sync?.dirty : sync && Date.now() - sync.last > 30000) syncNow();
+});
+document.addEventListener('submit', (ev) => { if (ev.target.id === 'connect') { ev.preventDefault(); connect(); } });
 addEventListener('beforeinstallprompt', (ev) => { ev.preventDefault(); installPrompt = ev; if (!route()) render(); });
 
 let warned = false;
@@ -462,7 +593,8 @@ async function boot() {
     const inline = document.getElementById('questions');
     questions = inline ? JSON.parse(inline.textContent) : await (await fetch('data/questions.json')).json();
   } catch {
-    app.innerHTML = '<main><h1>Questions could not be loaded</h1><p>Connect to the internet once and reload, so the app can store them on this device.</p><button class="btn go" onclick="location.reload()">Reload</button></main>';
+    app.innerHTML = '<main><h1>Questions could not be loaded</h1><p>Connect to the internet once and reload, so the app can store them on this device.</p><button class="btn go" id="reload">Reload</button></main>';
+    document.getElementById('reload').onclick = () => location.reload();
     return;
   }
   byId = new Map(questions.map((q) => [q.id, q]));
@@ -473,5 +605,7 @@ async function boot() {
   render();
   setInterval(tick, 500);
   offline();
+  save();
+  syncNow();
 }
 boot();
