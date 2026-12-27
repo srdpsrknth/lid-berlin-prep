@@ -176,7 +176,8 @@ async function update() {
   try {
     writeFileSync(f, old.replace(/VERSION = '/, "VERSION = 'next"));
     await p.evaluate(async () => (await navigator.serviceWorker.ready).update());
-    await p.click('text=Update now'); await p.waitForFunction(async () => (await caches.keys()).join().includes('next') && (await caches.keys()).length === 1);
+    await p.evaluate(() => { window.old = true; });
+    await p.click('text=Update now'); await p.waitForFunction(() => !window.old && document.querySelector('.sign')); await p.waitForFunction(async () => (await caches.keys()).join().includes('next') && (await caches.keys()).length === 1);
   } finally { writeFileSync(f, old); }
   step('update offered and applied'); await c.close();
 }
