@@ -1,0 +1,16 @@
+{
+  "name": "lid-prep",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/core.test.mjs",
+    "test:browser": "node test/browser.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/sofia-sans": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1"
+  }
+}

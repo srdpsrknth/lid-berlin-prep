@@ -1,0 +1,16 @@
+{
+  "name": "Leben in Deutschland: Berlin practice",
+  "short_name": "LiD Berlin",
+  "description": "Practise all 310 questions and take mock exams, offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#E9EEF3",
+  "theme_color": "#1B4A84",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
