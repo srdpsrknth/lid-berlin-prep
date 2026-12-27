@@ -61,12 +61,14 @@ function tr(text) {
 
 const where = (q) => (q.scope === 'berlin' ? `Berlin question ${q.number > 300 ? q.number - 300 : q.number}` : `Question ${q.number}`);
 
+const ext = (href, text) => `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
+
 function explanation(q) {
   const e = q.explanation;
   if (!e?.de && !e?.en) return '';
   const de = e.de && `<p lang="de">${esc(e.de)}</p>`;
   const en = e.en && (showEn() || !e.de) && `<p lang="en" class="${e.de ? 'en' : ''}">${esc(e.en)}</p>`;
-  return `<section class="why"><h2>Why</h2>${de || ''}${en || ''}${q.explanationSource ? `<p class="source">Source: ${esc(q.explanationSource)}. <a href="#/about">Credits</a></p>` : ''}</section>`;
+  return `<section class="why"><h2>Why</h2>${de || ''}${en || ''}${q.explanationSource ? `<p class="source">Source: ${esc(q.explanationSource)}. <a href="#/about">Credits</a></p>` : ''}${q.explanationSources?.length ? `<ul class="links">${q.explanationSources.map((s) => `<li>${ext(s.url, s.name)}</li>`).join('')}</ul>` : ''}</section>`;
 }
 
 // mode "pick": choosing without feedback (exam). mode "show": right and wrong are visible.
@@ -272,12 +274,13 @@ function settings() {
 }
 
 function about() {
-  const a = (href, text) => `<a href="${href}" target="_blank" rel="noopener">${text}</a>`;
+  const own = questions.filter((q) => q.explanationSources?.length).length;
   return shell('settings', `<h1>Sources and credits</h1>
     <section class="field"><h2>Questions and pictures</h2><p>German questions, options and pictures come from the Gesamtfragenkatalog of the Federal Office for Migration and Refugees (BAMF), version of 7 May 2025. Press photos are left out of the public version, because their rights stay with the photographers. This is a private study app and is not connected to BAMF.</p></section>
-    <section class="field"><h2>Explanations</h2><p>By Abdullah Butt, from ${a('https://github.com/abdullahbutt/leben-in-deutschland-test', 'leben-in-deutschland-test')}, licensed under ${a('https://creativecommons.org/licenses/by-nc/4.0/', 'CC BY-NC 4.0')}. They are not official text.</p></section>
-    <section class="field"><h2>English translations</h2><p>By Artsiom Kaval, from ${a('https://github.com/lezeroq/lebenindeutschland', 'lebenindeutschland')}, MIT licence. In the test, only the German text counts.</p></section>
-    <section class="field"><h2>Answers and topics</h2><p>The catalogue has no answer key. The answers here agree across three published keys. Topics come from ${a('https://github.com/leben-in-deutschland/leben-in-deutschland-app', 'leben-in-deutschland-app')}, MIT licence.</p></section>
+    <section class="field"><h2>Explanations</h2>${own ? `<p>${own} explanations are written by Claude, an AI model, based on public sources such as the Federal Agency for Civic Education (bpb) and the Basic Law. The sources are linked under each one.</p>` : ''}
+      ${own < questions.length ? `<p>${own ? 'The other ' + (questions.length - own) + ' are by' : 'By'} Abdullah Butt, from ${ext('https://github.com/abdullahbutt/leben-in-deutschland-test', 'leben-in-deutschland-test')}, licensed under ${ext('https://creativecommons.org/licenses/by-nc/4.0/', 'CC BY-NC 4.0')}.</p>` : ''}<p>None of the explanations are official text.</p></section>
+    <section class="field"><h2>English translations</h2><p>By Artsiom Kaval, from ${ext('https://github.com/lezeroq/lebenindeutschland', 'lebenindeutschland')}, MIT licence. In the test, only the German text counts.</p></section>
+    <section class="field"><h2>Answers and topics</h2><p>The catalogue has no answer key. The answers here agree across three published keys. Topics come from ${ext('https://github.com/leben-in-deutschland/leben-in-deutschland-app', 'leben-in-deutschland-app')}, MIT licence.</p></section>
     <section class="field"><h2>Typeface</h2><p>Sofia Sans by Lettersoup, SIL Open Font License 1.1.</p></section>`);
 }
 

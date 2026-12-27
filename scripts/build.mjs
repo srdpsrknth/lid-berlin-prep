@@ -26,6 +26,7 @@ for (const q of questions) {
   if (!q.question?.de?.trim()) bad('no German question');
   if (q.options?.length !== 4 || q.options.some((o) => !o.de?.trim())) bad('needs 4 German options');
   if (![0, 1, 2, 3].includes(q.answer)) bad('answer must be 0 to 3');
+  if (q.explanationSources?.some((s) => !s.name || !/^https:\/\//.test(s.url))) bad('explanation source needs a name and an https address');
   if (q.image?.src && !fake && (!/^images\/[\w.-]+$/.test(q.image.src) || !existsSync(join(data, q.image.src)))) bad(`image missing: ${q.image.src}`);
 }
 const n = (f) => questions.filter(f).length;

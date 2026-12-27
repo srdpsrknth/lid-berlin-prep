@@ -65,7 +65,8 @@ section > h2 { margin-bottom: .6rem; }
 .file input { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }
 .file:focus-within { outline: 3px solid var(--link); outline-offset: 2px; }
 .hint, .source { color: var(--soft); }
-.source { font-size: .9375rem; }
+.source, .links { font-size: .9375rem; }
+.links a { display: inline-block; padding: .4rem 0; }
 .callout { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; font-weight: 600; }
 
 .sets { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; }

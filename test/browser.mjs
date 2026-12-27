@@ -39,6 +39,7 @@ async function practice() {
     assert.match(await p.textContent('.verdict'), ok ? /^Correct/ : /^Not right/);
     assert.equal(await p.locator('.opt.right [lang=de]').textContent(), q.options[q.answer].de);
     assert.ok(await p.locator('.why [lang=de]').count());
+    assert.deepEqual(await p.locator('.links a').evaluateAll((l) => l.map((a) => a.href)), (q.explanationSources ?? []).map((x) => new URL(x.url).href));
     await p.click('#next');
   }
   assert.equal(await p.textContent('h1'), `${right} of 20 right`);

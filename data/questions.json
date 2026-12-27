@@ -29,11 +29,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "In Deutschland gilt Meinungsfreiheit (Art. 5 GG) — Menschen dürfen offen Kritik an der Regierung äußern.",
-   "en": "Freedom of speech (Meinungsfreiheit) is one of the most important fundamental rights guaranteed by Article 5 of the German Basic Law (Grundgesetz). It means every person in Germany has the right to freely express their opinions in speech, writing, and images — including criticism of the government. This right is essential to a functioning democracy."
+   "de": "In Deutschland gilt die Meinungsfreiheit. Sie steht in Artikel 5 des Grundgesetzes. Jeder Mensch darf seine Meinung sagen, schreiben und verbreiten, zum Beispiel bei Demonstrationen oder im Internet. Das gilt auch für Kritik an der Regierung.",
+   "en": "Germany has freedom of opinion. It is set out in Article 5 of the Basic Law (the constitution). Everyone may say, write and spread their opinion, for example at demonstrations or on the internet. This includes criticism of the government."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Meinungsfreiheit",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320781/meinungsfreiheit/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 5",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g002",
@@ -65,11 +75,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Eltern können bis zum 14. Lebensjahr ihres Kindes entscheiden, ob es am Religionsunterricht teilnimmt; danach entscheidet das Kind selbst.",
-   "en": "Under German law, parents have the right to decide whether their child participates in religious education at school until the child turns 14. After age 14, the child can decide for themselves whether to attend religious classes (this is called \"Religionsmündigkeit\" — religious maturity). All other school subjects like history, politics, and languages are mandatory."
+   "de": "Artikel 7 des Grundgesetzes sagt: Die Erziehungsberechtigten, meistens die Eltern, bestimmen, ob ihr Kind am Religionsunterricht teilnimmt. Das passt zur Religionsfreiheit: Der Staat darf niemandem eine Religion aufzwingen.",
+   "en": "Article 7 of the Basic Law says that the parents or guardians decide whether their child attends religious education. This fits with freedom of religion: the state may not force a religion on anyone."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on Basic Law, bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "Grundgesetz, Artikel 7",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   },
+   {
+    "name": "bpb, Recht A-Z: Religionsfreiheit",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/323950/religionsfreiheit/"
+   }
+  ]
  },
  {
   "id": "g003",
@@ -101,11 +121,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Ein Rechtsstaat bedeutet, dass sowohl die Bürgerinnen und Bürger als auch der Staat selbst an geltende Gesetze gebunden sind.",
-   "en": "The term \"Rechtsstaat\" (rule of law / constitutional state) means that the government itself is bound by the law — it cannot act arbitrarily. Everyone, including the state and all its institutions, must follow the law. This principle is a cornerstone of German democracy and is established in the Basic Law."
+   "de": "In einem Rechtsstaat muss sich nicht nur die Bevölkerung an die Gesetze halten, sondern auch der Staat selbst. Regierung, Behörden, Polizei und Gerichte sind an Recht und Gesetz gebunden (Artikel 20 Grundgesetz). Unabhängige Gerichte kontrollieren das, und so werden die Rechte der Menschen geschützt.",
+   "en": "In a state governed by the rule of law, not only the people but also the state itself must obey the law. Government, authorities, police and courts are bound by law (Article 20 of the Basic Law). Independent courts check this, which protects people's rights."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Rechtsstaat",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321020/rechtsstaat/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 20",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g004",
@@ -137,11 +167,25 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Die Meinungsfreiheit ist eines der in Deutschland garantierten Grundrechte.",
-   "en": "Freedom of expression (Meinungsfreiheit) is a fundamental right protected by Article 5 of the Basic Law. The other options — the right to bear arms, vigilantism (literally \"fist law\"), and self-help justice — are not fundamental rights in Germany. In fact, vigilantism and self-help justice are illegal. Germany does not have a constitutional right to bear arms like the United States."
+   "de": "Die Meinungsfreiheit ist ein Grundrecht und steht in Artikel 5 des Grundgesetzes. Grundrechte stehen am Anfang der Verfassung. Sie schützen die Menschen vor allem gegen Eingriffe des Staates.",
+   "en": "Freedom of opinion is a basic right, set out in Article 5 of the Basic Law. The basic rights stand at the beginning of the constitution. Above all, they protect people against interference by the state."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Meinungsfreiheit",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320781/meinungsfreiheit/"
+   },
+   {
+    "name": "bpb, Recht A-Z: Grundrechte",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/323516/grundrechte/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 5",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g005",
@@ -173,11 +217,21 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Freie Wahlen bedeuten, dass niemand beim Wählen beeinflusst, gezwungen oder benachteiligt werden darf.",
-   "en": "German elections follow five principles: they are universal, direct, free, equal, and secret (allgemein, unmittelbar, frei, gleich, geheim). \"Free\" means voters cannot be pressured, bribed, or forced to vote in any particular way. There is no compulsory voting in Germany — voting is a right, not an obligation. Accepting money for votes is illegal."
+   "de": "Wahlen in Deutschland sind allgemein, unmittelbar, frei, gleich und geheim (Artikel 38 Grundgesetz). \"Frei\" bedeutet: Niemand darf Druck auf die Wählerinnen und Wähler ausüben. Man entscheidet selbst, wen man wählt, und hat dadurch keine Nachteile.",
+   "en": "Elections in Germany are general, direct, free, equal and secret (Article 38 of the Basic Law). \"Free\" means that nobody may put pressure on voters. You decide yourself whom to vote for and suffer no disadvantage because of it."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlgrundsätze",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321372/wahlgrundsaetze/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 38",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g006",
@@ -209,11 +263,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Die deutsche Verfassung heißt Grundgesetz.",
-   "en": "The German constitution is called the \"Grundgesetz\" (Basic Law). It was adopted on May 23, 1949 and was originally intended as a temporary constitution for West Germany until reunification. After reunification in 1990, it became the constitution for all of Germany. It was deliberately not called \"Verfassung\" (constitution) to emphasize its provisional nature, but today it functions fully as Germany's constitution."
+   "de": "Die Verfassung Deutschlands heißt Grundgesetz, abgekürzt GG. Es gilt seit der Gründung der Bundesrepublik im Jahr 1949. Darin stehen die wichtigsten Regeln des Landes, am Anfang die Grundrechte.",
+   "en": "Germany's constitution is called the Basic Law (Grundgesetz, GG). It has been in force since the Federal Republic was founded in 1949. It contains the country's most important rules, beginning with the basic rights."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Grundgesetz",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320442/grundgesetz/"
+   }
+  ]
  },
  {
   "id": "g007",
@@ -245,11 +305,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Die Glaubens- und Gewissensfreiheit ist ein durch das Grundgesetz garantiertes Grundrecht.",
-   "en": "Freedom of faith and conscience (Article 4 of the Basic Law) is a fundamental right in Germany. While the right to work and housing are important societal goals, they are not guaranteed as fundamental rights in the Basic Law. The right to entertainment is not a constitutional right at all."
+   "de": "Artikel 4 des Grundgesetzes schützt die Freiheit des Glaubens und des Gewissens. Jeder darf seine Religion frei wählen und ausüben. Auch darf niemand gegen sein Gewissen zum Kriegsdienst mit der Waffe gezwungen werden.",
+   "en": "Article 4 of the Basic Law protects freedom of faith and conscience. Everyone may choose and practise their religion freely. Nobody may be forced to do armed military service against their conscience."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on Basic Law, bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "Grundgesetz, Artikel 4",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   },
+   {
+    "name": "bpb, Recht A-Z: Religionsfreiheit",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/323950/religionsfreiheit/"
+   }
+  ]
  },
  {
   "id": "g008",
@@ -281,11 +351,29 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Das Grundgesetz garantiert die Würde des Menschen, Meinungsfreiheit und Gleichheit vor dem Gesetz — nicht aber materielle Gleichheit ('gleich viel Geld').",
-   "en": "The Basic Law guarantees human dignity (Article 1), freedom of expression (Article 5), and equality before the law (Article 3). However, it does NOT guarantee that everyone should have the same amount of money. Germany has a social market economy which allows for economic differences while providing a social safety net."
+   "de": "Das Grundgesetz garantiert zum Beispiel die Menschenwürde (Artikel 1), die Gleichheit vor dem Gesetz (Artikel 3) und die Meinungsfreiheit (Artikel 5). Dass alle gleich viel Geld haben sollen, steht nicht darin. Gleiche Rechte bedeuten nicht gleiches Einkommen.",
+   "en": "The Basic Law guarantees, for example, human dignity (Article 1), equality before the law (Article 3) and freedom of opinion (Article 5). It does not say that everyone should have the same amount of money. Equal rights do not mean equal income."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Grundgesetz",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320442/grundgesetz/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 1",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   },
+   {
+    "name": "Grundgesetz, Artikel 3",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   },
+   {
+    "name": "Grundgesetz, Artikel 5",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g009",
@@ -317,11 +405,21 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Das Asylrecht ist ein Grundrecht, das in Deutschland ausschließlich für Ausländerinnen und Ausländer gilt.",
-   "en": "The right to asylum (Article 16a of the Basic Law) is the only fundamental right that applies exclusively to foreigners. It gives politically persecuted people the right to seek protection in Germany. All other listed rights — family protection, human dignity, and freedom of opinion — apply to all people in Germany, regardless of nationality."
+   "de": "Artikel 16a des Grundgesetzes sagt: \"Politisch Verfolgte genießen Asylrecht.\" Asyl bedeutet Schutz für Menschen, die in ihrem Land zum Beispiel wegen ihrer Religion oder politischen Überzeugung verfolgt werden. Dieses Recht richtet sich an Ausländerinnen und Ausländer. Es hat Grenzen, etwa bei einer Einreise über sichere Drittstaaten.",
+   "en": "Article 16a of the Basic Law says: \"Persons persecuted on political grounds shall have the right of asylum.\" Asylum means protection for people who are persecuted in their own country, for example because of their religion or political views. This right is meant for foreigners. It has limits, for instance for people who enter through safe third countries."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Asyl",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319859/asyl/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 16a",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g010",
@@ -353,11 +451,29 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Eine Geldstrafe ist mit dem Grundgesetz vereinbar — Prügelstrafe, Folter und die Todesstrafe sind verboten.",
-   "en": "Among the listed options, only fines (Geldstrafe) are compatible with the Basic Law. Corporal punishment, torture, and the death penalty are all prohibited. Article 102 explicitly states: \"The death penalty is abolished.\" Article 1 (human dignity) and Article 104 prohibit torture and physical punishment by the state."
+   "de": "Eine Geldstrafe ist mit dem Grundgesetz vereinbar. Die Todesstrafe ist abgeschafft (Artikel 102). Festgehaltene Menschen dürfen weder körperlich noch seelisch misshandelt werden (Artikel 104), Folter ist also verboten.",
+   "en": "A fine is compatible with the Basic Law. The death penalty has been abolished (Article 102). People in detention may not be mistreated physically or mentally (Article 104), so torture is forbidden."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Todesstrafe",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321246/todesstrafe/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Folter",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320309/folter/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 102",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   },
+   {
+    "name": "Grundgesetz, Artikel 104",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g011",
@@ -389,11 +505,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Die Verfassung der Bundesrepublik Deutschland wird Grundgesetz genannt.",
-   "en": "The German constitution is called the \"Grundgesetz\" (Basic Law). It was enacted in 1949 and serves as the supreme law of Germany. All other laws must comply with the Basic Law, and the Federal Constitutional Court (Bundesverfassungsgericht) ensures this."
+   "de": "Die Verfassung der Bundesrepublik Deutschland heißt Grundgesetz. Der Name wurde 1949 gewählt. Das Grundgesetz steht über allen anderen Gesetzen und enthält die Grundrechte und den Aufbau des Staates.",
+   "en": "The constitution of the Federal Republic of Germany is called the Basic Law (Grundgesetz). The name dates from 1949. It contains the basic rights and the structure of the state, and it is the country's most important set of rules."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Grundgesetz",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320442/grundgesetz/"
+   }
+  ]
  },
  {
   "id": "g012",
@@ -425,11 +547,25 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Die Pressefreiheit ist ein unveräußerliches Grundrecht und kann nicht abgeschafft werden, auch nicht durch eine Mehrheit im Bundestag.",
-   "en": "Press freedom is a fundamental right under Article 5 of the Basic Law. The essence of a fundamental right may never be touched (Article 19(2)), and the principles of democracy and human dignity are protected by the \"eternity clause\" (Ewigkeitsklausel, Article 79(3)): not even a unanimous parliament can remove them. That is why no party can abolish press freedom."
+   "de": "Die Pressefreiheit ist ein Grundrecht (Artikel 5 Grundgesetz). Ein Grundrecht darf zwar in bestimmten Fällen durch Gesetze eingeschränkt werden, aber in seinem Kern darf es nie angetastet werden (Artikel 19). Eine Partei kann die Pressefreiheit deshalb nicht abschaffen.",
+   "en": "Freedom of the press is a basic right (Article 5 of the Basic Law). A basic right may be limited by law in certain cases, but its essence may never be touched (Article 19). A party therefore cannot abolish freedom of the press."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Pressefreiheit",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320963/pressefreiheit/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 5",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   },
+   {
+    "name": "Grundgesetz, Artikel 19",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g013",
@@ -461,11 +597,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Im Parlament bezeichnet 'Opposition' alle Abgeordneten, die nicht zur Regierungspartei bzw. den Regierungsparteien gehören.",
-   "en": "The opposition consists of all parties and their members in parliament who are not part of the government coalition. The opposition plays a crucial role in German democracy: it monitors the government, proposes alternatives, and holds the ruling parties accountable. A strong opposition is considered essential for a healthy democracy."
+   "de": "Zur Opposition gehören die Parteien, die im Parlament sitzen, aber nicht mitregieren. Das Wort kommt aus dem Lateinischen und bedeutet Widerspruch. Die Opposition ist wichtig für die Demokratie, weil sie die Regierung kontrolliert.",
+   "en": "The opposition consists of the parties that sit in parliament but are not part of the government. The word comes from Latin and means being against. The opposition matters in a democracy because it keeps a check on the government."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Opposition",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320884/opposition/"
+   }
+  ]
  },
  {
   "id": "g014",
@@ -497,11 +639,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Meinungsfreiheit erlaubt es, die eigene Meinung frei zu äußern — verboten sind aber z. B. das öffentliche Zeigen verfassungsfeindlicher Symbole.",
-   "en": "Freedom of speech means you can express your opinions freely, including on the internet and even against the government. However, this right has limits: you cannot insult individuals (that is a criminal offense called \"Beleidigung\"), and displaying symbols of banned organizations like the Nazis, Hamas, or ISIS is illegal in Germany. Note that this question was updated to include Hamas and Islamic State references in recent catalog versions."
+   "de": "Die Meinungsfreiheit nach Artikel 5 des Grundgesetzes gilt für alle Wege: Man darf seine Meinung in Wort, Schrift und Bild äußern, also auch im Internet. Sie hat aber Grenzen, zum Beispiel durch allgemeine Gesetze, den Jugendschutz und die persönliche Ehre.",
+   "en": "Freedom of opinion under Article 5 of the Basic Law covers every channel: you may express your opinion in speech, writing and pictures, so also on the internet. It has limits, however, set by general laws, the protection of young people and personal honour."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Meinungsfreiheit",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320781/meinungsfreiheit/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 5",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g015",
@@ -533,11 +685,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Das deutsche Grundgesetz verbietet Zwangsarbeit.",
-   "en": "The Basic Law explicitly prohibits forced labor (Zwangsarbeit) in Article 12. Military service, free choice of profession, and working abroad are all permitted. In fact, free choice of profession is itself a fundamental right (Article 12). Germany historically experienced forced labor during the Nazi era, which is why this prohibition is explicitly stated."
+   "de": "Artikel 12 des Grundgesetzes schützt die freie Wahl von Beruf und Arbeitsplatz. Niemand darf zu einer bestimmten Arbeit gezwungen werden, und Zwangsarbeit ist verboten. Sie ist nur erlaubt, wenn ein Gericht eine Freiheitsstrafe angeordnet hat.",
+   "en": "Article 12 of the Basic Law protects the free choice of occupation and workplace. Nobody may be compelled to do particular work, and forced labour is banned. It is permitted only for people whose liberty has been taken away by a court."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "Grundgesetz, Artikel 12",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g016",
@@ -569,11 +727,25 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Die Meinungsfreiheit ist eingeschränkt, wenn falsche Tatsachenbehauptungen über konkrete Personen öffentlich verbreitet werden.",
-   "en": "While freedom of speech is a fundamental right, it has limits. Spreading false claims about specific individuals (defamation/slander) can be a criminal offense. However, criticizing the government, discussing religions, or criticizing the state are all protected by freedom of speech. The balance between free speech and personal rights is an important principle in German law."
+   "de": "Die Meinungsfreiheit endet dort, wo andere Menschen in ihrer Ehre verletzt werden (Artikel 5 Absatz 2 Grundgesetz). Wer falsche Behauptungen über eine Person verbreitet, kann sich strafbar machen, zum Beispiel wegen übler Nachrede oder Verleumdung.",
+   "en": "Freedom of opinion ends where it damages other people's honour (Article 5(2) of the Basic Law). Spreading false claims about a person can be a criminal offence, for example defamation or slander."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Meinungsfreiheit",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320781/meinungsfreiheit/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 5",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   },
+   {
+    "name": "bpb, Recht A-Z: Beleidigung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/323119/beleidigung/"
+   }
+  ]
  },
  {
   "id": "g017",
@@ -605,11 +777,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Die deutschen Gesetze verbieten die Ungleichbehandlung von Bürgerinnen und Bürgern durch den Staat.",
-   "en": "German law prohibits the state from treating citizens unequally (discrimination). This is established in Article 3 of the Basic Law: \"All persons are equal before the law.\" Freedom of opinion, the right to petition, and freedom of assembly are all protected rights — they are NOT prohibited."
+   "de": "Artikel 3 des Grundgesetzes sagt: Alle Menschen sind vor dem Gesetz gleich. Niemand darf zum Beispiel wegen Geschlecht, Herkunft, Sprache, Glauben, politischer Anschauung oder Behinderung benachteiligt werden. Der Staat muss alle gleich behandeln.",
+   "en": "Article 3 of the Basic Law says that all people are equal before the law. Nobody may be disadvantaged because of, for example, sex, origin, language, faith, political views or disability. The state must treat everyone equally."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on Basic Law, bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "Grundgesetz, Artikel 3",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Diskriminierung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320120/diskriminierung/"
+   }
+  ]
  },
  {
   "id": "g018",
@@ -641,11 +823,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Artikel 1 des Grundgesetzes garantiert die Unantastbarkeit der Menschenwürde.",
-   "en": "Article 1 of the Basic Law states: \"Die Würde des Menschen ist unantastbar\" — \"Human dignity shall be inviolable.\" This is the most important article in the entire constitution and is protected by the eternity clause (it can never be changed or removed). The right to life is in Article 2, freedom of religion in Article 4, and freedom of expression in Article 5."
+   "de": "Artikel 1 des Grundgesetzes beginnt mit dem Satz: \"Die Würde des Menschen ist unantastbar.\" Alle staatlichen Stellen müssen die Würde achten und schützen. Sie ist der oberste Wert der Verfassung.",
+   "en": "Article 1 of the Basic Law begins: \"Human dignity shall be inviolable.\" All state authorities must respect and protect it. It is the highest value of the constitution."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Würde / Menschenwürde",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321468/wuerde-menschenwuerde/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 1",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g019",
@@ -677,11 +869,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Das Recht der Freizügigkeit bedeutet, dass man seinen Wohnort in Deutschland frei wählen darf.",
-   "en": "\"Freizügigkeit\" (freedom of movement, Article 11 of the Basic Law) means that German citizens have the right to freely choose where to live and work within Germany. This was historically significant because in the GDR (East Germany), citizens were not free to choose their residence or travel freely. The right to change professions is covered by Article 12 (freedom of occupation)."
+   "de": "\"Freizügigkeit\" bedeutet, dass man sich frei bewegen und selbst wählen darf, wo man wohnt (Artikel 11 Grundgesetz). Nur in besonderen Ausnahmefällen darf ein Gesetz das einschränken, zum Beispiel bei Seuchen oder Naturkatastrophen. In der EU darf man auch in anderen Mitgliedsstaaten wohnen und arbeiten.",
+   "en": "\"Freedom of movement\" means that you may move freely and choose where you live (Article 11 of the Basic Law). Only in special cases may a law restrict this, for example during epidemics or natural disasters. Within the EU you may also live and work in other member states."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Reisefreiheit/ Freizügigkeit",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321039/reisefreiheit-freizuegigkeit/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 11",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g020",
@@ -713,11 +915,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Eine Partei, die eine Diktatur errichten will, verstößt gegen die freiheitlich-demokratische Grundordnung und ist damit verfassungswidrig.",
-   "en": "Any party that aims to establish a dictatorship is unconstitutional (verfassungswidrig). The Basic Law protects Germany's democratic order, and Article 21 allows the Federal Constitutional Court to ban parties that seek to undermine or abolish the free democratic basic order. This provision exists because of Germany's experience with the Nazi party, which used democratic processes to destroy democracy itself."
+   "de": "Eine Diktatur widerspricht der freiheitlichen demokratischen Grundordnung. Parteien, die diese Ordnung beseitigen wollen, sind verfassungswidrig (Artikel 21 Grundgesetz). Ob eine Partei verboten wird, entscheidet nur das Bundesverfassungsgericht.",
+   "en": "A dictatorship contradicts the free democratic basic order. Parties that want to abolish this order are unconstitutional (Article 21 of the Basic Law). Only the Federal Constitutional Court can decide to ban a party."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Parteienverbot",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320914/parteienverbot/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 21",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g021",
@@ -755,11 +967,21 @@
    }
   },
   "explanation": {
-   "de": "Das richtige Bild zeigt den einköpfigen Bundesadler auf goldenem Schild, das offizielle Wappen der Bundesrepublik Deutschland.",
-   "en": "The coat of arms of Germany (Bundeswappen) features a black eagle with red beak and claws on a golden (yellow) shield. The eagle has been a symbol of German sovereignty for centuries, dating back to the Holy Roman Empire. The current design was adopted in 1950 for the Federal Republic of Germany."
+   "de": "Das Wappen der Bundesrepublik Deutschland zeigt den Bundesadler. Der Adler ist das traditionsreichste deutsche Staatssymbol, seine Geschichte reicht bis in das Heilige Römische Reich zurück. Die Nationalflagge ist dagegen schwarz, rot und gold gestreift.",
+   "en": "The coat of arms of the Federal Republic of Germany shows the federal eagle. The eagle is Germany's oldest state symbol, with a history going back to the Holy Roman Empire. The national flag, by contrast, has black, red and gold stripes."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Bundestag",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Flagge",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320301/flagge/"
+   },
+   {
+    "name": "Bundestag: Der Bundesadler als staatliches Symbol",
+    "url": "https://www.bundestag.de/webarchiv/textarchiv/2016/kw33-bundesadler-434166"
+   }
+  ]
  },
  {
   "id": "g022",
@@ -791,11 +1013,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "In einer Republik gibt es keinen König und keine Königin: Das Staatsoberhaupt, der Bundespräsident, wird auf Zeit gewählt. Das steht schon im Namen „Bundesrepublik Deutschland“.",
-   "en": "Germany is a republic, meaning its head of state (the Federal President) is elected, not a hereditary monarch. Germany became a republic in 1918 when Kaiser Wilhelm II abdicated at the end of World War I. The Weimar Republic was followed by the Nazi dictatorship, and after WWII, the Federal Republic of Germany was established in 1949."
+   "de": "Deutschland ist eine Republik. In einer Republik geht die oberste Gewalt vom Volk aus, und gewählte Vertreterinnen und Vertreter regieren. Das zeigt auch der Name \"Bundesrepublik Deutschland\". Das Gegenteil wäre zum Beispiel eine Monarchie mit einem König.",
+   "en": "Germany is a republic. In a republic, supreme power comes from the people, and elected representatives govern. The name \"Federal Republic of Germany\" shows this. The opposite would be, for example, a monarchy with a king."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Republik",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321053/republik/"
+   }
+  ]
  },
  {
   "id": "g023",
@@ -827,11 +1055,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Die meisten Erwerbstätigen in Deutschland sind bei einer Firma oder Behörde angestellt, nicht selbstständig.",
-   "en": "The vast majority of working people in Germany are employees (Arbeitnehmer) working for companies or government agencies. While small family businesses and self-employment exist, most people are in regular employment relationships with companies, institutions, or public authorities. Volunteering (Ehrenamt) is unpaid and not counted as employment."
+   "de": "Die meisten Erwerbstätigen sind Arbeitnehmerinnen und Arbeitnehmer: Sie haben einen Arbeitsvertrag mit einer Firma oder sind bei einer Behörde beschäftigt. Nach dem Statistischen Bundesamt gab es 2025 im Durchschnitt 42,3 Millionen Arbeitnehmer, aber nur 3,7 Millionen Selbstständige und mithelfende Familienangehörige.",
+   "en": "Most people in work are employees: they have an employment contract with a company or work for a public authority. According to the Federal Statistical Office, in 2025 there were on average 42.3 million employees but only 3.7 million self-employed people and family workers."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on Destatis, bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "Destatis: Erwerbstätigenzahl im Jahr 2025 fast unverändert",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/01/PD26_001_13321.html"
+   },
+   {
+    "name": "bpb: Arbeitnehmer",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/lexikon-der-wirtschaft/18651/arbeitnehmer/"
+   }
+  ]
  },
  {
   "id": "g024",
@@ -863,11 +1101,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Die Bundesrepublik Deutschland hat 16 Bundesländer.",
-   "en": "Germany consists of 16 federal states (Bundesländer): Baden-Württemberg, Bavaria, Berlin, Brandenburg, Bremen, Hamburg, Hesse, Mecklenburg-Western Pomerania, Lower Saxony, North Rhine-Westphalia, Rhineland-Palatinate, Saarland, Saxony, Saxony-Anhalt, Schleswig-Holstein, and Thuringia. Three of these (Berlin, Hamburg, Bremen) are city-states (Stadtstaaten)."
+   "de": "Die Bundesrepublik Deutschland hat 16 Bundesländer. Drei davon sind Stadtstaaten: Berlin, Hamburg und Bremen. Die Macht ist zwischen dem Bund und den Ländern aufgeteilt.",
+   "en": "The Federal Republic of Germany has 16 federal states. Three of them are city states: Berlin, Hamburg and Bremen. Power is divided between the federation and the states."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesländer / Föderalismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319981/bundeslaender-foederalismus/"
+   }
+  ]
  },
  {
   "id": "g025",
@@ -899,11 +1143,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Elsass-Lothringen ist kein deutsches Bundesland, sondern eine historische Region in Frankreich.",
-   "en": "Alsace-Lorraine (Elsass-Lothringen) is not a German federal state — it is a region in France. It was part of Germany from 1871 to 1918 and again during the Nazi occupation (1940–1945), but has been French territory since the end of WWII. All the other options are legitimate German federal states."
+   "de": "Elsass-Lothringen ist kein deutsches Bundesland. Das Elsass und Lothringen sind Regionen in Frankreich. Deutschland hat 16 Bundesländer, zum Beispiel Bayern, Brandenburg und Nordrhein-Westfalen.",
+   "en": "Alsace-Lorraine is not a German federal state. Alsace and Lorraine are regions in France. Germany has 16 states, for example Bavaria, Brandenburg and North Rhine-Westphalia."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesländer / Föderalismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319981/bundeslaender-foederalismus/"
+   }
+  ]
  },
  {
   "id": "g026",
@@ -935,11 +1185,25 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Deutschland ist laut Grundgesetz ein demokratischer und sozialer Bundesstaat.",
-   "en": "Article 20 of the Basic Law defines Germany as a \"demokratischer und sozialer Bundesstaat\" — a democratic and social federal state. This means Germany is democratic (power comes from the people), social (the state provides for those in need), and federal (power is shared between the central government and the 16 states). Germany is neither communist, monarchist, nor socialist."
+   "de": "Artikel 20 des Grundgesetzes sagt: \"Die Bundesrepublik Deutschland ist ein demokratischer und sozialer Bundesstaat.\" Demokratisch heißt, die Macht geht vom Volk aus. Sozial heißt, der Staat hilft Menschen in Not, etwa bei Krankheit oder Arbeitslosigkeit. Bundesstaat heißt, er besteht aus mehreren Ländern.",
+   "en": "Article 20 of the Basic Law says: \"The Federal Republic of Germany is a democratic and social federal state.\" Democratic means power comes from the people. Social means the state helps people in need, for example in illness or unemployment. Federal means it is made up of several states."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesstaat / Bund",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319993/bundesstaat-bund/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 20",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Sozialstaat",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321148/sozialstaat/"
+   }
+  ]
  },
  {
   "id": "g027",
@@ -971,11 +1235,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Deutschland ist ein Bundesstaat, bestehend aus 16 Bundesländern.",
-   "en": "Germany is a federal state (Bundesstaat), meaning it is composed of several partially sovereign states (Bundesländer) that share power with the central government. The GDR (East Germany) was a socialist state, but unified Germany is not. Germany has not been a monarchy since 1918 and has not been a dictatorship since 1945."
+   "de": "In einem Bundesstaat schließen sich mehrere Staaten zu einem Gesamtstaat zusammen. In Deutschland sind das die 16 Bundesländer mit eigenen Regierungen. Die Aufgaben sind zwischen dem Bund und den Ländern aufgeteilt.",
+   "en": "In a federal state, several states join to form one overall state. In Germany these are the 16 federal states, each with its own government. Tasks are shared between the federation and the states."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesstaat / Bund",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319993/bundesstaat-bund/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesländer / Föderalismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319981/bundeslaender-foederalismus/"
+   }
+  ]
  },
  {
   "id": "g028",
@@ -1007,11 +1281,25 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Der Bundestag wird direkt vom wahlberechtigten Volk gewählt.",
-   "en": "Members of the Bundestag (German parliament) are elected directly by the eligible voters (wahlberechtigtes Volk). Every German citizen aged 18 or older has the right to vote in federal elections. Elections are held every four years. The military, business sector, and government administration have no special role in electing parliament members."
+   "de": "Die Abgeordneten des Bundestages werden direkt vom wahlberechtigten Volk gewählt, in der Regel alle vier Jahre. Wählen dürfen deutsche Staatsangehörige ab 18 Jahren (Artikel 38 Grundgesetz).",
+   "en": "The members of the Bundestag are elected directly by the eligible voters, normally every four years. German citizens aged 18 or over may vote (Article 38 of the Basic Law)."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundestagswahl",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/340122/bundestagswahl/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Deutscher Bundestag",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320096/deutscher-bundestag/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 38",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g029",
@@ -1043,11 +1331,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Der Adler ist das Wappentier der Bundesrepublik Deutschland.",
-   "en": "The eagle (Adler) is the heraldic animal of Germany, known as the \"Bundesadler\" (Federal Eagle). It has been a symbol of German authority since the Holy Roman Empire. The Berlin bear is the symbol of the city of Berlin, the lion appears on the coat of arms of several German states (like Bavaria and Hesse), and the horse is the symbol of Lower Saxony."
+   "de": "Das Wappentier Deutschlands ist der Adler, der Bundesadler. Er ist das traditionsreichste deutsche Staatssymbol und stand schon im Wappen der Könige im Heiligen Römischen Reich.",
+   "en": "Germany's heraldic animal is the eagle, known as the federal eagle. It is the oldest German state symbol and already appeared in the arms of the kings of the Holy Roman Empire."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Bundestag",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Flagge",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320301/flagge/"
+   },
+   {
+    "name": "Bundestag: Der Bundesadler als staatliches Symbol",
+    "url": "https://www.bundestag.de/webarchiv/textarchiv/2016/kw33-bundesadler-434166"
+   }
+  ]
  },
  {
   "id": "g030",
@@ -1079,11 +1377,25 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Pressezensur ist kein Merkmal unserer Demokratie — im Gegenteil, Deutschland garantiert Pressefreiheit.",
-   "en": "Press censorship (Pressezensur) is NOT a feature of democracy — it is the opposite. In a democracy, the press must be free to report without government censorship. Regular elections, freedom of opinion, and multiple parties are all essential features of a functioning democracy. Press freedom is specifically protected by Article 5 of the Basic Law."
+   "de": "In einer Demokratie dürfen sich die Menschen frei informieren und ihre Meinung sagen. Pressezensur, also die staatliche Kontrolle darüber, was Medien berichten dürfen, gibt es in undemokratischen Staaten. Das Grundgesetz sagt: \"Eine Zensur findet nicht statt.\"",
+   "en": "In a democracy people may inform themselves freely and speak their mind. Press censorship, meaning state control over what the media may report, exists in undemocratic states. The Basic Law says there shall be no censorship."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Demokratie",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320071/demokratie/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Zensur",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321475/zensur/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Pressefreiheit",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320963/pressefreiheit/"
+   }
+  ]
  },
  {
   "id": "g031",
@@ -1115,11 +1427,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Meist erreicht keine Partei allein die Mehrheit der Sitze. Dann schließen sich zwei oder mehr Parteien zu einer Koalition zusammen und halten ihre gemeinsamen Ziele in einem Koalitionsvertrag fest. Eine Fraktion ist dagegen die Gruppe der Abgeordneten einer Partei im Parlament.",
-   "en": "When two or more parties work together to form a government, this alliance is called a \"Koalition\" (coalition). Since no single party usually wins an absolute majority in German elections, coalitions are very common. The parties negotiate a coalition agreement (Koalitionsvertrag) that outlines their shared political goals. A \"Fraktion\" is a parliamentary group of one party, and a \"Ministerium\" is a government ministry."
+   "de": "Wenn eine Partei allein keine Mehrheit hat, regieren mehrere Parteien zusammen. Dieses Bündnis heißt Koalition. Die Parteien halten ihre Ziele meistens in einem Koalitionsvertrag fest.",
+   "en": "When one party does not have a majority on its own, several parties govern together. This alliance is called a coalition. The parties usually write down their goals in a coalition agreement."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Koalition",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320641/koalition/"
+   }
+  ]
  },
  {
   "id": "g032",
@@ -1151,11 +1469,21 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Es gibt drei staatliche Gewalten: Gesetzgebung (Legislative), Regierung und Verwaltung (Exekutive) und Rechtsprechung (Judikative). Die Presse ist unabhängig vom Staat. Man nennt sie manchmal „vierte Gewalt“, weil sie die Politik kritisch beobachtet, sie ist aber keine Staatsgewalt.",
-   "en": "Germany has three branches of government (Gewaltenteilung): Legislative (Gesetzgebung — makes laws, e.g., Bundestag), Executive (Regierung — enforces laws, e.g., government/police), and Judiciary (Rechtsprechung — interprets laws, e.g., courts). The press is NOT a branch of state power. However, the media is sometimes informally called the \"fourth estate\" (vierte Gewalt) because of its important watchdog role."
+   "de": "Die Staatsgewalt ist dreigeteilt: Legislative (Gesetzgebung), Exekutive (ausführende Gewalt) und Judikative (Rechtsprechung). Die Presse gehört nicht dazu. Weil Medien den Staat beobachten und kontrollieren, nennt man sie manchmal \"vierte Gewalt\", sie sind aber keine staatliche Gewalt.",
+   "en": "State power is divided into three: the legislature (making laws), the executive (carrying them out) and the judiciary (the courts). The press is not one of them. Because the media watch and check the state, they are sometimes called the \"fourth power\", but they are not a branch of the state."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gewaltenteilung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320410/gewaltenteilung/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Vierte Gewalt",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321342/vierte-gewalt/"
+   }
+  ]
  },
  {
   "id": "g033",
@@ -1187,11 +1515,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "In Deutschland gibt es keine Staatskirche. Der Staat muss gegenüber allen Religionen neutral sein, und die Religionsgemeinschaften regeln ihre Angelegenheiten selbst. In einigen Bereichen arbeiten beide zusammen, zum Beispiel beim Religionsunterricht.",
-   "en": "Germany practices separation of church and state. While Germany is not as strictly secular as France (churches can collect taxes through the state, and religious education is offered in public schools), the state and religious communities are constitutionally separate. No religion has governmental authority, and the state does not favor any particular religion."
+   "de": "In Deutschland gibt es keine Staatskirche. Das steht in Artikel 137 der Weimarer Verfassung, der durch Artikel 140 Teil des Grundgesetzes ist. Staat und Religionsgemeinschaften sind getrennt, und jeder darf frei glauben.",
+   "en": "Germany has no state church. This is laid down in Article 137 of the Weimar Constitution, which Article 140 makes part of the Basic Law. State and religious communities are separate, and everyone is free in what they believe."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on gesetze-im-internet.de, bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "gesetze-im-internet.de: Art. 140 GG mit Art. 137 Weimarer Verfassung",
+    "url": "https://www.gesetze-im-internet.de/gg/art_140.html"
+   },
+   {
+    "name": "bpb, Politiklexikon: Staatskirche",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/18272/staatskirche/"
+   }
+  ]
  },
  {
   "id": "g034",
@@ -1223,11 +1561,21 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Deutschland ist eine Republik: Das Staatsoberhaupt ist die gewählte Bundespräsidentin oder der gewählte Bundespräsident. Der letzte deutsche Kaiser, Wilhelm II., dankte im November 1918 ab. Demokratie, Rechtsstaat und Sozialstaat gehören dagegen zu den Grundprinzipien des Grundgesetzes.",
-   "en": "Germany is NOT a monarchy. It is a democracy, a constitutional state (Rechtsstaat), and a welfare state (Sozialstaat). Germany ended its monarchy in 1918 when Kaiser Wilhelm II abdicated at the end of World War I. Since then, Germany has been a republic with an elected head of state (the Federal President)."
+   "de": "In einer Monarchie steht ein König oder eine Königin an der Spitze, und das Amt wird oft in der Familie vererbt. Deutschland ist keine Monarchie, sondern eine Republik mit gewählten Vertreterinnen und Vertretern.",
+   "en": "In a monarchy, a king or queen is at the head, and the office is often inherited within the family. Germany is not a monarchy but a republic with elected representatives."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Monarchie",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320809/monarchie/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Republik",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321053/republik/"
+   }
+  ]
  },
  {
   "id": "g035",
@@ -1259,11 +1607,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Sozialabgaben sind Beiträge, die direkt vom Lohn abgezogen werden. Beschäftigte und Arbeitgeber zahlen sie in der Regel gemeinsam. Damit werden Kranken-, Pflege-, Renten- und Arbeitslosenversicherung bezahlt; die Unfallversicherung tragen die Arbeitgeber allein.",
-   "en": "Social insurance in Germany is financed through social security contributions (Sozialabgaben), which are automatically deducted from employees' gross salaries. Both employers and employees contribute approximately equal shares. These contributions fund health insurance, pension insurance, unemployment insurance, long-term care insurance, and accident insurance. Church tax is a separate voluntary payment, and donations/membership fees play no role in public social insurance."
+   "de": "Die Sozialversicherung wird vor allem durch Beiträge finanziert, die Sozialabgaben. Wie hoch sie sind, hängt vom Einkommen ab. Arbeitnehmer und Arbeitgeber zahlen in der Regel je einen Teil.",
+   "en": "Social insurance is mainly financed by contributions, known as social security contributions. Their amount depends on income. Employees and employers usually each pay a share."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Sozialversicherung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321149/sozialversicherung/"
+   }
+  ]
  },
  {
   "id": "g036",
@@ -1295,11 +1649,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Die Krankenversicherung gehört zum sozialen Netz: Sie bezahlt Arztbesuche, Medikamente und Krankenhaus, auch wenn man wenig verdient. In Deutschland ist sie Pflicht. Auto-, Gebäude- und Haftpflichtversicherung schützen vor Schäden, gehören aber nicht zur sozialen Sicherung.",
-   "en": "Health insurance (Krankenversicherung) is part of the German social security system (Sozialversicherung). It is mandatory for all residents of Germany. Car insurance, property insurance, and liability insurance are private insurances that protect against specific risks but are not part of the social security system. Germany's social insurance has five pillars: health, pension, unemployment, long-term care, and accident insurance."
+   "de": "Die Krankenversicherung gehört zur Sozialversicherung. Diese schützt vor den Folgen von Krankheit, Alter, Pflegebedürftigkeit, Unfall und Arbeitslosigkeit. Die Gemeinschaft der Versicherten hilft so dem Einzelnen in der Not.",
+   "en": "Health insurance is part of social insurance. Social insurance protects against the effects of illness, old age, need for care, accidents and unemployment. In this way the community of insured people helps the individual in times of need."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Sozialversicherung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321149/sozialversicherung/"
+   }
+  ]
  },
  {
   "id": "g037",
@@ -1331,11 +1691,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "In 13 der 16 Bundesländer heißt das Amt Ministerpräsidentin oder Ministerpräsident. Die drei Stadtstaaten haben eigene Bezeichnungen: Berlin hat eine Regierende Bürgermeisterin oder einen Regierenden Bürgermeister, Hamburg eine Erste Bürgermeisterin oder einen Ersten Bürgermeister, und in Bremen heißt das Amt Bürgermeisterin oder Bürgermeister.",
-   "en": "The heads of government in most German federal states are called \"Ministerpräsident/in\" (Minister-President). The exceptions are the three city-states: Berlin's head of government is the \"Regierende/r Bürgermeister/in\" (Governing Mayor), Hamburg's is the \"Erste/r Bürgermeister/in\" (First Mayor), and Bremen's is the \"Präsident/in des Senats und Bürgermeister/in\" (President of the Senate and Mayor)."
+   "de": "In den meisten Bundesländern heißt die Regierungschefin oder der Regierungschef Ministerpräsidentin oder Ministerpräsident. Ausnahmen sind die Stadtstaaten: In Berlin heißt das Amt Regierender Bürgermeister, in Hamburg Erster Bürgermeister, in Bremen Bürgermeister.",
+   "en": "In most federal states the head of government is called the Minister-President. The exceptions are the city states: the title is Governing Mayor in Berlin, First Mayor in Hamburg and Mayor in Bremen."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Ministerpräsident/-in",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320798/ministerpraesident-in/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Senat",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321119/senat/"
+   }
+  ]
  },
  {
   "id": "g038",
@@ -1367,11 +1737,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "So steht es in Artikel 20 des Grundgesetzes: „Die Bundesrepublik Deutschland ist ein demokratischer und sozialer Bundesstaat.“ In einem Bundesstaat bilden mehrere Länder gemeinsam einen Staat und teilen sich mit dem Bund die Aufgaben. In einem Zentralstaat entscheidet nur die Hauptstadt.",
-   "en": "As stated in Article 20 of the Basic Law, Germany is a \"demokratischer und sozialer Bundesstaat\" (democratic and social federal state). A Bundesstaat (federal state) is different from a Staatenbund (confederation — a loose alliance of independent states like the EU) and a Zentralstaat (centralized/unitary state like France). In a federal state, power is shared between a central government and regional governments."
+   "de": "Der Satz steht in Artikel 20 des Grundgesetzes: \"Die Bundesrepublik Deutschland ist ein demokratischer und sozialer Bundesstaat.\" Ein Bundesstaat besteht aus mehreren Ländern, die zusammen einen Staat bilden.",
+   "en": "The sentence is from Article 20 of the Basic Law: \"The Federal Republic of Germany is a democratic and social federal state.\" A federal state consists of several states that together form one country."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on Basic Law, bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "Grundgesetz, Artikel 20",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesstaat / Bund",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319993/bundesstaat-bund/"
+   }
+  ]
  },
  {
   "id": "g039",
@@ -1403,11 +1783,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Jedes der 16 Bundesländer hat ein eigenes Parlament, eine eigene Regierung und eine eigene Verfassung. Außenpolitik, Währung und Armee sind dagegen Sache des Bundes; die Währung ist der Euro.",
-   "en": "Each German federal state has its own state government (Landesregierung), led by a Minister-President, with its own state parliament (Landtag) and state constitution. However, states do NOT have their own foreign ministers (foreign policy is a federal matter), their own currency (Germany uses the Euro throughout), or their own military (the Bundeswehr is the sole military force for all of Germany)."
+   "de": "Jedes Bundesland hat eine eigene Regierung mit einer Regierungschefin oder einem Regierungschef und Ministerinnen und Ministern. In Berlin, Hamburg und Bremen heißt die Landesregierung Senat. Über den Bundesrat wirken die Länder auch an der Bundespolitik mit.",
+   "en": "Every federal state has its own government with a head of government and ministers. In Berlin, Hamburg and Bremen the state government is called the Senate. Through the Bundesrat the states also take part in national politics."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Landesregierung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320706/landesregierung/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesländer / Föderalismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319981/bundeslaender-foederalismus/"
+   }
+  ]
  },
  {
   "id": "g040",
@@ -1439,11 +1829,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Die Nationalhymne ist die dritte Strophe des „Liedes der Deutschen“. Den Text schrieb Hoffmann von Fallersleben 1841, die Melodie stammt von Joseph Haydn. „Freude schöner Götterfunken“ stammt aus Schillers „Ode an die Freude“, deren Vertonung die Europahymne ist, „Deutschland einig Vaterland“ kommt aus der Hymne der DDR.",
-   "en": "The German national anthem uses only the third verse of the \"Deutschlandlied\" (Song of Germany), written by August Heinrich Hoffmann von Fallersleben in 1841. It begins with \"Einigkeit und Recht und Freiheit\" (Unity and justice and freedom). \"Freude schöner Götterfunken\" is from Beethoven's \"Ode to Joy\" (the EU anthem). \"Völker, hört die Signale\" is from \"The Internationale\" (a socialist anthem). \"Deutschland einig Vaterland\" was from the GDR national anthem."
+   "de": "Die Nationalhymne beginnt mit \"Einigkeit und Recht und Freiheit für das deutsche Vaterland\". Den Text schrieb August Heinrich Hoffmann von Fallersleben 1841, die Melodie stammt von Joseph Haydn.",
+   "en": "The national anthem begins \"Unity and justice and freedom for the German fatherland\". August Heinrich Hoffmann von Fallersleben wrote the words in 1841, and the melody is by Joseph Haydn."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Deutsche Nationalhymne",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320093/deutsche-nationalhymne/"
+   }
+  ]
  },
  {
   "id": "g041",
@@ -1475,11 +1871,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Menschen haben unterschiedliche Interessen und Meinungen. Mehrere Parteien machen verschiedene Vorschläge, sodass man bei Wahlen eine echte Auswahl hat. Gibt es nur eine erlaubte Partei, ist das ein Zeichen für eine Diktatur.",
-   "en": "Multiple parties exist in a democracy to represent the diversity of opinions and interests among citizens. Different groups of people have different values, priorities, and political views, and parties serve as vehicles for channeling these views into the political process. A one-party system would not represent this diversity and is characteristic of authoritarian regimes."
+   "de": "In einer Demokratie haben die Menschen verschiedene Meinungen und Interessen. Menschen mit ähnlichen Zielen schließen sich in Parteien zusammen. Mehrere Parteien sorgen dafür, dass diese Vielfalt vertreten wird und man wählen kann. Das nennt man Pluralismus.",
+   "en": "In a democracy people hold different opinions and interests. People with similar aims join together in parties. Having several parties means this variety is represented and voters have a choice. This is called pluralism."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Parteien",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320910/parteien/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Pluralismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320943/pluralismus/"
+   }
+  ]
  },
  {
   "id": "g042",
@@ -1511,11 +1917,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Gesetze werden vom Parlament beschlossen. Auf Bundesebene ist das der Bundestag, wobei der Bundesrat mitwirkt. Die Regierung kann Gesetze vorschlagen und führt sie aus, Gerichte wenden sie an und die Polizei achtet auf ihre Einhaltung.",
-   "en": "New laws in Germany are enacted by parliament (the Bundestag, often with participation of the Bundesrat). While the government can propose laws, only parliament has the authority to pass them through a vote. Courts interpret and apply laws but do not create them. The police enforce laws but have no legislative power. This separation of powers is a fundamental principle of the Rechtsstaat."
+   "de": "Gesetze werden vom Parlament beraten und beschlossen, auf Bundesebene vom Bundestag. Vorschlagen können Gesetze die Bundesregierung, der Bundesrat oder Abgeordnete des Bundestages. Auch der Bundesrat wirkt am Gesetz mit.",
+   "en": "Laws are debated and passed by parliament, at national level by the Bundestag. Bills can be introduced by the federal government, the Bundesrat or members of the Bundestag. The Bundesrat also takes part in the process."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gesetzgebung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320402/gesetzgebung/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Parlament",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320904/parlament/"
+   }
+  ]
  },
  {
   "id": "g043",
@@ -1547,11 +1963,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Eine Partei kann nur verboten werden, wenn sie aktiv gegen die freiheitliche demokratische Grundordnung kämpft (Artikel 21 Grundgesetz). Darüber entscheidet allein das Bundesverfassungsgericht. Das geschah bisher zweimal: 1952 bei der SRP und 1956 bei der KPD. Kritik an der Regierung ist erlaubt.",
-   "en": "A party can only be banned in Germany if it actively seeks to undermine or abolish the free democratic basic order (freiheitliche demokratische Grundordnung). Only the Federal Constitutional Court (Bundesverfassungsgericht) can ban a party — no other body has this authority. Criticizing politicians, proposing new policies, or spending money on campaigns are all legitimate political activities. A notable recent example was the banning attempt against the NPD."
+   "de": "Eine Partei kann verboten werden, wenn sie gegen die Verfassung kämpft, also die freiheitliche demokratische Grundordnung beseitigen will (Artikel 21 Grundgesetz). Darüber entscheidet nur das Bundesverfassungsgericht. Die Hürden sind hoch: Bisher gab es nur zwei Verbote.",
+   "en": "A party can be banned if it fights against the constitution, meaning it wants to abolish the free democratic basic order (Article 21 of the Basic Law). Only the Federal Constitutional Court can decide this. The bar is high: there have only been two bans so far."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Parteienverbot",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320914/parteienverbot/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 21",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g044",
@@ -1583,11 +2009,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Das Staatsoberhaupt wird von der Bundesversammlung gewählt, also nicht direkt vom Volk. Die Abgeordneten des Bundestages, der Landtage und des Europäischen Parlaments wählen die Bürgerinnen und Bürger dagegen selbst.",
-   "en": "German citizens cannot directly elect the Federal President (Bundespräsident/in). The President is elected by the Federal Convention (Bundesversammlung), a special body consisting of all Bundestag members plus an equal number of delegates chosen by the state parliaments. Citizens directly elect members of the Bundestag, state parliaments (Landtage), and the European Parliament."
+   "de": "Die Bundespräsidentin oder der Bundespräsident wird nicht direkt vom Volk gewählt, sondern von der Bundesversammlung (Artikel 54 Grundgesetz). Diese besteht aus allen Abgeordneten des Bundestages und gleich vielen Personen, die von den Länderparlamenten gewählt werden. Die Amtszeit beträgt fünf Jahre.",
+   "en": "The Federal President is not elected directly by the people but by the Federal Convention (Article 54 of the Basic Law). It consists of all members of the Bundestag and an equal number of people chosen by the state parliaments. The term of office is five years."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesversammlung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320000/bundesversammlung/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 54",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g045",
@@ -1619,11 +2055,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Die Pflegeversicherung ist seit 1995 ein Teil der gesetzlichen Sozialversicherung. Sie hilft Menschen, die wegen Alter, Krankheit oder Behinderung Pflege brauchen. Die fünf Zweige sind Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung.",
-   "en": "Long-term care insurance (Pflegeversicherung) is one of the five pillars of the German social insurance system (Sozialversicherung). The five pillars are: health insurance (Krankenversicherung), pension insurance (Rentenversicherung), unemployment insurance (Arbeitslosenversicherung), long-term care insurance (Pflegeversicherung), and accident insurance (Unfallversicherung). Home contents insurance and liability insurance are private, voluntary insurances."
+   "de": "Die Pflegeversicherung gehört zur Sozialversicherung, zusammen mit der Kranken-, Renten-, Arbeitslosen- und Unfallversicherung. Sie wurde 1995 eingeführt und hilft, die Pflege von pflegebedürftigen Menschen zu bezahlen.",
+   "en": "Long-term care insurance is part of social insurance, along with health, pension, unemployment and accident insurance. It was introduced in 1995 and helps to pay for the care of people who need it."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Pflegeversicherung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320934/pflegeversicherung/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Sozialversicherung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321149/sozialversicherung/"
+   }
+  ]
  },
  {
   "id": "g046",
@@ -1655,11 +2101,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Straßen und Schulen nutzen alle; deshalb bezahlt sie der Staat aus Steuern. Lebensmittel, Kleidung, Zeitungen oder Autos stellen in einer Marktwirtschaft private Unternehmen her und verkaufen sie.",
-   "en": "Building infrastructure like roads and public institutions like schools is a core task of the German state. The state does NOT sell food and clothing (that is done by private businesses), does NOT provide free newspapers (the press is independent), and does NOT produce cars and buses (that is done by private manufacturers like Volkswagen, BMW, etc.). Germany has a social market economy where the private sector handles most commercial activity."
+   "de": "Zu den Aufgaben des Staates gehört die Infrastruktur, also Einrichtungen, die eine Gesellschaft zum Leben und Wirtschaften braucht. Dazu zählen zum Beispiel Verkehrswege und Bildungseinrichtungen, also auch Straßen und Schulen.",
+   "en": "One of the state's tasks is infrastructure, meaning the facilities a society needs to live and do business. These include transport routes and places of education, so also roads and schools."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Staat",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321157/staat/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Infrastruktur / Infrastrukturpolitik",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320526/infrastruktur-infrastrukturpolitik/"
+   }
+  ]
  },
  {
   "id": "g047",
@@ -1691,11 +2147,25 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Urlaub bezahlt jede und jeder selbst. Kindergeld, die Unterstützung von Museen und die Förderung des Sports gehören dagegen zu den Aufgaben, die der Staat aus Steuergeld finanziert. Achtung: Gefragt ist, was nicht dazugehört.",
-   "en": "The German state does NOT pay for vacation trips for all citizens. However, the state does pay child benefit (Kindergeld — a monthly payment for each child), supports museums and cultural institutions, and funds sports and athletes. In the GDR, the state subsidized vacation trips for workers, but this is not the case in modern Germany's social market economy."
+   "de": "Der Staat unterstützt Menschen mit Sozialleistungen, zum Beispiel Sozialhilfe, Kindergeld oder Wohngeld. Urlaubsreisen für alle Staatsangehörigen gehören nicht zu seinen Aufgaben.",
+   "en": "The state supports people with social benefits, for example social assistance, child benefit or housing benefit. Paying holiday trips for all citizens is not one of its tasks."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Staat",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321157/staat/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Sozialleistung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321146/sozialleistung/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Kindergeld",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320614/kindergeld/"
+   }
+  ]
  },
  {
   "id": "g048",
@@ -1727,11 +2197,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Verfassungsorgane sind im Grundgesetz festgelegt: Bundestag, Bundesrat, Bundespräsident, Bundesregierung und Bundesverfassungsgericht; auch die Bundesversammlung zählt dazu. Eine Bürgerversammlung ist nur ein Treffen, bei dem eine Gemeinde ihre Einwohner informiert.",
-   "en": "Germany's constitutional organs (Verfassungsorgane) are: the Bundestag (parliament), the Bundesrat (Federal Council representing the states), the Federal President (Bundespräsident/in), the Federal Government (Bundesregierung), and the Federal Constitutional Court (Bundesverfassungsgericht). A \"Bürgerversammlung\" (citizens' assembly) is NOT a constitutional organ — it is a concept from local or participatory democracy but not part of Germany's constitutional structure."
+   "de": "Verfassungsorgane sind die obersten Organe, die im Grundgesetz vorgesehen sind: Bundestag, Bundesrat, Bundesversammlung, Bundespräsident, Bundesregierung, Bundesverfassungsgericht und Gemeinsamer Ausschuss. Eine Bürgerversammlung gehört nicht dazu.",
+   "en": "Constitutional organs are the highest bodies provided for in the Basic Law: the Bundestag, Bundesrat, Federal Convention, Federal President, Federal Government, Federal Constitutional Court and Joint Committee. A citizens' assembly is not one of them."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Verfassungsorgan/ Bundesorgan",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321307/verfassungsorgan-bundesorgan/"
+   }
+  ]
  },
  {
   "id": "g049",
@@ -1763,11 +2239,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Bildung ist Ländersache. Jedes Bundesland hat ein eigenes Ministerium und eigene Schulgesetze. Deshalb unterscheiden sich zum Beispiel Schulformen, Lehrpläne und Ferientermine.",
-   "en": "Educational policy in Germany is determined by the federal states (Bundesländer), not the central government. This is called \"Kulturhoheit der Länder\" (cultural sovereignty of the states). Each state has its own Ministry of Education and sets its own curriculum, school system, and educational standards. This is why school systems can differ significantly between states — for example, the number of years in primary school or the types of secondary schools available."
+   "de": "Für Schulen und Bildung sind in Deutschland die Bundesländer verantwortlich. Damit die Unterschiede nicht zu groß werden, stimmen sich die zuständigen Ministerinnen und Minister in der Kultusministerkonferenz ab.",
+   "en": "The federal states are responsible for schools and education. To stop the differences becoming too great, the responsible ministers coordinate in the Conference of Education Ministers."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bildungswesen",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319949/bildungswesen/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Kultusministerkonferenz",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320697/kultusministerkonferenz/"
+   }
+  ]
  },
  {
   "id": "g050",
@@ -1799,11 +2285,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "In der sozialen Marktwirtschaft bestimmen Angebot und Nachfrage die Preise, und Unternehmen stehen im Wettbewerb. Der Staat sorgt mit Regeln und Sozialleistungen für einen Ausgleich. In einer Planwirtschaft, wie in der DDR, plant der Staat die Produktion.",
-   "en": "Germany's economic system is the \"soziale Marktwirtschaft\" (social market economy). This model was developed by Ludwig Erhard after WWII and combines free market principles with social welfare policies. Businesses operate freely and compete in the market, but the state intervenes to provide social security, prevent monopolies, and ensure fair working conditions. The GDR (East Germany) had a \"Planwirtschaft\" (planned economy), where the state controlled all economic activity."
+   "de": "Deutschlands Wirtschaftsordnung heißt Soziale Marktwirtschaft. Es gibt freien Wettbewerb, aber der Staat greift ein, wo es sonst unsozial wäre. Beispiele sind der Kündigungsschutz und Regeln gegen Kartelle, also gegen Preisabsprachen großer Firmen.",
+   "en": "Germany's economic system is called the social market economy. There is free competition, but the state steps in where the result would otherwise be socially unfair. Examples are protection against dismissal and rules against cartels, meaning price fixing by large firms."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Soziale Marktwirtschaft",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321138/soziale-marktwirtschaft/"
+   }
+  ]
  },
  {
   "id": "g051",
@@ -1835,11 +2327,21 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "In einem Rechtsstaat darf nur der Staat festnehmen, und zwar nur auf Grundlage eines Gesetzes. Spätestens am Tag nach der Festnahme muss eine Richterin oder ein Richter entscheiden (Artikel 104 Grundgesetz). Willkürliche Verhaftungen gibt es nicht.",
-   "en": "In a democratic Rechtsstaat, only the state police can arrest people, and only with legal justification. A \"private police\" arresting people without reason would be illegal and undemocratic. Criticizing the government, peaceful demonstrations, and lawful arrests for crimes are all normal parts of a democratic society."
+   "de": "In einem demokratischen Rechtsstaat darf man Menschen nicht ohne gesetzlichen Grund festhalten. Die Freiheit darf nur auf Grund eines Gesetzes beschränkt werden, und über eine Haft entscheidet eine Richterin oder ein Richter (Artikel 104 Grundgesetz). Willkürliche Verhaftungen durch eine Privatpolizei gehören nicht dazu.",
+   "en": "In a democratic state under the rule of law, people may not be held without legal grounds. Liberty may only be restricted on the basis of a law, and a judge decides on detention (Article 104 of the Basic Law). Arbitrary arrests by a private police force have no place in it."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Rechtsstaat",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321020/rechtsstaat/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 104",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g052",
@@ -1871,11 +2373,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Artikel 20 des Grundgesetzes sagt: „Alle Staatsgewalt geht vom Volke aus.“ Das Volk ist also der Souverän. Es übt seine Macht in Wahlen und Abstimmungen aus und durch Parlament, Regierung und Gerichte.",
-   "en": "\"Volkssouveränität\" (popular sovereignty) is established in Article 20 of the Basic Law: \"Alle Staatsgewalt geht vom Volke aus\" — \"All state authority emanates from the people.\" This means the people are the ultimate source of political power. They exercise this power through elections and votes. The Bundestag represents the people, but the power originates from the citizens themselves."
+   "de": "\"Volkssouveränität\" heißt: Das Volk ist der Souverän, also der oberste Herrscher. Artikel 20 des Grundgesetzes sagt: \"Alle Staatsgewalt geht vom Volke aus.\" Das Volk übt sie durch Wahlen und Abstimmungen und durch die Organe des Staates aus.",
+   "en": "\"Popular sovereignty\" means that the people are the sovereign, the highest authority. Article 20 of the Basic Law says that all state authority is derived from the people. They exercise it through elections and votes and through the bodies of the state."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Souveränität",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321134/souveraenitaet/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 20",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g053",
@@ -1907,11 +2419,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Im Rechtsstaat gelten die Gesetze für alle, auch für Regierung, Behörden und Polizei. Wer sich vom Staat ungerecht behandelt fühlt, kann vor ein unabhängiges Gericht gehen.",
-   "en": "\"Rechtsstaat\" literally translates to \"law state\" or \"state of law.\" It means the state and all its institutions are bound by law — the government cannot act arbitrarily but must follow legal rules. This is different from \"the state is right\" (a common misunderstanding) or \"only right-wing parties\" (a play on the word \"Recht\" which can mean both \"law/right\" and \"right-wing\")."
+   "de": "In einem Rechtsstaat muss alles, was der Staat tut, der Verfassung und den Gesetzen entsprechen. Auch Behörden, Polizei und Richter müssen sich daran halten. Die Bürgerinnen und Bürger können sich so darauf verlassen, dass ihre Rechte geschützt werden.",
+   "en": "In a state under the rule of law, everything the state does must comply with the constitution and the laws. Authorities, police and judges must also follow them. Citizens can therefore rely on their rights being protected."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Rechtsstaat",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321020/rechtsstaat/"
+   }
+  ]
  },
  {
   "id": "g054",
@@ -1943,11 +2461,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Die drei Gewalten heißen Legislative (gesetzgebende), Exekutive (ausführende) und Judikative (rechtsprechende Gewalt). Eine Direktive ist nur eine Anweisung oder Richtlinie. Das Wort klingt ähnlich, bezeichnet aber keine Staatsgewalt.",
-   "en": "Germany's state power is divided into three branches: Legislative (law-making), Executive (Exekutive, law-enforcing), and Judiciary (Judikative, law-interpreting). \"Direktive\" is not a real branch of government — it is the trick answer."
+   "de": "Die drei staatlichen Gewalten heißen Legislative (Gesetzgebung), Exekutive (ausführende Gewalt) und Judikative (Rechtsprechung). Eine \"Direktive\" ist eine Anweisung, keine staatliche Gewalt. Die Teilung der Gewalten soll Machtmissbrauch verhindern.",
+   "en": "The three branches of state power are the legislature (making laws), the executive (carrying them out) and the judiciary (the courts). A \"directive\" is an instruction, not a branch of power. Separating the powers is meant to prevent the abuse of power."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gewaltenteilung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320410/gewaltenteilung/"
+   }
+  ]
  },
  {
   "id": "g055",
@@ -1985,11 +2509,17 @@
    }
   },
   "explanation": {
-   "de": "Das Bild zeigt das Reichstagsgebäude in Berlin mit der begehbaren Glaskuppel von Norman Foster. Seit 1999 tagt dort der Deutsche Bundestag. Der Bundesrat und das Bundeskanzleramt haben eigene Gebäude in Berlin, das Bundesverfassungsgericht sitzt in Karlsruhe.",
-   "en": "The picture shows the Reichstag building in Berlin, which houses the German Bundestag (federal parliament) — recognizable by its glass dome."
+   "de": "Das Bild zeigt das Reichstagsgebäude in Berlin mit seiner bekannten Glaskuppel. Seit 1999 ist es offiziell der Sitz des Deutschen Bundestages. Das Gebäude hat seinen alten Namen behalten.",
+   "en": "The picture shows the Reichstag building in Berlin with its well-known glass dome. Since 1999 it has officially been the seat of the German Bundestag. The building has kept its old name."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Reichstag/ Reichstagsgebäude",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321037/reichstag-reichstagsgebaeude/"
+   }
+  ]
  },
  {
   "id": "g056",
@@ -2021,11 +2551,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Das Ordnungsamt gehört zur Stadt oder Gemeinde und kümmert sich zum Beispiel um Falschparken, Lärm und Genehmigungen. Das Finanzamt ist eine Landesbehörde, das Auswärtige Amt ist das Außenministerium des Bundes und das Pfarramt gehört zur Kirche.",
-   "en": "The Ordnungsamt (public order office) is a municipal authority responsible for local public order and safety. The Pfarramt is religious, the Finanzamt is a state tax office, and the Auswärtiges Amt is the federal foreign ministry — none are municipal."
+   "de": "Das Ordnungsamt gehört zur Verwaltung einer Stadt oder Gemeinde. Es kümmert sich um öffentliche Ordnung und Sicherheit, zum Beispiel um Strafzettel für falsches Parken oder Genehmigungen für Straßenfeste.",
+   "en": "The public order office is part of the administration of a town or municipality. It looks after public order and safety, for example parking tickets or permits for street festivals."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Ordnungsamt /Ordnungsbehörde",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320886/ordnungsamt-ordnungsbehoerde/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gemeinde",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320370/gemeinde/"
+   }
+  ]
  },
  {
   "id": "g057",
@@ -2057,11 +2597,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Das ist eine alte parlamentarische Tradition: Die stärkste Fraktion schlägt eine Person aus ihren Reihen vor, und der Bundestag wählt sie. Die Präsidentin oder der Präsident leitet die Sitzungen und achtet auf die Regeln.",
-   "en": "By convention, the President of the Bundestag is a member of the strongest parliamentary group (Fraktion), not necessarily the oldest MP or a former Chancellor."
+   "de": "Das Grundgesetz lässt offen, aus welcher Partei die Präsidentin oder der Präsident des Bundestages kommt. Nach altem Parlamentsbrauch schlägt aber die stärkste Fraktion jemanden aus ihren Reihen vor. Gewählt ist, wer die Mehrheit der Abgeordneten bekommt.",
+   "en": "The rules do not prescribe which party the President of the Bundestag comes from. By long parliamentary custom, however, the largest parliamentary group proposes one of its members. To be elected, the person needs the votes of a majority of the members."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on Bundestag, bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "Bundestag: Datenhandbuch 4.1: Wahl und Amtszeit der Bundestagspräsidenten",
+    "url": "https://www.bundestag.de/resource/blob/196120/11142c1ec34e7e4a56b7306c40d7da17/kapitel_04_01_wahl_und_amtszeit_der_bundestagspr__sidenten-data.pdf"
+   },
+   {
+    "name": "bpb, Politiklexikon: Bundestagspräsident/Bundestagspräsidentin",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/296279/bundestagspraesident-bundestagspraesidentin/"
+   }
+  ]
  },
  {
   "id": "g058",
@@ -2093,11 +2643,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Die Bundeskanzlerin oder der Bundeskanzler sucht die Mitglieder des Kabinetts aus und schlägt sie vor. Ernannt werden sie von der Bundespräsidentin oder dem Bundespräsidenten (Artikel 64 Grundgesetz). Merke: Kanzler schlägt vor, Präsident ernennt.",
-   "en": "The Federal President formally appoints and dismisses federal ministers, on the proposal of the Chancellor."
+   "de": "Die Bundesministerinnen und Bundesminister werden vom Bundeskanzler vorgeschlagen und vom Bundespräsidenten ernannt und entlassen (Artikel 64 Grundgesetz). Jeder leitet ein Ministerium.",
+   "en": "Federal ministers are proposed by the Federal Chancellor and appointed and dismissed by the Federal President (Article 64 of the Basic Law). Each of them heads a ministry."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Minister/-in",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320797/minister-in/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 64",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g059",
@@ -2129,11 +2689,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Der älteste Beleg ist ein Erlass des römischen Kaisers Konstantin aus dem Jahr 321. Er erlaubte, Juden in Köln in den Stadtrat zu berufen. 2021 wurde deshalb das Jubiläum „1700 Jahre jüdisches Leben in Deutschland“ gefeiert.",
-   "en": "Jewish communities have existed on German territory for about 1,700 years, with documented evidence dating to Roman-era Cologne in 321 CE — among the oldest Jewish settlements in Europe north of the Alps."
+   "de": "Jüdisches Leben auf dem Gebiet des heutigen Deutschlands ist zum ersten Mal in einem römischen Erlass aus dem Jahr 321 belegt. Er nennt die jüdische Gemeinde in Köln. Das ist etwa 1700 Jahre her.",
+   "en": "The first record of Jewish life in what is now Germany is a Roman decree from the year 321. It refers to the Jewish community in Cologne. That was about 1700 years ago."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb: Von den Anfängen jüdischen Lebens in Deutschland bis zur Shoah",
+    "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/juedischesleben/328412/von-den-anfaengen-juedischen-lebens-in-deutschland-bis-zur-shoah/"
+   }
+  ]
  },
  {
   "id": "g060",
@@ -2165,11 +2731,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Legislative ist die gesetzgebende Gewalt. Der Bundestag beschließt die Gesetze, und über den Bundesrat wirken die Länder daran mit. Die Exekutive führt Gesetze aus, die Judikative spricht Recht.",
-   "en": "The Bundestag and Bundesrat are both legislative bodies (Legislative) — they make laws, unlike the executive (government) or judiciary (courts)."
+   "de": "Die Legislative ist die gesetzgebende Gewalt. Auf Bundesebene machen Bundestag und Bundesrat die Gesetze. Die Regierung gehört zur Exekutive, die Gerichte zur Judikative.",
+   "en": "The legislature is the law-making power. At national level, the Bundestag and Bundesrat make the laws. The government belongs to the executive, the courts to the judiciary."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gewaltenteilung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320410/gewaltenteilung/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesrat",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319988/bundesrat/"
+   }
+  ]
  },
  {
   "id": "g061",
@@ -2201,11 +2777,25 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "„Souverän“ ist, wer die höchste Macht im Staat hat. In Deutschland ist das weder ein König noch ein Gericht, sondern das Volk (Artikel 20 Grundgesetz). Es entscheidet vor allem in Wahlen.",
-   "en": "Popular sovereignty, enshrined in Article 20 of the Basic Law, means all state authority is derived from the people, exercised through elections and referenda."
+   "de": "\"Volkssouveränität\" bedeutet, dass die Staatsgewalt vom Volk ausgeht (Artikel 20 Grundgesetz). Das Volk bestimmt durch Wahlen und Abstimmungen, wer in seinem Namen handelt.",
+   "en": "\"Popular sovereignty\" means that state authority comes from the people (Article 20 of the Basic Law). Through elections and votes the people decide who acts on their behalf."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Souveränität",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321134/souveraenitaet/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 20",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Volk/ Nation",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321352/volk-nation/"
+   }
+  ]
  },
  {
   "id": "g062",
@@ -2237,11 +2827,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Das Parlament der meisten Bundesländer heißt Landtag, daher Landtagswahl. In Berlin wählt man das Abgeordnetenhaus, in Hamburg und Bremen die Bürgerschaft. Bei der Kommunalwahl geht es um Städte und Gemeinden.",
-   "en": "Electing a state parliament (Landtag) is called a Landtagswahl, distinct from municipal, European, or federal elections."
+   "de": "Das Parlament eines Bundeslandes heißt meistens Landtag, und seine Wahl heißt Landtagswahl. In Berlin heißt das Landesparlament Abgeordnetenhaus, in Hamburg und Bremen Bürgerschaft.",
+   "en": "The parliament of a federal state is usually called the Landtag, and its election is the state election (Landtagswahl). In Berlin the state parliament is called the Abgeordnetenhaus, in Hamburg and Bremen the Bürgerschaft."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Landtag",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320719/landtag/"
+   }
+  ]
  },
  {
   "id": "g063",
@@ -2273,11 +2869,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Die Gerichte sind die Judikative, also die rechtsprechende Gewalt, und unabhängig. Polizei, Finanzamt und Ministerien führen Gesetze aus und gehören deshalb zur Exekutive.",
-   "en": "Courts belong to the judiciary (Judikative), not the executive. Police, tax offices, and ministries are all part of the executive branch."
+   "de": "Die Exekutive ist die ausführende Gewalt, zum Beispiel Regierung, Verwaltung und Polizei. Gerichte gehören nicht dazu. Sie bilden die Judikative, die Recht spricht und unabhängig ist.",
+   "en": "The executive is the power that carries out the laws, for example government, administration and police. Courts are not part of it. They form the judiciary, which administers justice and is independent."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gewaltenteilung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320410/gewaltenteilung/"
+   }
+  ]
  },
  {
   "id": "g064",
@@ -2309,11 +2911,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Es gibt drei politische Ebenen: den Bund für ganz Deutschland, die 16 Länder und die Kommunen, also Städte, Gemeinden und Landkreise. Besatzungszonen gab es nur nach dem Zweiten Weltkrieg, Kantone gibt es in der Schweiz.",
-   "en": "Germany's administrative structure has three levels: the federal government (Bund), the 16 states (Länder), and local municipalities (Kommunen)."
+   "de": "Deutschland ist ein Bundesstaat mit drei Ebenen: dem Bund, den 16 Ländern und den Kommunen, also Städten und Gemeinden. Die Gemeinden regeln ihre örtlichen Angelegenheiten selbst (Artikel 28 Grundgesetz).",
+   "en": "Germany is a federal state with three levels: the federation, the 16 states and the local authorities, meaning towns and municipalities. Municipalities manage their local affairs themselves (Article 28 of the Basic Law)."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesländer / Föderalismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319981/bundeslaender-foederalismus/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gemeinde",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320370/gemeinde/"
+   }
+  ]
  },
  {
   "id": "g065",
@@ -2345,11 +2957,25 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Der Bundestag wählt nur die Bundeskanzlerin oder den Bundeskanzler. Das Kabinett bildet dann die Kanzlerin oder der Kanzler: Sie oder er schlägt die Ministerinnen und Minister vor, und die Bundespräsidentin oder der Bundespräsident ernennt sie.",
-   "en": "Forming the cabinet is the Chancellor's job, not the Bundestag's. The Bundestag drafts laws, elects the Chancellor, and controls the government."
+   "de": "Der Bundestag wählt den Bundeskanzler, kontrolliert die Regierung und beschließt Gesetze. Das Kabinett bildet er aber nicht. Die Ministerinnen und Minister sucht der Bundeskanzler aus, und der Bundespräsident ernennt sie.",
+   "en": "The Bundestag elects the Chancellor, oversees the government and passes laws. It does not form the cabinet, though. The Chancellor chooses the ministers, and the Federal President appoints them."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Deutscher Bundestag",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320096/deutscher-bundestag/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Kabinett",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320585/kabinett/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 64",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g066",
@@ -2381,11 +3007,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Berlin und München haben heute die mitgliederstärksten jüdischen Gemeinden. Viele Mitglieder kamen seit 1990 aus den Staaten der ehemaligen Sowjetunion. Worms und Speyer waren im Mittelalter wichtige Zentren jüdischen Lebens.",
-   "en": "Berlin and Munich have Germany's largest Jewish communities today, reflecting post-reunification and post-Soviet immigration patterns."
+   "de": "Berlin und München haben die größten jüdischen Gemeinden. Nach einer Übersicht der bpb hatte 2020 die Gemeinde in München rund 9.200 und die in Berlin rund 8.700 Mitglieder.",
+   "en": "Berlin and Munich have the largest Jewish communities. According to an overview published by the bpb, in 2020 the Munich community had about 9,200 members and the Berlin community about 8,700."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb: Mitglieder der jüdischen Gemeinden in Deutschland 2020 (Karte)",
+    "url": "https://www.bpb.de/system/files/dokument_pdf/bpb-Ju%CC%88dische%20Gemeinden%20Mitglieder_5.pdf"
+   }
+  ]
  },
  {
   "id": "g067",
@@ -2417,11 +3049,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Für Schulen, Hochschulen, Polizei und Kultur sind vor allem die Länder zuständig. Verteidigung und Außenpolitik sind Aufgaben des Bundes, und auch die Wirtschaftspolitik wird hauptsächlich vom Bund bestimmt.",
-   "en": "Education policy (Schulpolitik) is primarily a state responsibility in Germany, unlike defense, foreign affairs, and much of economic policy, which are federal matters."
+   "de": "Die Schulpolitik ist vor allem Aufgabe der Bundesländer. Deshalb unterscheiden sich Schulen und Prüfungen von Land zu Land. Für den Bund typisch ist dagegen zum Beispiel die Außenpolitik.",
+   "en": "School policy is mainly the responsibility of the federal states. That is why schools and exams differ from state to state. Foreign policy, by contrast, is a typical task of the federation."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesländer / Föderalismus",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319981/bundeslaender-foederalismus/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Kultusministerkonferenz",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320697/kultusministerkonferenz/"
+   }
+  ]
  },
  {
   "id": "g068",
@@ -2453,11 +3095,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Artikel 7 des Grundgesetzes sagt: „Das gesamte Schulwesen steht unter der Aufsicht des Staates.“ Das gilt auch für Privatschulen, die es in Deutschland durchaus gibt. Sie brauchen eine Genehmigung.",
-   "en": "State oversight of schools (Schulaufsicht) is a constitutional duty under the Basic Law, ensuring educational quality and standards nationwide."
+   "de": "Artikel 7 des Grundgesetzes sagt: Das gesamte Schulwesen steht unter der Aufsicht des Staates. Auch Privatschulen als Ersatz für öffentliche Schulen brauchen eine staatliche Genehmigung.",
+   "en": "Article 7 of the Basic Law says that the entire school system is under the supervision of the state. Private schools that replace state schools also need state approval."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "Grundgesetz, Artikel 7",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g069",
@@ -2489,11 +3137,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Die drei Stufen sind Bund, Länder und Gemeinden. Die Gemeinden sind den Menschen am nächsten: Sie kümmern sich um Meldewesen, Kindergärten, Müll und Wasser. Stadträte und Landräte sind Personen oder Gremien, keine Verwaltungsstufe.",
-   "en": "The Gemeinden (municipalities) form the lowest administrative and political level in Germany's three-tier structure of Bund, Länder, and Gemeinden."
+   "de": "Der Verwaltungsaufbau hat drei Stufen: Bund, Länder und Gemeinden. Die unterste Stufe sind die Gemeinden, auch Kommunen genannt, also Dörfer und Städte, in denen die Menschen wohnen.",
+   "en": "The administration has three levels: federation, states and municipalities. The lowest level is the municipalities, also called communes, the villages and towns where people live."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gemeinde",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320370/gemeinde/"
+   }
+  ]
  },
  {
   "id": "g070",
@@ -2531,11 +3185,25 @@
    }
   },
   "explanation": {
-   "de": "Nach Artikel 63 des Grundgesetzes schlägt die Bundespräsidentin oder der Bundespräsident dem Bundestag eine Person für das Kanzleramt vor. Der Bundestag wählt, danach erfolgt die Ernennung mit einer Urkunde, wie auf dem Bild. Die Regierung führt dann die Kanzlerin oder der Kanzler.",
-   "en": "The Federal President proposes a candidate for Chancellor to the Bundestag for election, and formally appoints the Chancellor and ministers — but does not run the government or select ministers personally."
+   "de": "Die Bundespräsidentin oder der Bundespräsident schlägt dem Bundestag eine Person für die Wahl zum Bundeskanzler vor (Artikel 63 Grundgesetz). Nach der Wahl ernennt er oder sie die gewählte Person. Die Gesetze macht dagegen das Parlament.",
+   "en": "The Federal President proposes a candidate to the Bundestag for election as Chancellor (Article 63 of the Basic Law). After the election, the President appoints the person elected. Making laws, by contrast, is the job of parliament."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundeskanzler/-in",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319976/bundeskanzler-in/"
+   },
+   {
+    "name": "bpb, Politiklexikon: Bundespräsidentin/Bundespräsident",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/17235/bundespraesidentin-bundespraesident/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 63",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g071",
@@ -2567,11 +3235,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Berlin ist Hauptstadt und Regierungssitz. Dort liegen Bundeskanzleramt und Bundestag nahe beieinander. Bonn war bis 1999 Regierungssitz. Schloss Bellevue ist der Amtssitz des Staatsoberhaupts, nicht des Kanzlers.",
-   "en": "Since the government moved from Bonn to Berlin in 1999, the Chancellor is most often in Berlin, home to both the Chancellery and the Bundestag."
+   "de": "Berlin ist die Hauptstadt. Dort sitzen der Bundestag und die Regierung, auch das Bundeskanzleramt, der Arbeitsplatz der Kanzlerin oder des Kanzlers, ist dort.",
+   "en": "Berlin is the capital. The Bundestag and the government are based there, including the Federal Chancellery, the Chancellor's workplace."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundeskanzler/-in",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319976/bundeskanzler-in/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Hauptstadt",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320470/hauptstadt/"
+   }
+  ]
  },
  {
   "id": "g072",
@@ -2603,11 +3281,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Friedrich Merz (CDU) wurde am 6. Mai 2025 vom Bundestag gewählt. Vor ihm regierten Olaf Scholz (2021–2025), Angela Merkel (2005–2021) und Gerhard Schröder (1998–2005). Ursula von der Leyen ist Präsidentin der Europäischen Kommission.",
-   "en": "Friedrich Merz (CDU) has been Federal Chancellor since 2025. Note: this is a current-affairs question the real test updates periodically — always verify the current officeholder before the exam."
+   "de": "Friedrich Merz (CDU) wurde am 6. Mai 2025 zum Bundeskanzler gewählt. Der Bundeskanzler wird vom Bundestag gewählt und bestimmt die Richtlinien der Politik. Diese Antwort kann sich nach einer neuen Wahl ändern.",
+   "en": "Friedrich Merz (CDU) was elected Federal Chancellor on 6 May 2025. The Chancellor is elected by the Bundestag and sets the general direction of policy. This answer can change after a new election."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundeskanzler/-in",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319976/bundeskanzler-in/"
+   }
+  ]
  },
  {
   "id": "g073",
@@ -2639,11 +3323,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Seit der Bundestagswahl vom 23. Februar 2025 ist die gemeinsame Fraktion von CDU und CSU die größte, die AfD ist die zweitgrößte. Danach folgen SPD, Bündnis 90/Die Grünen und Die Linke.",
-   "en": "Following the 2025 federal election, CDU/CSU and AfD are the two largest parliamentary groups. Note: this is a current-affairs question — verify before the exam, as party standings change with each election."
+   "de": "Bei der Bundestagswahl im Februar 2025 wurde die Union aus CDU und CSU die stärkste Fraktion, die AfD die zweitstärkste. CDU und CSU bilden eine gemeinsame Fraktion. Diese Antwort kann sich nach einer neuen Wahl ändern.",
+   "en": "In the federal election of February 2025, the CDU/CSU became the largest parliamentary group and the AfD the second largest. The CDU and CSU form a joint group. This answer can change after a new election."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on Bundestag, bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "Bundestag: CDU/CSU wird stärkste Fraktion im neuen Bundestag",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw09-wahlergebnis-1049580"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Fraktion",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320312/fraktion/"
+   }
+  ]
  },
  {
   "id": "g074",
@@ -2675,11 +3369,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Der Bundestag in Berlin wird von den Bürgerinnen und Bürgern gewählt und vertritt ganz Deutschland. Die Bundesversammlung tritt nur zur Wahl des Staatsoberhaupts zusammen, die Volkskammer war das Parlament der DDR und der Bundesgerichtshof ist ein Gericht.",
-   "en": "The Bundestag is Germany's national parliament. The Bundesversammlung only convenes to elect the President, the Volkskammer was the former East German parliament, and the Bundesgerichtshof is a court."
+   "de": "Das Parlament für ganz Deutschland heißt Bundestag. Er arbeitet in Berlin, und seine Abgeordneten werden für vier Jahre gewählt. Die Länder haben eigene Parlamente.",
+   "en": "The parliament for the whole of Germany is called the Bundestag. It works in Berlin, and its members are elected for four years. The states have their own parliaments."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Deutscher Bundestag",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320096/deutscher-bundestag/"
+   }
+  ]
  },
  {
   "id": "g075",
@@ -2711,11 +3411,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Frank-Walter Steinmeier ist seit März 2017 Bundespräsident und wurde 2022 für eine zweite Amtszeit gewählt. Sein Vorgänger war Joachim Gauck. Das Staatsoberhaupt ist nicht dasselbe wie der Regierungschef.",
-   "en": "Frank-Walter Steinmeier is Germany's Federal President (head of state). Note: this is a current-affairs question — verify the current officeholder before the exam."
+   "de": "Frank-Walter Steinmeier ist der Bundespräsident und damit das Staatsoberhaupt. Er wird von der Bundesversammlung für fünf Jahre gewählt und kann einmal wiedergewählt werden. Diese Antwort ändert sich mit einer neuen Amtsinhaberin oder einem neuen Amtsinhaber.",
+   "en": "Frank-Walter Steinmeier is the Federal President and therefore the head of state. The President is elected by the Federal Convention for five years and can be re-elected once. This answer will change when someone new takes office."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on Berlin.de, bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "Berlin.de: Verdienstorden der Bundesrepublik Deutschland vom Bezirksamt Mitte überreicht",
+    "url": "https://www.berlin.de/ba-mitte/ueber-den-bezirk/ehrungen/verdienstorden-der-bundesrepublik-deutschland/"
+   },
+   {
+    "name": "bpb, Politiklexikon: Bundespräsidentin/Bundespräsident",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/17235/bundespraesidentin-bundespraesident/"
+   }
+  ]
  },
  {
   "id": "g076",
@@ -2747,11 +3457,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Die CDU ist eine christlich-konservative Volkspartei, gegründet 1945. Bekannte Mitglieder sind Konrad Adenauer, Helmut Kohl und Angela Merkel. In Bayern tritt sie nicht an; dort gibt es die Schwesterpartei CSU.",
-   "en": "CDU stands for Christlich Demokratische Union (Christian Democratic Union), one of Germany's major political parties."
+   "de": "CDU ist die Abkürzung für Christlich Demokratische Union Deutschlands. Sie ist eine Partei, die gemäßigt konservativ und liberal ausgerichtet ist. In Bayern gibt es statt ihr die Schwesterpartei CSU.",
+   "en": "CDU stands for Christlich Demokratische Union Deutschlands (Christian Democratic Union of Germany). It is a moderately conservative and liberal party. In Bavaria its sister party, the CSU, stands in its place."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Politiklexikon: Christlich Demokratische Union Deutschlands (CDU)",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/17291/christlich-demokratische-union-deutschlands-cdu/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Parteien",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320910/parteien/"
+   }
+  ]
  },
  {
   "id": "g077",
@@ -2783,11 +3503,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Die Bundeswehr wurde 1955 gegründet und besteht aus den deutschen Streitkräften. Sie ist eine Parlamentsarmee: Bewaffnete Einsätze im Ausland muss der Bundestag genehmigen.",
-   "en": "The Bundeswehr is Germany's armed forces (the military), not the police, a port, or a citizens' group."
+   "de": "Die Bundeswehr ist die deutsche Armee. Sie wurde 1955 gegründet und besteht vor allem aus Heer, Luftwaffe und Marine. Deutschland darf mit ihr keinen Angriffskrieg führen.",
+   "en": "The Bundeswehr is the German armed forces. It was founded in 1955 and includes the army, air force and navy. Germany may not use it to wage a war of aggression."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundeswehr",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320004/bundeswehr/"
+   }
+  ]
  },
  {
   "id": "g078",
@@ -2819,11 +3545,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Die SPD ist die älteste noch bestehende Partei Deutschlands. Ihre Wurzeln reichen bis 1863 zurück und liegen in der Arbeiterbewegung. Bekannte Kanzler waren Willy Brandt, Helmut Schmidt, Gerhard Schröder und Olaf Scholz.",
-   "en": "SPD stands for Sozialdemokratische Partei Deutschlands (Social Democratic Party of Germany), one of Germany's oldest and largest parties."
+   "de": "SPD steht für Sozialdemokratische Partei Deutschlands. Sie ist eine der ältesten Parteien: Ihre Wurzeln reichen ins 19. Jahrhundert zurück, und den heutigen Namen trägt sie seit 1890.",
+   "en": "SPD stands for Sozialdemokratische Partei Deutschlands (Social Democratic Party of Germany). It is one of the oldest parties: its roots go back to the 19th century, and it has had its present name since 1890."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Politiklexikon: Sozialdemokratische Partei Deutschlands (SPD)",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/18220/sozialdemokratische-partei-deutschlands-spd/"
+   }
+  ]
  },
  {
   "id": "g079",
@@ -2855,11 +3587,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Die FDP ist eine liberale Partei, gegründet 1948. Sie setzt sich besonders für persönliche Freiheit und eine freie Wirtschaft ein. 2025 scheiterte sie an der 5%-Hürde und ist seitdem nicht im Bundestag vertreten.",
-   "en": "FDP stands for Freie Demokratische Partei (Free Democratic Party), a liberal party in Germany."
+   "de": "FDP steht für Freie Demokratische Partei. Sie ist eine liberale Partei, der besonders die Wirtschaft und die Bürgerrechte wichtig sind.",
+   "en": "FDP stands for Freie Demokratische Partei (Free Democratic Party). It is a liberal party that places particular weight on the economy and civil rights."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Politiklexikon: Freie Demokratische Partei (FDP)",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/17503/freie-demokratische-partei-fdp/"
+   }
+  ]
  },
  {
   "id": "g080",
@@ -2891,11 +3629,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Das Bundesverfassungsgericht in Karlsruhe legt das Grundgesetz verbindlich aus. Es kann Gesetze aufheben, die der Verfassung widersprechen. Bürgerinnen und Bürger können dort Verfassungsbeschwerde einlegen, wenn ihre Grundrechte verletzt wurden.",
-   "en": "The Bundesverfassungsgericht (Federal Constitutional Court), located in Karlsruhe, is responsible for interpreting the Basic Law and reviewing the constitutionality of laws."
+   "de": "Das Bundesverfassungsgericht ist der oberste Hüter der Verfassung. Es entscheidet, ob Gesetze mit dem Grundgesetz vereinbar sind. Seine Entscheidungen sind für alle staatlichen Stellen verbindlich.",
+   "en": "The Federal Constitutional Court is the highest guardian of the constitution. It decides whether laws are compatible with the Basic Law. Its decisions are binding on all state bodies."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesverfassungsgericht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319998/bundesverfassungsgericht/"
+   }
+  ]
  },
  {
   "id": "g081",
@@ -2927,11 +3671,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Die Bürgerinnen und Bürger wählen den Bundestag, und der Bundestag wählt die Bundeskanzlerin oder den Bundeskanzler (Artikel 63 Grundgesetz). Die Bundesversammlung wählt dagegen das Staatsoberhaupt. Direkt vom Volk wird das Kanzleramt nicht besetzt.",
-   "en": "The Bundestag elects the Federal Chancellor, on the proposal of the Federal President — not the people directly, the Bundesrat, or the Bundesversammlung (which only elects the President)."
+   "de": "Die Bundeskanzlerin oder der Bundeskanzler wird vom Bundestag gewählt, auf Vorschlag des Bundespräsidenten (Artikel 63 Grundgesetz). Nötig ist im ersten Schritt die Mehrheit aller Mitglieder des Bundestages.",
+   "en": "The Federal Chancellor is elected by the Bundestag on the proposal of the Federal President (Article 63 of the Basic Law). In the first round, the votes of a majority of all members of the Bundestag are needed."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundeskanzler/-in",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319976/bundeskanzler-in/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 63",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g082",
@@ -2963,11 +3717,25 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Das Kabinett ist die Bundesregierung: Kanzlerin oder Kanzler und die Ministerinnen und Minister. Wer das Kanzleramt innehat, leitet die Sitzungen und bestimmt die Richtlinien der Politik (Artikel 65 Grundgesetz).",
-   "en": "The Federal Chancellor leads the federal cabinet and determines the general policy guidelines (Richtlinienkompetenz)."
+   "de": "Das Bundeskabinett ist die Bundesregierung: der Bundeskanzler und die Ministerinnen und Minister. Die Leitung hat der Bundeskanzler. Er bestimmt die Richtlinien der Politik (Artikel 65 Grundgesetz).",
+   "en": "The federal cabinet is the Federal Government: the Chancellor and the ministers. The Chancellor leads it and sets the general guidelines of policy (Article 65 of the Basic Law)."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Kabinett",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320585/kabinett/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Richtlinienkompetenz",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321063/richtlinienkompetenz/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 65",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g083",
@@ -2999,11 +3767,21 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Die Bürgerinnen und Bürger wählen den Bundestag, und der Bundestag wählt die Bundeskanzlerin oder den Bundeskanzler (Artikel 63 Grundgesetz). Die Bundesversammlung wählt dagegen das Staatsoberhaupt. Direkt vom Volk wird das Kanzleramt nicht besetzt.",
-   "en": "The Bundestag elects the Federal Chancellor — Germans do not vote for the Chancellor directly."
+   "de": "Der Bundestag wählt die Bundeskanzlerin oder den Bundeskanzler (Artikel 63 Grundgesetz). Das Volk wählt den Kanzler also nicht direkt, sondern die Abgeordneten, die ihn dann wählen.",
+   "en": "The Bundestag elects the Federal Chancellor (Article 63 of the Basic Law). So the people do not elect the Chancellor directly; they elect the members of parliament, who then do so."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundeskanzler/-in",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319976/bundeskanzler-in/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 63",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g084",
@@ -3035,11 +3813,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Das Amt ist vor allem repräsentativ: Die Bundespräsidentin oder der Bundespräsident vertritt Deutschland nach außen, empfängt Staatsgäste, unterschreibt Gesetze und ernennt den Kanzler. Regiert wird das Land von der Bundesregierung.",
-   "en": "The Federal President's main role is representative (a largely ceremonial head of state) — the Chancellor governs, and the Bundestag drafts laws."
+   "de": "Die Bundespräsidentin oder der Bundespräsident ist das Staatsoberhaupt und vertritt Deutschland, auch gegenüber anderen Staaten. Weitere Aufgaben sind zum Beispiel, Gesetze auszufertigen und den Bundeskanzler zu ernennen. Regiert wird das Land von der Bundesregierung.",
+   "en": "The Federal President is the head of state and represents Germany, including towards other countries. Other duties include signing laws into force and appointing the Chancellor. The country is governed by the Federal Government."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Politiklexikon: Bundespräsidentin/Bundespräsident",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/17235/bundespraesidentin-bundespraesident/"
+   }
+  ]
  },
  {
   "id": "g085",
@@ -3071,11 +3855,21 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Im Bundesrat sitzen Mitglieder der 16 Landesregierungen. Jedes Land hat je nach Einwohnerzahl drei bis sechs Stimmen, insgesamt sind es 69. So wirken die Länder an Bundesgesetzen mit. Der Bundesrat wird nicht direkt gewählt.",
-   "en": "The Bundesrat consists of representatives of the state governments (Länder), representing regional interests in federal legislation."
+   "de": "Der Bundesrat besteht aus Mitgliedern der Regierungen der Länder (Artikel 51 Grundgesetz). Jedes Land hat drei bis sechs Stimmen, je nach Einwohnerzahl.",
+   "en": "The Bundesrat consists of members of the state governments (Article 51 of the Basic Law). Each state has between three and six votes, depending on its population."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesrat",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319988/bundesrat/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 51",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g086",
@@ -3107,11 +3901,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Die Bundesversammlung besteht aus allen Abgeordneten des Bundestages und ebenso vielen Personen, die die Landesparlamente bestimmen. Sie kommt normalerweise alle fünf Jahre nur für diese Wahl zusammen.",
-   "en": "The Bundesversammlung (Federal Convention) — a special body of Bundestag members and state delegates — elects the Federal President every five years."
+   "de": "Die Bundesversammlung wählt die Bundespräsidentin oder den Bundespräsidenten (Artikel 54 Grundgesetz). Sie tritt nur dafür zusammen und besteht aus den Bundestagsabgeordneten und gleich vielen Mitgliedern, die von den Länderparlamenten gewählt werden.",
+   "en": "The Federal Convention elects the Federal President (Article 54 of the Basic Law). It meets only for this purpose and consists of the members of the Bundestag and an equal number of members chosen by the state parliaments."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesversammlung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320000/bundesversammlung/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 54",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g087",
@@ -3143,11 +3947,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Protokollarisch ist die Bundespräsidentin oder der Bundespräsident die Nummer eins im Staat und vertritt Deutschland. Die Bundeskanzlerin oder der Bundeskanzler hat mehr politische Macht, ist aber Regierungschef und nicht Staatsoberhaupt.",
-   "en": "The Federal President is Germany's head of state, a largely ceremonial role, distinct from the Chancellor who heads the government."
+   "de": "Das Staatsoberhaupt ist die Bundespräsidentin oder der Bundespräsident. Der Bundeskanzler leitet dagegen die Regierung. Die Amtszeit des Bundespräsidenten dauert fünf Jahre.",
+   "en": "The head of state is the Federal President. The Federal Chancellor, by contrast, heads the government. The President's term of office is five years."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Politiklexikon: Bundespräsidentin/Bundespräsident",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/17235/bundespraesidentin-bundespraesident/"
+   }
+  ]
  },
  {
   "id": "g088",
@@ -3179,11 +3989,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Zur Opposition gehören alle Abgeordneten, deren Parteien nicht an der Regierung beteiligt sind. Sie stellt der Regierung Fragen, kritisiert sie, macht Gegenvorschläge und kann Untersuchungsausschüsse beantragen.",
-   "en": "The parliamentary opposition's key role is to control and scrutinize the government — it does not appoint ministers or determine Bundesrat/state leadership."
+   "de": "Die Opposition sind die Parteien im Bundestag, die nicht zur Regierung gehören. Eine ihrer wichtigsten Aufgaben ist es, die Regierung zu kontrollieren. Deshalb gehört sie zur Demokratie.",
+   "en": "The opposition consists of the parties in the Bundestag that are not part of the government. One of its main tasks is to check the government. That is why it is part of a democracy."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Opposition",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320884/opposition/"
+   }
+  ]
  },
  {
   "id": "g089",
@@ -3215,11 +4031,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Abgeordnete derselben Partei arbeiten im Parlament als Fraktion zusammen. Im Bundestag braucht man dafür mindestens fünf Prozent der Mitglieder. CDU und CSU bilden eine gemeinsame Fraktion.",
-   "en": "A Fraktion is the parliamentary group formed by members of the same party (or allied parties) in the Bundestag."
+   "de": "Abgeordnete mit ähnlichen politischen Ansichten, meist aus derselben Partei, schließen sich im Parlament zu einer Fraktion zusammen. Im Bundestag braucht man dafür mindestens fünf Prozent der Abgeordneten.",
+   "en": "Members of parliament with similar political views, usually from the same party, join together in a parliamentary group (Fraktion). In the Bundestag this requires at least five per cent of the members."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Fraktion",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320312/fraktion/"
+   }
+  ]
  },
  {
   "id": "g090",
@@ -3251,11 +4073,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Im Bundesrat vertreten die Landesregierungen ihre Länder. Er berät alle Bundesgesetze. Gesetze, die die Länder besonders betreffen, brauchen seine Zustimmung.",
-   "en": "The Bundesrat is the chamber through which the states participate in federal lawmaking, giving them a voice in national legislation."
+   "de": "Durch den Bundesrat wirken die Länder bei der Gesetzgebung und Verwaltung des Bundes mit (Artikel 50 Grundgesetz). Er kann Gesetzen zustimmen oder Einspruch erheben. Manche Gesetze gelten nur mit seiner Zustimmung.",
+   "en": "Through the Bundesrat the states take part in federal legislation and administration (Article 50 of the Basic Law). It can consent to laws or object to them. Some laws can only take effect with its consent."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesrat",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319988/bundesrat/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 50",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g091",
@@ -3287,11 +4119,17 @@
   "answer": 2,
   "image": null,
   "explanation": {
-   "de": "Im Bundesrat stimmen die Landesregierungen ab. Ändert sich nach einer Landtagswahl eine Landesregierung, kann sich dort auch die Mehrheit ändern. Dann wird es für die Bundesregierung schwerer, zustimmungspflichtige Gesetze durchzusetzen. Der Bundestag bleibt unverändert.",
-   "en": "Since state governments sit in the Bundesrat, a shift in a state election can change the Bundesrat majority, making federal governing harder if the opposition gains ground there."
+   "de": "Im Bundesrat stimmen die Landesregierungen ab. Wechselt die Regierung in einem Land, kann sich dort die Mehrheit ändern. Dann kann es für die Bundesregierung schwieriger werden, Gesetze durchzusetzen, vor allem solche, die die Zustimmung des Bundesrates brauchen.",
+   "en": "The state governments vote in the Bundesrat. If the government of a state changes, the majority there can shift. It may then become harder for the federal government to pass laws, especially those that need the Bundesrat's consent."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Bundesrat",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319988/bundesrat/"
+   }
+  ]
  },
  {
   "id": "g092",
@@ -3323,11 +4161,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Die CSU gibt es nur in Bayern. Sie ist die Schwesterpartei der CDU: Die CDU tritt in allen anderen Ländern an, im Bundestag bilden beide eine gemeinsame Fraktion.",
-   "en": "CSU stands for Christlich Soziale Union (Christian Social Union), the Bavaria-only sister party of the CDU."
+   "de": "CSU steht für Christlich-Soziale Union. Die christlich-konservative Partei tritt nur in Bayern zur Wahl an. Im Bundestag bildet sie eine Fraktionsgemeinschaft mit der CDU.",
+   "en": "CSU stands for Christlich-Soziale Union (Christian Social Union). This Christian conservative party stands for election only in Bavaria. In the Bundestag it forms a joint group with the CDU."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Politiklexikon: Christlich-Soziale Union (CSU)",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/17295/christlich-soziale-union-csu/"
+   }
+  ]
  },
  {
   "id": "g093",
@@ -3359,11 +4203,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Mit der Zweitstimme wählt man die Liste einer Partei. Sie ist die wichtigere Stimme, denn sie entscheidet, wie viele Sitze eine Partei im Bundestag bekommt. Mit der Erststimme wählt man eine Person im Wahlkreis.",
-   "en": "The Zweitstimme (second vote) determines each party's overall share of Bundestag seats — the more second votes, the more total seats."
+   "de": "Bei der Bundestagswahl hat man zwei Stimmen. Mit der Erststimme wählt man eine Person im Wahlkreis, mit der Zweitstimme eine Partei. Die Zweitstimme ist entscheidend dafür, wie viele Sitze eine Partei im Bundestag bekommt.",
+   "en": "In a federal election you have two votes. With the first you choose a person in your constituency, with the second a party. The second vote decides how many seats a party gets in the Bundestag."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Zweitstimme",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321509/zweitstimme/"
+   }
+  ]
  },
  {
   "id": "g094",
@@ -3395,11 +4245,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Artikel 38 des Grundgesetzes legt das Wahlalter für die Bundestagswahl auf 18 Jahre fest. Bei der Europawahl darf man in Deutschland seit 2024 schon mit 16 wählen, ebenso bei manchen Landtags- und Kommunalwahlen.",
-   "en": "The minimum voting age for federal (Bundestag) elections in Germany is 18."
+   "de": "Bei der Wahl zum Bundestag darf wählen, wer 18 Jahre alt ist (Artikel 38 Grundgesetz). Bei manchen anderen Wahlen, etwa zum Europäischen Parlament, darf man in Deutschland schon mit 16 wählen.",
+   "en": "You may vote in Bundestag elections once you are 18 (Article 38 of the Basic Law). For some other elections, such as those to the European Parliament, you can already vote at 16 in Germany."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahlalter",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/556613/wahlalter/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 38",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   }
+  ]
  },
  {
   "id": "g095",
@@ -3431,11 +4291,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Kinder müssen in Deutschland in die Schule gehen, meist ab sechs Jahren und je nach Bundesland neun oder zehn Jahre lang. Eltern sind dafür verantwortlich. Eine Wahlpflicht oder Religionspflicht gibt es in Deutschland nicht.",
-   "en": "Compulsory schooling (Schulpflicht) applies to nearly all children in Germany — voting, confidentiality, and religion are not compulsory for children."
+   "de": "Für Kinder gilt in Deutschland die Schulpflicht. Sie beginnt mit etwa sechs Jahren, und die Eltern müssen dafür sorgen, dass ihr Kind zur Schule geht. Nach der Vollzeitschulzeit geht sie oft als Berufsschulpflicht weiter.",
+   "en": "Schooling is compulsory for children in Germany. It starts at about age six, and parents must make sure their child attends. After full-time schooling it often continues as compulsory vocational schooling."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Schulpflicht",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321098/schulpflicht/"
+   }
+  ]
  },
  {
   "id": "g096",
@@ -3467,11 +4333,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Wer den Holocaust öffentlich leugnet, billigt oder verharmlost, macht sich wegen Volksverhetzung strafbar (§ 130 Strafgesetzbuch). Darauf stehen bis zu fünf Jahre Haft oder eine Geldstrafe. Die Meinungsfreiheit schützt das nicht.",
-   "en": "Holocaust denial is a criminal offense in Germany under §130(3) StGB (Volksverhetzung — incitement to hatred). Anyone who publicly denies, downplays, or approves of the Nazi genocide can face up to 5 years in prison or a fine. This law reflects Germany's historical responsibility for the murder of 6 million Jews. Germany takes this very seriously — it is NOT a matter of free speech but a criminal act."
+   "de": "Wer den Holocaust öffentlich oder in einer Versammlung leugnet, verharmlost oder billigt und damit den öffentlichen Frieden stören kann, begeht Volksverhetzung (§ 130 Strafgesetzbuch). Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.",
+   "en": "Anyone who denies, plays down or approves of the Holocaust in public or at a meeting, in a way that could disturb the public peace, commits incitement of the masses (section 130 of the Criminal Code). The penalty is up to five years in prison or a fine."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, gesetze-im-internet.de",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Volksverhetzung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321358/volksverhetzung/"
+   },
+   {
+    "name": "gesetze-im-internet.de: § 130 StGB",
+    "url": "https://www.gesetze-im-internet.de/stgb/__130.html"
+   }
+  ]
  },
  {
   "id": "g097",
@@ -3503,11 +4379,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Bei Festangestellten zieht der Arbeitgeber die Beiträge zur Sozialversicherung direkt vom Gehalt ab. Sozialhilfe, Kindergeld und Wohngeld sind Leistungen, die man vom Staat bekommt, nicht bezahlt.",
-   "en": "Permanently employed workers automatically pay into social insurance (Sozialversicherung) — covering health, pension, unemployment, and long-term care."
+   "de": "Wer fest angestellt ist, ist in der Regel sozialversicherungspflichtig. Die Beiträge zur Sozialversicherung werden vom Lohn abgezogen. Ihre Höhe hängt vom Einkommen ab.",
+   "en": "People in regular employment are normally required to pay into social insurance. The contributions are deducted from their pay, and the amount depends on income."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Sozialversicherung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321149/sozialversicherung/"
+   }
+  ]
  },
  {
   "id": "g098",
@@ -3539,11 +4421,25 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Abgeordnete sind frei und nur ihrem Gewissen verpflichtet (Artikel 38 Grundgesetz). Sie dürfen die Fraktion wechseln und behalten ihren Sitz. Ist die Mehrheit der Regierung knapp, kann sie dadurch verloren gehen.",
-   "en": "If enough MPs switch groups, the governing coalition can lose its parliamentary majority, since coalitions rely on a specific seat count."
+   "de": "Eine Regierung braucht im Bundestag eine Mehrheit. Wechseln Abgeordnete aus den Regierungsfraktionen zu anderen Fraktionen, kann diese Mehrheit verloren gehen. Ihr Mandat behalten die Abgeordneten, denn sie sind nur ihrem Gewissen unterworfen (Artikel 38 Grundgesetz).",
+   "en": "A government needs a majority in the Bundestag. If members of the governing groups move to other groups, that majority can be lost. The members keep their seats, since they are bound only by their conscience (Article 38 of the Basic Law)."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, Basic Law",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Fraktion",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320312/fraktion/"
+   },
+   {
+    "name": "Grundgesetz, Artikel 38",
+    "url": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Mehrheit",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320776/mehrheit/"
+   }
+  ]
  },
  {
   "id": "g099",
@@ -3575,11 +4471,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Die Beiträge zur Kranken-, Pflege-, Renten- und Arbeitslosenversicherung teilen sich Beschäftigte und Arbeitgeber in der Regel je zur Hälfte. Nur die Unfallversicherung bezahlt der Arbeitgeber allein.",
-   "en": "Social insurance contributions are shared between employers and employees, each paying roughly half."
+   "de": "Die Beiträge zur Sozialversicherung zahlen Arbeitgeber und Arbeitnehmer, meist je zur Hälfte. Eine Ausnahme ist die Unfallversicherung: Sie zahlt der Arbeitgeber allein.",
+   "en": "Employers and employees pay the social insurance contributions, usually half each. An exception is accident insurance, which the employer pays alone."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Sozialversicherung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321149/sozialversicherung/"
+   }
+  ]
  },
  {
   "id": "g100",
@@ -3611,11 +4513,17 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Eine Lebensversicherung ist privat und freiwillig. Die gesetzliche Sozialversicherung hat fünf Zweige: Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung.",
-   "en": "Life insurance is a private/optional product, not part of Germany's statutory social insurance system (pension, unemployment, health, and long-term care insurance)."
+   "de": "Zur gesetzlichen Sozialversicherung gehören fünf Versicherungen: Kranken-, Pflege-, Unfall-, Renten- und Arbeitslosenversicherung. Eine Lebensversicherung ist eine private Versicherung und gehört nicht dazu.",
+   "en": "Statutory social insurance has five branches: health, long-term care, accident, pension and unemployment insurance. Life insurance is private and is not one of them."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Sozialversicherung",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321149/sozialversicherung/"
+   }
+  ]
  },
  {
   "id": "g101",
@@ -3647,11 +4555,17 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Gewerkschaften verhandeln mit den Arbeitgebern über Löhne, Arbeitszeit und Urlaub und dürfen zu Streiks aufrufen. Die Mitgliedschaft ist freiwillig. Beispiele sind IG Metall und ver.di.",
-   "en": "Trade unions (Gewerkschaften) represent the interests of employees (workers), negotiating wages and working conditions with employers."
+   "de": "Gewerkschaften sind Zusammenschlüsse von Arbeitnehmerinnen und Arbeitnehmern. Sie setzen sich gemeinsam für bessere Arbeitsbedingungen und höhere Löhne ein. Die ersten entstanden vor etwa 150 Jahren.",
+   "en": "Trade unions are associations of employees. Together they campaign for better working conditions and higher pay. The first ones arose about 150 years ago."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Gewerkschaft",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320421/gewerkschaft/"
+   }
+  ]
  },
  {
   "id": "g102",
@@ -3683,11 +4597,21 @@
   "answer": 0,
   "image": null,
   "explanation": {
-   "de": "Das Bundesverdienstkreuz ist die bekannteste Auszeichnung der Bundesrepublik. Es wird seit 1951 von der Bundespräsidentin oder dem Bundespräsidenten verliehen. Vorschlagen kann jede und jeder jemanden. Der Bundesadler ist das Wappentier; die beiden anderen waren Ehrungen der DDR.",
-   "en": "The Bundesverdienstkreuz (Federal Cross of Merit) is Germany's highest honor for outstanding contributions; the other options are either symbols, not awards, or from the former GDR."
+   "de": "Der Verdienstorden der Bundesrepublik Deutschland, oft Bundesverdienstkreuz genannt, wurde 1951 gestiftet. Der Bundespräsident verleiht ihn für besondere politische, wirtschaftlich-soziale und geistige Leistungen für das Gemeinwohl. Geld gibt es dazu nicht.",
+   "en": "The Order of Merit of the Federal Republic of Germany, often called the Federal Cross of Merit, was founded in 1951. The Federal President awards it for outstanding political, economic, social and intellectual achievements for the common good. No money comes with it."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on Berlin.de, gesetze-im-internet.de",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "Berlin.de: Verdienstorden der Bundesrepublik Deutschland vom Bezirksamt Mitte überreicht",
+    "url": "https://www.berlin.de/ba-mitte/ueber-den-bezirk/ehrungen/verdienstorden-der-bundesrepublik-deutschland/"
+   },
+   {
+    "name": "gesetze-im-internet.de: Erlass über die Stiftung des Verdienstordens der Bundesrepublik Deutschland",
+    "url": "https://www.gesetze-im-internet.de/verdordenerl/BJNR008310951.html"
+   }
+  ]
  },
  {
   "id": "g103",
@@ -3719,11 +4643,21 @@
   "answer": 1,
   "image": null,
   "explanation": {
-   "de": "Der Name kommt von den Parteifarben: Rot steht für die SPD, Gelb für die FDP und Grün für Bündnis 90/Die Grünen, wie bei einer Verkehrsampel. Eine solche Bundesregierung gab es von 2021 bis 2024 unter Olaf Scholz.",
-   "en": "The \"traffic light coalition\" (Ampelkoalition) refers to a government of SPD (red), FDP (yellow), and Bündnis 90/Die Grünen (green) — matching traffic light colors."
+   "de": "Die Parteifarben von SPD (Rot), FDP (Gelb) und Bündnis 90/Die Grünen (Grün) sind die Farben einer Ampel. Deshalb nennt man eine Regierung aus diesen drei Parteien \"Ampelkoalition\". So eine Koalition regierte nach der Bundestagswahl 2021.",
+   "en": "The party colours of the SPD (red), FDP (yellow) and Alliance 90/The Greens (green) are those of a traffic light. A government of these three parties is therefore called a \"traffic light coalition\". Such a coalition governed after the 2021 federal election."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb: Deutschland hat eine neue Regierung",
+    "url": "https://www.bpb.de/themen/politisches-system/politik-einfach-fuer-alle/344694/deutschland-hat-eine-neue-regierung/"
+   },
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Koalition",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320641/koalition/"
+   }
+  ]
  },
  {
   "id": "g104",
@@ -3755,11 +4689,21 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Schwangere stehen unter besonderem Schutz: Während der Schwangerschaft und mindestens vier Monate nach der Geburt darf der Arbeitgeber grundsätzlich nicht kündigen (Mutterschutzgesetz). Eine Kündigung deswegen wäre außerdem Diskriminierung.",
-   "en": "Pregnancy is legally protected in Germany (Mutterschutz) — dismissing a woman because she is having a child is illegal, unlike the other listed conduct-related reasons."
+   "de": "Während der Schwangerschaft und in der Zeit nach der Geburt gilt ein Kündigungsschutz (§ 17 Mutterschutzgesetz). Weiß der Arbeitgeber von der Schwangerschaft, darf er nicht kündigen. Nur in Ausnahmefällen kann eine Behörde eine Kündigung aus anderen Gründen erlauben.",
+   "en": "Protection against dismissal applies during pregnancy and for a period after the birth (section 17 of the Maternity Protection Act). If the employer knows about the pregnancy, they may not dismiss the woman. Only exceptionally can an authority permit a dismissal on other grounds."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb, gesetze-im-internet.de",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Mutterschutz",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320814/mutterschutz/"
+   },
+   {
+    "name": "gesetze-im-internet.de: § 17 MuSchG",
+    "url": "https://www.gesetze-im-internet.de/muschg_2018/__17.html"
+   }
+  ]
  },
  {
   "id": "g105",
@@ -3791,11 +4735,17 @@
   "answer": 3,
   "image": null,
   "explanation": {
-   "de": "Wahlhelferinnen und Wahlhelfer arbeiten ehrenamtlich im Wahllokal. Sie prüfen das Wählerverzeichnis, geben Stimmzettel aus und zählen nach 18 Uhr öffentlich die Stimmen. Vor Ende der Wahl dürfen keine Ergebnisse bekannt werden. Die Wahlbenachrichtigung verschickt die Gemeinde.",
-   "en": "Election helpers (Wahlhelfer/innen) are volunteers whose main task is counting the votes after polls close — they don't write official notifications or brief the media."
+   "de": "Wahlhelferinnen und Wahlhelfer arbeiten freiwillig im Wahllokal. Sie prüfen, ob die Wählerinnen und Wähler im Wählerverzeichnis stehen, und geben die Stimmzettel aus. Nach dem Ende der Wahl um 18 Uhr zählen sie die Stimmen.",
+   "en": "Election helpers are volunteers at the polling station. They check that voters are on the electoral roll and hand out the ballot papers. After polls close at 6 pm, they count the votes."
   },
-  "explanationSource": "abdullahbutt/leben-in-deutschland-test (CC BY-NC 4.0)",
-  "translationSource": "lezeroq/lebenindeutschland (MIT)"
+  "explanationSource": "Claude, based on bpb",
+  "translationSource": "lezeroq/lebenindeutschland (MIT)",
+  "explanationSources": [
+   {
+    "name": "bpb, Das junge Politik-Lexikon: Wahllokal",
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321379/wahllokal/"
+   }
+  ]
  },
  {
   "id": "g106",
