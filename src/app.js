@@ -85,8 +85,7 @@ function questionCard(q, { chosen, mode, act }) {
     if (mode === 'show') return `<li><div class="opt ${cls}">${body}</div></li>`;
     return `<li><button class="opt ${cls}" id="opt-${i}" data-do="${act}" data-i="${i}" aria-pressed="${i === chosen}">${body}</button></li>`;
   }).join('');
-  const img = q.image && !q.image.src ? `<p class="nophoto">The photo for this question is left out of this public version. It shows: <span lang="de">${esc(q.image.alt?.de)}</span>${tr(q.image.alt?.en)}</p>`
-    : q.image ? `<figure><img src="${esc(q.image.src.startsWith('data:') ? q.image.src : 'data/' + q.image.src)}" alt="${esc(q.image.alt?.de || 'Bild zur Frage')}" lang="de"></figure>` : '';
+  const img = q.image ? `<figure><img src="${esc(q.image.src.startsWith('data:') ? q.image.src : 'data/' + q.image.src)}" alt="${esc(q.image.alt?.de || 'Bild zur Frage')}" lang="de">${q.image.credit ? `<figcaption>Photo: ${esc(q.image.credit)}</figcaption>` : ''}</figure>` : '';
   const saved = state.saved.includes(q.id);
   return `<article class="question">
     <div class="qmeta"><span>${where(q)}</span><button class="link" id="save" data-do="save" data-id="${q.id}" aria-pressed="${saved}">${saved ? 'Saved' : 'Save'}</button></div>
@@ -276,7 +275,7 @@ function settings() {
 function about() {
   const own = questions.filter((q) => q.explanationSources?.length).length;
   return shell('settings', `<h1>Sources and credits</h1>
-    <section class="field"><h2>Questions and pictures</h2><p>German questions, options and pictures come from the Gesamtfragenkatalog of the Federal Office for Migration and Refugees (BAMF), version of 7 May 2025. Press photos are left out of the public version, because their rights stay with the photographers. This is a private study app and is not connected to BAMF.</p></section>
+    <section class="field"><h2>Questions and pictures</h2><p>German questions, options and pictures come from the Gesamtfragenkatalog of the Federal Office for Migration and Refugees (BAMF), version of 7 May 2025. The rights in the photos stay with their owners:</p><ul class="links">${questions.filter((q) => q.image?.credit).map((q) => `<li>${where(q)}: ${esc(q.image.credit)}</li>`).join('')}</ul><p>This is a private study app and is not connected to BAMF.</p></section>
     <section class="field"><h2>Explanations</h2>${own ? `<p>${own} explanations are written by Claude, an AI model, based on public sources such as the Federal Agency for Civic Education (bpb) and the Basic Law. The sources are linked under each one.</p>` : ''}
       ${own < questions.length ? `<p>${own ? 'The other ' + (questions.length - own) + ' are by' : 'By'} Abdullah Butt, from ${ext('https://github.com/abdullahbutt/leben-in-deutschland-test', 'leben-in-deutschland-test')}, licensed under ${ext('https://creativecommons.org/licenses/by-nc/4.0/', 'CC BY-NC 4.0')}.</p>` : ''}<p>None of the explanations are official text.</p></section>
     <section class="field"><h2>English translations</h2><p>By Artsiom Kaval, from ${ext('https://github.com/lezeroq/lebenindeutschland', 'lebenindeutschland')}, MIT licence. In the test, only the German text counts.</p></section>

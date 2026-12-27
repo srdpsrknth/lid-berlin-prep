@@ -20,7 +20,7 @@ To refresh the questions, run `node scripts/import-data.mjs <folder>`, then push
 
 Details are in [data/SOURCES.md](data/SOURCES.md).
 
-- German questions and pictures: BAMF Gesamtfragenkatalog, version of 7 May 2025. Rights stay with BAMF. Five press photos are left out, because their rights stay with the photographers.
+- German questions and pictures: BAMF Gesamtfragenkatalog, version of 7 May 2025. Rights stay with BAMF and the photo owners. Photos: question 55 © Deutscher Bundestag/Achim Melde, 70 and 181 © Bundesregierung/Engelbert Reineke, 216 © Deutscher Bundestag/Janine Schmitz, 235 © Bundesregierung/Richard Schulze-Vorberg.
 - Explanations: written by Claude, an AI model, based on the public sources linked under each one (`explanationSources` in the data). They are not official text.
 - English translations: © 2026 Artsiom Kaval, [lebenindeutschland](https://github.com/lezeroq/lebenindeutschland), MIT.
 - Topics: [leben-in-deutschland-app](https://github.com/leben-in-deutschland/leben-in-deutschland-app), MIT.

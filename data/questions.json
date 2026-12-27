@@ -2502,11 +2502,12 @@
   ],
   "answer": 0,
   "image": {
-   "src": null,
+   "src": "images/g055.webp",
    "alt": {
     "de": "Foto eines großen Gebäudes mit Glaskuppel und Flaggen",
     "en": "Photo of a large building with a glass dome and flags"
-   }
+   },
+   "credit": "© Deutscher Bundestag/Achim Melde"
   },
   "explanation": {
    "de": "Das Bild zeigt das Reichstagsgebäude in Berlin mit seiner bekannten Glaskuppel. Seit 1999 ist es offiziell der Sitz des Deutschen Bundestages. Das Gebäude hat seinen alten Namen behalten.",
@@ -3178,11 +3179,12 @@
   ],
   "answer": 3,
   "image": {
-   "src": null,
+   "src": "images/g070.webp",
    "alt": {
     "de": "Schwarz-weiß-Foto: Ein Mann überreicht einem anderen eine Urkunde",
     "en": "Black-and-white photo: one man hands another a certificate"
-   }
+   },
+   "credit": "© Bundesregierung/Engelbert Reineke"
   },
   "explanation": {
    "de": "Die Bundespräsidentin oder der Bundespräsident schlägt dem Bundestag eine Person für die Wahl zum Bundeskanzler vor (Artikel 63 Grundgesetz). Nach der Wahl ernennt er oder sie die gewählte Person. Die Gesetze macht dagegen das Parlament.",
@@ -8070,11 +8072,12 @@
   ],
   "answer": 1,
   "image": {
-   "src": null,
+   "src": "images/g181.webp",
    "alt": {
     "de": "Schwarz-weiß-Foto: Ein Mann kniet vor einer Menschenmenge",
     "en": "Black-and-white photo: a man kneeling in front of a crowd"
-   }
+   },
+   "credit": "© Bundesregierung/Engelbert Reineke"
   },
   "explanation": {
    "de": "Am 7. Dezember 1970 kniete Willy Brandt in Warschau am Mahnmal für den Aufstand im jüdischen Ghetto. Deutsche Besatzer hatten dort Hunderttausende Juden eingepfercht und ermorden lassen. Mit der Geste gedachte er der Toten und bat um Vergebung.",
@@ -9610,11 +9613,12 @@
   ],
   "answer": 0,
   "image": {
-   "src": null,
+   "src": "images/g216.webp",
    "alt": {
     "de": "Foto eines Parlamentssaals mit einem großen Symbol an der Stirnwand",
     "en": "Photo of a parliament chamber with a large symbol on the front wall"
-   }
+   },
+   "credit": "© Deutscher Bundestag/Janine Schmitz"
   },
   "explanation": {
    "de": "Im Plenarsaal des Bundestages im Reichstagsgebäude ist der Bundesadler zu sehen. Er ist das traditionsreichste deutsche Staatssymbol.",
@@ -10440,11 +10444,12 @@
   ],
   "answer": 2,
   "image": {
-   "src": null,
+   "src": "images/g235.webp",
    "alt": {
     "de": "Foto: Zwei Männer halten sich vor Kränzen an der Hand",
     "en": "Photo: two men holding hands in front of wreaths"
-   }
+   },
+   "credit": "© Bundesregierung/Richard Schulze-Vorberg"
   },
   "explanation": {
    "de": "In Verdun gedenken die Vertreter Frankreichs und Deutschlands, früher Kriegsgegner, gemeinsam der Toten. Das zeigt Versöhnung: Die europäische Einigung soll Frieden und Sicherheit zwischen den Ländern sichern.",

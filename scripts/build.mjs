@@ -62,4 +62,4 @@ const page = text('index.html')
   .replace('<script src="app.js"></script>', () => `<script type="application/json" id="questions">${inlined}</script>\n<script>${text('app.js').replace(/<\/script/g, '<\\/script')}</script>`);
 writeFileSync(join(single, 'leben-in-deutschland.html'), page);
 
-console.log(`${fake ? 'PLACEHOLDER questions' : 'Real questions'}: ${questions.length}. Without English: ${n((q) => !q.question.en || q.options.some((o) => !o.en))}. Without explanation: ${n((q) => !q.explanation?.de && !q.explanation?.en)}. With picture: ${n((q) => q.image?.src)}, photo left out: ${n((q) => q.image && !q.image.src)}. Offline files: ${list.length}.`);
+console.log(`${fake ? 'PLACEHOLDER questions' : 'Real questions'}: ${questions.length}. Without English: ${n((q) => !q.question.en || q.options.some((o) => !o.en))}. Without explanation: ${n((q) => !q.explanation?.de && !q.explanation?.en)}. With picture: ${n((q) => q.image?.src)}, with photo credit: ${n((q) => q.image?.credit)}. Offline files: ${list.length}.`);

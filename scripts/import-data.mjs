@@ -1,11 +1,17 @@
-// Copies question data into data/ for the public repository, leaving out the press photos.
+// Copies question data into data/ and adds the photo credits, which the app shows as text.
 // Usage: node scripts/import-data.mjs <folder with questions.json, SOURCES.md and images/>
-// The photos' rights stay with the photographers. To publish one, remove its id from WITHHELD.
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const WITHHELD = ['g055', 'g070', 'g181', 'g216', 'g235'];
+// As printed in the pictures. A photo must never be published without its credit.
+const CREDITS = {
+  g055: '© Deutscher Bundestag/Achim Melde',
+  g070: '© Bundesregierung/Engelbert Reineke',
+  g181: '© Bundesregierung/Engelbert Reineke',
+  g216: '© Deutscher Bundestag/Janine Schmitz',
+  g235: '© Bundesregierung/Richard Schulze-Vorberg',
+};
 const from = process.argv[2], to = join(dirname(fileURLToPath(import.meta.url)), '..', 'data');
 if (!from) throw new Error('Pass the folder that holds questions.json.');
 const questions = JSON.parse(readFileSync(join(from, 'questions.json'), 'utf8'));
@@ -13,9 +19,9 @@ rmSync(join(to, 'images'), { recursive: true, force: true });
 mkdirSync(join(to, 'images'), { recursive: true });
 for (const q of questions) {
   if (!q.image) continue;
-  if (WITHHELD.includes(q.id)) q.image.src = null;
-  else cpSync(join(from, q.image.src), join(to, q.image.src));
+  if (CREDITS[q.id]) q.image.credit = CREDITS[q.id];
+  cpSync(join(from, q.image.src), join(to, q.image.src));
 }
 writeFileSync(join(to, 'questions.json'), JSON.stringify(questions, null, 1) + '\n');
 cpSync(join(from, 'SOURCES.md'), join(to, 'SOURCES.md'));
-console.log(`${questions.length} questions, ${questions.filter((q) => q.image?.src).length} pictures, ${questions.filter((q) => q.image && !q.image.src).length} photos left out.`);
+console.log(`${questions.length} questions, ${questions.filter((q) => q.image).length} pictures, ${questions.filter((q) => q.image?.credit).length} with a photo credit.`);

@@ -110,7 +110,8 @@ section > h2 { margin-bottom: .6rem; }
 .qtext .en { font-size: 1.125rem; margin-top: .4rem; }
 .question .hint { margin: -.5rem 0 1rem; }
 figure { margin-bottom: 1.1rem; }
-.nophoto { margin-bottom: 1.1rem; padding: .8rem 1rem; border: 1.5px dashed var(--control); border-radius: 6px; }
+figcaption { margin-top: .35rem; color: var(--soft); font-size: .9375rem; }
+.links li { margin: .2rem 0; }
 figure img { display: block; max-width: 100%; max-height: 60vh; background: #fff; border-radius: 4px; }
 .opts { display: grid; gap: .55rem; }
 .opt { display: flex; gap: .8rem; width: 100%; min-height: 3.25rem; padding: .75rem .9rem; text-align: left; background: var(--surface); border: 1.5px solid var(--control); border-radius: 14px; touch-action: manipulation; transition: border-radius .12s; }

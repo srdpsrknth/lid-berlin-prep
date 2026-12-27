@@ -22,6 +22,12 @@ async function offline() {
   for (const q of qs.filter((x) => x.image?.src)) assert.ok(await p.evaluate(async (s) => { const i = new Image(); i.src = 'data/' + s; await i.decode(); return i.naturalWidth > 0; }, q.image.src));
   assert.ok(await p.evaluate(() => document.fonts.load('16px "Sofia Sans"').then((f) => f.length)));
   const p2 = await c.newPage(); await p2.goto(U + '?x=1#/exam'); await p2.waitForSelector('text=Start exam');
+  await p.goto(U + '#/about'); const credits = await p.textContent('main');
+  for (const q of qs.filter((x) => x.image?.credit)) {
+    assert.ok(credits.includes(q.image.credit));
+    await p.goto(U + '#/questions'); await p.fill('#term', q.question.de); await p.click(`[data-id=${q.id}]`);
+    assert.equal(await p.textContent('figcaption'), `Photo: ${q.image.credit}`);
+  }
   assert.deepEqual(p.errors, []); step('works offline after first load, with every picture and the font');
   await c.close();
 }
